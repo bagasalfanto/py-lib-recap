@@ -1,0 +1,28 @@
+{
+  "tokens": {
+    "IDM": "",
+    "DP": "DAPUR",
+    "SNLGHT": "SUNLIGHT",
+    "JRK": "JERUK",
+    "NPS": "NIPIS"
+  },
+  "phrases": {
+    "IDM TISU DP": "802/TR -501"
+  },
+  "learned": {
+    "RAWIT MERAH": "501/CAH-081",
+    "CAKRA K REGULER 12X1KG": "501/TRA-200",
+    "MINYAK PADAT PALMVITA 15 KG": "501/MKU-150",
+    "MINYAK TROPICAL 2LX6": "501/MNG-151",
+    "BUMBU ATOOM BULAN ISI20": "501/AT)-067",
+    "PERFETTO MOZA": "501/KLA-126",
+    "KEJU MOZARELLA": "501/KLA-126",
+    "BAPUT KUPAS": "501/BAS-224",
+    "BAMER KUPAS": "501/BAS-223",
+    "ROSEB TPG BERAS 500GRX20": "501/TAS-199",
+    "MAIZENA BJ 1 KG": "501/TNA-202",
+    "ROSEB GULA KRISTAL HIJAU 1KGX20": "503/GIR-060",
+    "BP 1KG": "501/BKG-075",
+    "RAWIT IJO": "501/CAU-084"
+  }
+}

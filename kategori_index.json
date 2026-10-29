@@ -1,0 +1,8519 @@
+{
+  "generated_at": "2026-10-17T12:40:33",
+  "products": [
+    {
+      "kode_produk": "503/DEL-002",
+      "nama_produk": "DRIPP CARAMEL",
+      "kategori": "COGS Drinks",
+      "uom": "BOTOL @760ml",
+      "qty_per_uom": "760",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/DLA-003",
+      "nama_produk": "DRIPP VANILLA",
+      "kategori": "COGS Drinks",
+      "uom": "BOTOL @760ml",
+      "qty_per_uom": "760",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/DTH-004",
+      "nama_produk": "DRIPP BUTTERSCOTH",
+      "kategori": "COGS Drinks",
+      "uom": "BOTOL @760ml",
+      "qty_per_uom": "760",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/DEE-005",
+      "nama_produk": "DRIPP LYCHEE",
+      "kategori": "COGS Drinks",
+      "uom": "BOTOL @760ml",
+      "qty_per_uom": "760",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/DCH-006",
+      "nama_produk": "DRIPP PEACH",
+      "kategori": "COGS Drinks",
+      "uom": "BOTOL @760ml",
+      "qty_per_uom": "760",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/DLP-007",
+      "nama_produk": "DRIPP STRAWBERRY PULP",
+      "kategori": "COGS Drinks",
+      "uom": "BOTOL @760ml",
+      "qty_per_uom": "760",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/DER-008",
+      "nama_produk": "DRIPP ELDERFLOWER",
+      "kategori": "COGS Drinks",
+      "uom": "BOTOL @760ml",
+      "qty_per_uom": "760",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/DUM-009",
+      "nama_produk": "DENALI RUM",
+      "kategori": "COGS Drinks",
+      "uom": "BOTOL @750ml",
+      "qty_per_uom": "750",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/DIO-010",
+      "nama_produk": "DRIPP PISTACHIO",
+      "kategori": "COGS Drinks",
+      "uom": "BOTOL @760ml",
+      "qty_per_uom": "760",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/MHO-011",
+      "nama_produk": "MONIN LEMON RANTCHO",
+      "kategori": "COGS Drinks",
+      "uom": "BOTOL @700ML",
+      "qty_per_uom": "700",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/MES-012",
+      "nama_produk": "MONIN WALNUT BROWNIES",
+      "kategori": "COGS Drinks",
+      "uom": "BOTOL @700ML",
+      "qty_per_uom": "700",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/MAT-013",
+      "nama_produk": "MONIN COKLAT",
+      "kategori": "COGS Drinks",
+      "uom": "BOTOL @700ML",
+      "qty_per_uom": "700",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/DRD-014",
+      "nama_produk": "DAVINCI SHORTH BEARD",
+      "kategori": "COGS Drinks",
+      "uom": "BOTOL @750ml",
+      "qty_per_uom": "750",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/DEL-015",
+      "nama_produk": "DAVINCI SALTED CARAMEL",
+      "kategori": "COGS Drinks",
+      "uom": "BOTOL @2000ML",
+      "qty_per_uom": "2000",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/SAR-016",
+      "nama_produk": "STIRUP COCONUT SUGAR",
+      "kategori": "COGS Drinks",
+      "uom": "BOTOL @800Ml",
+      "qty_per_uom": "800",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/MRY-017",
+      "nama_produk": "MARJAN STRAWBERRY",
+      "kategori": "COGS Drinks",
+      "uom": "BOTOL @640ML",
+      "qty_per_uom": "640",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/MEE-018",
+      "nama_produk": "MARJAN LYECHEE",
+      "kategori": "COGS Drinks",
+      "uom": "BOTOL @640ML",
+      "qty_per_uom": "640",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/SNA-019",
+      "nama_produk": "SYRUP BANANA",
+      "kategori": "COGS Drinks",
+      "uom": "BOTOL @1500ML",
+      "qty_per_uom": "1500",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/ST -020",
+      "nama_produk": "SEA SALT",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/AET-021",
+      "nama_produk": "ASTERY RED VALVET",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @1000 Gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/ARO-022",
+      "nama_produk": "ASTERY TARO",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @1000 Gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/DHA-023",
+      "nama_produk": "DILLTEA MATCHA",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @1000 Gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/DCO-024",
+      "nama_produk": "DILLCO CHOCO",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @1000 Gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/TAL-025",
+      "nama_produk": "TOFFIN CHARCOAL",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @1000 Gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/TON-026",
+      "nama_produk": "TOFFIN KLEPON",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @1000 Gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/SLD-027",
+      "nama_produk": "SUSU FM GREEN FIELD",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @1000ML",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/SND-028",
+      "nama_produk": "SUSU UHT DIAMOND",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @1000ML",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/RLD-029",
+      "nama_produk": "RICH GOLD",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @907 ML",
+      "qty_per_uom": "907",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/ROT-030",
+      "nama_produk": "RICH ICE HOT",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/YLT-031",
+      "nama_produk": "YAKULT",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @5 PCS",
+      "qty_per_uom": "5",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "503/JLE-032",
+      "nama_produk": "JUNGLE JUICE APPLE",
+      "kategori": "COGS Drinks",
+      "uom": "BOTOL @1000 ML",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/JAK-033",
+      "nama_produk": "JUNGLE JUICE SIRSAK",
+      "kategori": "COGS Drinks",
+      "uom": "BOTOL @1000 ML",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/RND-034",
+      "nama_produk": "ROBUSTA BLEND",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @1000 Gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/AND-035",
+      "nama_produk": "ARABICA BLEND",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @1000 Gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/AAL-036",
+      "nama_produk": "ARABICA BLEND SEASONAL",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @1000 Gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/CNS-037",
+      "nama_produk": "COLD BREW BEANS",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @1000 Gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/SNS-038",
+      "nama_produk": "SEASONAL BEANS",
+      "kategori": "COGS Drinks",
+      "uom": "GR @1GR",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/DNS-039",
+      "nama_produk": "DAILY BEANS",
+      "kategori": "COGS Drinks",
+      "uom": "GR @1GR",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/ENS-040",
+      "nama_produk": "EXOTIC BEANS",
+      "kategori": "COGS Drinks",
+      "uom": "GR @1GR",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/OSE-041",
+      "nama_produk": "OZA TEA VANILLA ROSE",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/OAM-042",
+      "nama_produk": "OZA TEA MINT ICE CREAM",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/OAM-043",
+      "nama_produk": "OZA TEA TROPICAL DREAM",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/OKU-044",
+      "nama_produk": "OZA TEA TEMAN BUKU",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/TJI-045",
+      "nama_produk": "TEH TONG TJI",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @25PCS",
+      "qty_per_uom": "25",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "503/BEE-046",
+      "nama_produk": "BUAH LYECHEE",
+      "kategori": "COGS Drinks",
+      "uom": "DUS @216 BUAH",
+      "qty_per_uom": "216",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/BRY-047",
+      "nama_produk": "BUAH STRAWBERRY",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @15 BUAH",
+      "qty_per_uom": "15",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/BLE-048",
+      "nama_produk": "BUAH APPLE",
+      "kategori": "COGS Drinks",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/BAS-049",
+      "nama_produk": "BUAH NANAS",
+      "kategori": "COGS Drinks",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/BON-050",
+      "nama_produk": "BUAH LEMON",
+      "kategori": "COGS Drinks",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/JST-051",
+      "nama_produk": "JERUK SUNKIST",
+      "kategori": "COGS Drinks",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/JAL-052",
+      "nama_produk": "JERUK LOKAL",
+      "kategori": "COGS Drinks",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/BAR-053",
+      "nama_produk": "BUAH PEAR",
+      "kategori": "COGS Drinks",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/WEL-054",
+      "nama_produk": "WORTEL",
+      "kategori": "COGS Drinks",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/GCK-055",
+      "nama_produk": "GULA STICK",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @250 PCS",
+      "qty_per_uom": "250",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/CEL-056",
+      "nama_produk": "CRUMBEL CARAMEL",
+      "kategori": "COGS Food",
+      "uom": "PACK @250 gr",
+      "qty_per_uom": "250",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/ILA-057",
+      "nama_produk": "ICE CREAM VANILLA",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @8000GR",
+      "qty_per_uom": "8000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/RAL-058",
+      "nama_produk": "REGAL",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @40 PCS",
+      "qty_per_uom": "40",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "503/GEN-059",
+      "nama_produk": "GULA AREN",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @7000GR",
+      "qty_per_uom": "7000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/GIR-060",
+      "nama_produk": "GULA PASIR",
+      "kategori": "COGS Drinks",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/CON-061",
+      "nama_produk": "CLEO GALON",
+      "kategori": "COGS Drinks",
+      "uom": "GALON @19000 ML",
+      "qty_per_uom": "19000",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/EU -062",
+      "nama_produk": "ES BATU",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @7000GR",
+      "qty_per_uom": "7000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/MAL-063",
+      "nama_produk": "MINERAL",
+      "kategori": "COGS Drinks",
+      "uom": "DUS @24 Pcs",
+      "qty_per_uom": "24",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "503/P60-064",
+      "nama_produk": "PAPER V60",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @100pcs",
+      "qty_per_uom": "100",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "503/CP -065",
+      "nama_produk": "CUP",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @1000 PCS",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "506/PLL-066",
+      "nama_produk": "PASEO TISU MINYAK 3 ROLL",
+      "kategori": "COGS Condiments",
+      "uom": "UNIT @1",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/AT)-067",
+      "nama_produk": "ATOM BULAN (AB) (140G/20 SCT)",
+      "kategori": "COGS Food",
+      "uom": "PACK @140 GR",
+      "qty_per_uom": "140",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/BER-068",
+      "nama_produk": "BAKING POWDER",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/BSO-069",
+      "nama_produk": "BAKSO",
+      "kategori": "COGS Food",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/BIL-070",
+      "nama_produk": "BASIL",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "#N/A",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/BAY-071",
+      "nama_produk": "BAWANG BOMBAY",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/BNG-072",
+      "nama_produk": "BAWANG GORENG",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/BKG-073",
+      "nama_produk": "BAWANG MERAH KUPAS @1KG",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/BUK-074",
+      "nama_produk": "BAWANG PUTIH BUBUK",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/BKG-075",
+      "nama_produk": "BAWANG PUTIH KUPAS @1KG",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/BON-076",
+      "nama_produk": "BEEF BACON",
+      "kategori": "COGS Food",
+      "uom": "PACK @250 gr",
+      "qty_per_uom": "250",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/BES-077",
+      "nama_produk": "BEEF PATIES",
+      "kategori": "COGS Food",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/BCE-078",
+      "nama_produk": "BEEF SLICE",
+      "kategori": "COGS Food",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/BAS-079",
+      "nama_produk": "BERAS",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/BIS-080",
+      "nama_produk": "BUNCIS",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/CAH-081",
+      "nama_produk": "CABAI RAWIT MERAH",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/CUK-082",
+      "nama_produk": "CABE BUBUK",
+      "kategori": "COGS Food",
+      "uom": "PACK @100 GR",
+      "qty_per_uom": "100",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/CAR-083",
+      "nama_produk": "CABE MERAH BESAR",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/CAU-084",
+      "nama_produk": "CABE RAWIT HIJAU",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/CUN-085",
+      "nama_produk": "CAJUN",
+      "kategori": "COGS Food",
+      "uom": "PACK @30 GR",
+      "qty_per_uom": "30",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/CIM-086",
+      "nama_produk": "CESIM",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/CKE-087",
+      "nama_produk": "CHILI FLAKE",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/CHY-088",
+      "nama_produk": "CHOCOCRUNCHY",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/COS-089",
+      "nama_produk": "CHURROS",
+      "kategori": "COGS Food",
+      "uom": "BUAH @1PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/CNG-090",
+      "nama_produk": "CIRENG",
+      "kategori": "COGS Food",
+      "uom": "PACK @20pcs",
+      "qty_per_uom": "20",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/CAM-091",
+      "nama_produk": "COOKING CREAM",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/CAL-092",
+      "nama_produk": "CRUMBLE COOKIE ORIGINAL",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/CHA-093",
+      "nama_produk": "CRUMBLE MATCHA",
+      "kategori": "COGS Food",
+      "uom": "PACK @250 gr",
+      "qty_per_uom": "250",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/CEO-094",
+      "nama_produk": "CRUMBLE OREO",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/CKA-095",
+      "nama_produk": "CUKA",
+      "kategori": "COGS Food",
+      "uom": "ML @600 ML",
+      "qty_per_uom": "600",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "501/COK-096",
+      "nama_produk": "CURRY BLOK",
+      "kategori": "COGS Food",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/DAM-097",
+      "nama_produk": "DADA AYAM",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/DAR-098",
+      "nama_produk": "DAGING SEGAR",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/DTO-099",
+      "nama_produk": "DAGING RAWON & SOTO",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/DNG-100",
+      "nama_produk": "DAUN BAWANG",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/DUK-101",
+      "nama_produk": "DAUN JERUK",
+      "kategori": "COGS Food",
+      "uom": "PACK @100 GR",
+      "qty_per_uom": "100",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/DG)-102",
+      "nama_produk": "DAUN KARI (20G)",
+      "kategori": "COGS Food",
+      "uom": "PACK @20GR",
+      "qty_per_uom": "20",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/DAM-103",
+      "nama_produk": "DAUN SALAM",
+      "kategori": "COGS Food",
+      "uom": "PACK @100 GR",
+      "qty_per_uom": "100",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/EBI-104",
+      "nama_produk": "EBI",
+      "kategori": "COGS Food",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/ENG-105",
+      "nama_produk": "EMPING",
+      "kategori": "COGS Food",
+      "uom": "PACK @1000 Gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/FNE-106",
+      "nama_produk": "FETTUCCINE",
+      "kategori": "COGS Food",
+      "uom": "pack @450 gr",
+      "qty_per_uom": "450",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/FES-107",
+      "nama_produk": "FRENCH FRIES",
+      "kategori": "COGS Food",
+      "uom": "PACK @1000 Gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/GAM-108",
+      "nama_produk": "GARAM",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/GUS-109",
+      "nama_produk": "GULA HALUS",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/GIR-110",
+      "nama_produk": "GULA PASIR",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/IAM-111",
+      "nama_produk": "ICE CREAM",
+      "kategori": "COGS Food",
+      "uom": "PACK @8000GR",
+      "qty_per_uom": "8000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/JHE-112",
+      "nama_produk": "JAHE",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/JKI-113",
+      "nama_produk": "JAMUR ENOKI",
+      "kategori": "COGS Food",
+      "uom": "GR @1GR",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/JGR-114",
+      "nama_produk": "JAMUR KANCING 250 GR",
+      "kategori": "COGS Food",
+      "uom": "PACK @250 gr",
+      "qty_per_uom": "250",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/JMO-115",
+      "nama_produk": "JERUK LIMO",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/JIS-116",
+      "nama_produk": "JERUK NIPIS",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/JUK-117",
+      "nama_produk": "JINTEN BUBUK",
+      "kategori": "COGS Food",
+      "uom": "RENCENG @12pcs",
+      "qty_per_uom": "12",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/KNG-118",
+      "nama_produk": "KACANG PANJANG",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/KO)-119",
+      "nama_produk": "KALDU (ROYKO)",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/KO)-120",
+      "nama_produk": "KALDU (MASAKO)",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/KAH-121",
+      "nama_produk": "KECAMBAH",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/KAN-122",
+      "nama_produk": "KECAP IKAN",
+      "kategori": "COGS Food",
+      "uom": "BOTOL @620ML",
+      "qty_per_uom": "620",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "501/KIS-123",
+      "nama_produk": "KECAP INGGRIS",
+      "kategori": "COGS Food",
+      "uom": "BOTOL @620ML",
+      "qty_per_uom": "620",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "501/KIS-124",
+      "nama_produk": "KECAP MANIS",
+      "kategori": "COGS Food",
+      "uom": "BOTOL @700ML",
+      "qty_per_uom": "700",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "501/KAR-125",
+      "nama_produk": "KEJU CHEDDAR",
+      "kategori": "COGS Food",
+      "uom": "pack @150",
+      "qty_per_uom": "150",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/KLA-126",
+      "nama_produk": "KEJU MOZARELLA",
+      "kategori": "COGS Food",
+      "uom": "PACK @250 gr",
+      "qty_per_uom": "250",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/KAN-127",
+      "nama_produk": "KEJU PARMESAN",
+      "kategori": "COGS Food",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/KUT-128",
+      "nama_produk": "KELAPA PARUT",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/KUR-129",
+      "nama_produk": "KENCUR",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/KNG-130",
+      "nama_produk": "KENTANG",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/KUK-131",
+      "nama_produk": "KERUPUK",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/KUK-132",
+      "nama_produk": "KETUMBAR BUBUK",
+      "kategori": "COGS Food",
+      "uom": "SACHET @10 PCS",
+      "qty_per_uom": "10",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/KNG-133",
+      "nama_produk": "KEWPIE SALAD DRESSING",
+      "kategori": "COGS Food",
+      "uom": "L @1000ml",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "501/KOY-134",
+      "nama_produk": "KIKOMAN SOY",
+      "kategori": "COGS Food",
+      "uom": "BOTOL @1800 ML",
+      "qty_per_uom": "1800",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/KAT-135",
+      "nama_produk": "KITKAT",
+      "kategori": "COGS Food",
+      "uom": "SACHET @1PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/KIH-136",
+      "nama_produk": "KOL PUTIH",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/KGU-137",
+      "nama_produk": "KOL UNGU",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/KAI-138",
+      "nama_produk": "KUCAI",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/KIT-139",
+      "nama_produk": "KUNYIT",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/LUK-140",
+      "nama_produk": "LADA PUTIH BUBUK",
+      "kategori": "COGS Food",
+      "uom": "PACK @250 gr",
+      "qty_per_uom": "250",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/MDU-141",
+      "nama_produk": "MADU",
+      "kategori": "COGS Food",
+      "uom": "PACK @300 ML",
+      "qty_per_uom": "300",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "501/MNI-142",
+      "nama_produk": "MAKARONI",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/MSE-143",
+      "nama_produk": "MAYONESE",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/MAS-144",
+      "nama_produk": "MAYUMI PEDAS",
+      "kategori": "COGS Food",
+      "uom": "PACK @100 GR",
+      "qty_per_uom": "100",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "501/MTO-145",
+      "nama_produk": "MECIN AJINOMOTO",
+      "kategori": "COGS Food",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/MAN-146",
+      "nama_produk": "MENDOAN",
+      "kategori": "COGS Food",
+      "uom": "BUAH @1PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/MGA-147",
+      "nama_produk": "MENTEGA",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/MUK-148",
+      "nama_produk": "MILO BUBUK",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/MBE-149",
+      "nama_produk": "MILO CUBE",
+      "kategori": "COGS Food",
+      "uom": "PACK @25PCS",
+      "qty_per_uom": "25",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/MKU-150",
+      "nama_produk": "MINYAK BEKU",
+      "kategori": "COGS Food",
+      "uom": "PACK @1500 GR",
+      "qty_per_uom": "1500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/MNG-151",
+      "nama_produk": "MINYAK GORENG",
+      "kategori": "COGS Food",
+      "uom": "L @1000ml",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "501/MPA-152",
+      "nama_produk": "MINYAK KELAPA",
+      "kategori": "COGS Food",
+      "uom": "PACK @950 ML",
+      "qty_per_uom": "950",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "501/MEN-153",
+      "nama_produk": "MINYAK WIJEN",
+      "kategori": "COGS Food",
+      "uom": "BOTOL @600 ML",
+      "qty_per_uom": "600",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "501/OA)-154",
+      "nama_produk": "OLIVE OIL (CANOLA)",
+      "kategori": "COGS Food",
+      "uom": "pack @900 ML",
+      "qty_per_uom": "900",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "501/ONO-155",
+      "nama_produk": "OREGANO",
+      "kategori": "COGS Food",
+      "uom": "PACK @25 GR",
+      "qty_per_uom": "25",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/PET-156",
+      "nama_produk": "PAHA FILLET",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/PUK-157",
+      "nama_produk": "PALA BUBUK",
+      "kategori": "COGS Food",
+      "uom": "GR @1GR",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/PR)-158",
+      "nama_produk": "PANGSIT (270 GR)",
+      "kategori": "COGS Food",
+      "uom": "PACK @50pcs",
+      "qty_per_uom": "50",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/PUK-159",
+      "nama_produk": "PAPRIKA BUBUK",
+      "kategori": "COGS Food",
+      "uom": "RENCENG @12pcs",
+      "qty_per_uom": "12",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/PUK-160",
+      "nama_produk": "PARSLEY BUBUK",
+      "kategori": "COGS Food",
+      "uom": "GR @1GR",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/PSH-161",
+      "nama_produk": "PARSLEY FRESH",
+      "kategori": "COGS Food",
+      "uom": "PACK @250 gr",
+      "qty_per_uom": "250",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/PAN-162",
+      "nama_produk": "PASTA PANDAN",
+      "kategori": "COGS Food",
+      "uom": "GR @1GR",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/PNG-163",
+      "nama_produk": "PEWARNA KUNING",
+      "kategori": "COGS Food",
+      "uom": "PACK @30 GR",
+      "qty_per_uom": "30",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/PCY-164",
+      "nama_produk": "POTATO WEDGEST SPICY",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/RRY-165",
+      "nama_produk": "ROSEMARY",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/RTE-166",
+      "nama_produk": "ROTI BAGUETTE",
+      "kategori": "COGS Food",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/RAR-167",
+      "nama_produk": "ROTI TAWAR",
+      "kategori": "COGS Food",
+      "uom": "PACK @10pcs",
+      "qty_per_uom": "10",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/SAN-168",
+      "nama_produk": "SANTAN",
+      "kategori": "COGS Food",
+      "uom": "L @1000ml",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "501/SOK-169",
+      "nama_produk": "SAOS BANGKOK",
+      "kategori": "COGS Food",
+      "uom": "GR @1GR",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/SET-170",
+      "nama_produk": "SAOS SACHET",
+      "kategori": "COGS Food",
+      "uom": "SACHET @1PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/SBQ-171",
+      "nama_produk": "SAUCE BBQ",
+      "kategori": "COGS Food",
+      "uom": "PACK @100 GR",
+      "qty_per_uom": "100",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/SSE-172",
+      "nama_produk": "SAUCE BOLOGNESE",
+      "kategori": "COGS Food",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/SAT-173",
+      "nama_produk": "SAUCE CURROS COKLAT",
+      "kategori": "COGS Food",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/SAT-174",
+      "nama_produk": "SAUCE CURROS COKLAT",
+      "kategori": "COGS Food",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/SSU-175",
+      "nama_produk": "SAUCE CURROS TIRAMISU",
+      "kategori": "COGS Food",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/SAL-176",
+      "nama_produk": "SAUCE SAMBAL",
+      "kategori": "COGS Food",
+      "uom": "JRIGEN @5500 ML",
+      "qty_per_uom": "5500",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "501/SAR-177",
+      "nama_produk": "SAUCE TARTAR",
+      "kategori": "COGS Food",
+      "uom": "GR @1GR",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/SRI-178",
+      "nama_produk": "SAUCE TIRAM SAORI",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/SRI-179",
+      "nama_produk": "SAUCE TIRAM SAORI",
+      "kategori": "COGS Food",
+      "uom": "JRIGEN @5500 ML",
+      "qty_per_uom": "5500",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "501/SAM-180",
+      "nama_produk": "SAYAP AYAM",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/SDA-181",
+      "nama_produk": "SELADA",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/SNE-182",
+      "nama_produk": "SELADA ROMAINE",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/SRI-183",
+      "nama_produk": "SELEDRI",
+      "kategori": "COGS Food",
+      "uom": "PACK @250 gr",
+      "qty_per_uom": "250",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/SEH-184",
+      "nama_produk": "SEREH",
+      "kategori": "COGS Food",
+      "uom": "PACK @100 GR",
+      "qty_per_uom": "100",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/SRI-185",
+      "nama_produk": "SHUSI NORI",
+      "kategori": "COGS Food",
+      "uom": "PACK @20pcs",
+      "qty_per_uom": "20",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/SKM-186",
+      "nama_produk": "SKM",
+      "kategori": "COGS Food",
+      "uom": "PACK @300 ML",
+      "qty_per_uom": "300",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "501/SEF-187",
+      "nama_produk": "SMOOKED BEEF",
+      "kategori": "COGS Food",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/SAX-188",
+      "nama_produk": "SMOOKED BEEF DELIMAX",
+      "kategori": "COGS Food",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/SIS-189",
+      "nama_produk": "SOSIS",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/STI-190",
+      "nama_produk": "SPAGHETTI",
+      "kategori": "COGS Food",
+      "uom": "PACK @1000 Gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/SLL-191",
+      "nama_produk": "SPRING ROLL",
+      "kategori": "COGS Food",
+      "uom": "PACK @20GR",
+      "qty_per_uom": "20",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/SRY-192",
+      "nama_produk": "STRAWBERRY",
+      "kategori": "COGS Food",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/SUK-193",
+      "nama_produk": "SUSU BUBUK",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/SHT-194",
+      "nama_produk": "SUSU UHT",
+      "kategori": "COGS Food",
+      "uom": "L @1000ml",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "501/TCI-195",
+      "nama_produk": "TAHU ACI",
+      "kategori": "COGS Food",
+      "uom": "RENCENG @12pcs",
+      "qty_per_uom": "12",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/TGE-196",
+      "nama_produk": "TAUGE",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/TUR-197",
+      "nama_produk": "TELUR",
+      "kategori": "COGS Food",
+      "uom": "PETI @10000 GR",
+      "qty_per_uom": "10000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/TIN-198",
+      "nama_produk": "TELUR ASIN",
+      "kategori": "COGS Food",
+      "uom": "BUAH @1PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/TAS-199",
+      "nama_produk": "TEPUNG BERAS",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/TRA-200",
+      "nama_produk": "TEPUNG CAKRA",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/TBE-201",
+      "nama_produk": "TEPUNG KOBE",
+      "kategori": "COGS Food",
+      "uom": "PACK @3000 GR",
+      "qty_per_uom": "3000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/TNA-202",
+      "nama_produk": "TEPUNG MAIZENA",
+      "kategori": "COGS Food",
+      "uom": "PACK @750 GR",
+      "qty_per_uom": "750",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/TAN-203",
+      "nama_produk": "TEPUNG MENDOAN",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/TTI-204",
+      "nama_produk": "TEPUNG ROTI",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/TRU-205",
+      "nama_produk": "TEPUNG SEGITIGA BIRU",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/TRA-206",
+      "nama_produk": "TEPUNG TEMPURA",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/TSI-207",
+      "nama_produk": "TERASI",
+      "kategori": "COGS Food",
+      "uom": "ML @100ml",
+      "qty_per_uom": "100",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "501/TME-208",
+      "nama_produk": "THYME",
+      "kategori": "COGS Food",
+      "uom": "GR @80 GR",
+      "qty_per_uom": "80",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/TUN-209",
+      "nama_produk": "TIMUN",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/TRY-210",
+      "nama_produk": "TOMAT CHERRY",
+      "kategori": "COGS Food",
+      "uom": "PACK @250 gr",
+      "qty_per_uom": "250",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/TLA-211",
+      "nama_produk": "TORTILLA",
+      "kategori": "COGS Food",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/TUK-212",
+      "nama_produk": "TRUFFLE BUBUK",
+      "kategori": "COGS Food",
+      "uom": "GR @1GR",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/TSA-213",
+      "nama_produk": "TRUFFLE SALSA",
+      "kategori": "COGS Food",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/VCE-214",
+      "nama_produk": "VANILLA ESSENCE",
+      "kategori": "COGS Food",
+      "uom": "pack @60ML",
+      "qty_per_uom": "60",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "501/VLI-215",
+      "nama_produk": "VERMICELLI",
+      "kategori": "COGS Food",
+      "uom": "PACK @250 gr",
+      "qty_per_uom": "250",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/WAM-216",
+      "nama_produk": "WIJEN HITAM",
+      "kategori": "COGS Food",
+      "uom": "PACK @250 gr",
+      "qty_per_uom": "250",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/WIH-217",
+      "nama_produk": "WIJEN PUTIH",
+      "kategori": "COGS Food",
+      "uom": "PACK @100 GR",
+      "qty_per_uom": "100",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/WEL-218",
+      "nama_produk": "WORTEL",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/GAH-219",
+      "nama_produk": "GULA MERAH",
+      "kategori": "COGS Food",
+      "uom": "PACK @1000 Gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/UIL-220",
+      "nama_produk": "UDANG KECIL",
+      "kategori": "COGS Food",
+      "uom": "PACK @250 gr",
+      "qty_per_uom": "250",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/KEK-221",
+      "nama_produk": "KLEWEK",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/KRI-222",
+      "nama_produk": "KEMIRI",
+      "kategori": "COGS Food",
+      "uom": "GR @1GR",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/BAS-223",
+      "nama_produk": "BAWANG MERAH KUPAS",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/BAS-224",
+      "nama_produk": "BAWANG PUTIH KUPAS",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/MLY-225",
+      "nama_produk": "MANUAL BREW DAILY",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/MAL-226",
+      "nama_produk": "MANUAL BREW SEASONAL",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/MIC-227",
+      "nama_produk": "MANUAL BREW EXOTIC",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/CEW-228",
+      "nama_produk": "COLDBREW",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/EOT-229",
+      "nama_produk": "EXTRA SHOOT",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/ECE-230",
+      "nama_produk": "EXTRA ICE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/EAM-231",
+      "nama_produk": "EXTRA ICE CREAM",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/AXE-232",
+      "nama_produk": "ALAS COFFEE MAXE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/ELE-233",
+      "nama_produk": "ESPRESSO SINGLE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/ELE-234",
+      "nama_produk": "ESPRESSO DOUBLE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/CNO-235",
+      "nama_produk": "CAPPUCINO",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/ATO-236",
+      "nama_produk": "AFFOGATO",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/COT-237",
+      "nama_produk": "COFFEE LATTE HOT",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/CCE-238",
+      "nama_produk": "COFFEE LATTE ICE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/CAL-239",
+      "nama_produk": "CAFFEE LATTE SEASONAL",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/CCE-240",
+      "nama_produk": "CAFFEE LATTE SEASONAL ICE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/CAL-241",
+      "nama_produk": "CAPPUCINO SEASONAL",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/ACE-242",
+      "nama_produk": "AMERICANO ICE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/AOT-243",
+      "nama_produk": "AMERICANO HOT",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/AAL-244",
+      "nama_produk": "AMERICANO SEASONAL",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/DLY-245",
+      "nama_produk": "DIRTY LATTEE DAILY",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/DAL-246",
+      "nama_produk": "DIRTY LATTE SEASONAL",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/VCE-247",
+      "nama_produk": "VANILLA LATTEE ICE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/VOT-248",
+      "nama_produk": "VANILLA LATTEE HOT",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/MNO-249",
+      "nama_produk": "MOCHACCINO",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/CCE-250",
+      "nama_produk": "CARAMEL LATTE ICE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/COT-251",
+      "nama_produk": "CARAMEL LATTE HOT",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/WCE-252",
+      "nama_produk": "WALNUT LATTE ICE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/WOT-253",
+      "nama_produk": "WALNUT LATTEE HOT",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/BEE-254",
+      "nama_produk": "BUTTERSCOTH ICE COFFEE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/HAL-255",
+      "nama_produk": "HOUSE RUM REGAL",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/IS -256",
+      "nama_produk": "ICE COFFEE ALAS",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/CEE-257",
+      "nama_produk": "COCONUT ICE COFFEE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/BEE-258",
+      "nama_produk": "BANANA ICE COFFEE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/CEE-259",
+      "nama_produk": "CREME BRULEE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/STH-260",
+      "nama_produk": "SALTED BUTTERSCOTH",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/OEW-261",
+      "nama_produk": "ORIGIONAL MILK BREW",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/CEW-262",
+      "nama_produk": "CHOCO MILK BREW",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/PEW-263",
+      "nama_produk": "PISTACHIO MILK BREW",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/CCE-264",
+      "nama_produk": "CHOCOLATE ICE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/COT-265",
+      "nama_produk": "CHOCOLATE HOT",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/TCE-266",
+      "nama_produk": "TARO ICE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/TOT-267",
+      "nama_produk": "TARO HOT",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/RCE-268",
+      "nama_produk": "RED VELVET ICE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/ROT-269",
+      "nama_produk": "RED VELVET HOT",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/MCE-270",
+      "nama_produk": "MATCHA ICE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/MOT-271",
+      "nama_produk": "MATCHA HOT",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/KE -272",
+      "nama_produk": "KLEPON ICE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/KOT-273",
+      "nama_produk": "KLOPON HOT",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/CCE-274",
+      "nama_produk": "CHARCOAL ICE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/COT-275",
+      "nama_produk": "CHARCOAL HOT",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/FGO-276",
+      "nama_produk": "FLAMINGO",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/PER-277",
+      "nama_produk": "PINK BOOSTER",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/CCE-278",
+      "nama_produk": "CHOCO BANANA ICE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/MER-279",
+      "nama_produk": "MINERAL WATER",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/LCE-280",
+      "nama_produk": "LEMON TEA ICE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/LOT-281",
+      "nama_produk": "LEMON TEA HOT",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/LCE-282",
+      "nama_produk": "LYCHEE TEA ICE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/LOT-283",
+      "nama_produk": "LYCHEE TEA HOT",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/SCE-284",
+      "nama_produk": "STRAWBERRY TEA ICE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/SOT-285",
+      "nama_produk": "STRAWBERRY TEA HOT",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/SAM-286",
+      "nama_produk": "SUGAR BEADS ICE CREAM",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/TNY-287",
+      "nama_produk": "THE HARMONY",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/GRA-288",
+      "nama_produk": "GELORA",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/SDS-289",
+      "nama_produk": "SUGAR BEADS",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/SOT-290",
+      "nama_produk": "SUGAR BEADS HOT",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/SDS-291",
+      "nama_produk": "STRAWBERRY FIELDS",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/SOT-292",
+      "nama_produk": "STRAWBERRY FIELDS HOT",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/VE -293",
+      "nama_produk": "VANILLA ROSE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/VOT-294",
+      "nama_produk": "VANILLA ROSE HOT",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/TMS-295",
+      "nama_produk": "TROPICAL DREAMS",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/TOT-296",
+      "nama_produk": "TROPICAL DREAMS HOT",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/OST-297",
+      "nama_produk": "ORANGE BOOST",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/SST-298",
+      "nama_produk": "SUNNY BOOST",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/LER-299",
+      "nama_produk": "LAGER",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/ILE-300",
+      "nama_produk": "ISLAND ALE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/ELE-301",
+      "nama_produk": "EASY ALE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/I.A-302",
+      "nama_produk": "I.P.A",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/SZY-303",
+      "nama_produk": "SESSION HAZY",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/LOR-304",
+      "nama_produk": "LEMON & LIME FLAVOR",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/AAI-305",
+      "nama_produk": "APPLE,GINGER & ACAI",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/POR-306",
+      "nama_produk": "PASSIONFRUIT & GUAVA FLAVOR",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/LSE-307",
+      "nama_produk": "LYCHEE & ROSE",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/EG)-308",
+      "nama_produk": "EXPLORE TGE TASTE (BUNDLING)",
+      "kategori": "COGS Drinks",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/MSE-309",
+      "nama_produk": "MAC & CHEESE",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/STE-310",
+      "nama_produk": "SPAGHETTI AGLIO FRAGRANTE",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/FDO-311",
+      "nama_produk": "FETTUCINE ALFREDO",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/MCE-312",
+      "nama_produk": "MENTAI BUTTER RICE",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/CET-313",
+      "nama_produk": "CHICKEN CURRY CUTLET",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/ACE-314",
+      "nama_produk": "ALAS FRIED RICE",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/SEF-315",
+      "nama_produk": "SWEET SAVORY BEEF",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/CAH-316",
+      "nama_produk": "CHICKEN SAMBAL MATAH",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/CYO-317",
+      "nama_produk": "CHICKEN EGG MAYO",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/CGG-318",
+      "nama_produk": "CHICKHEN SALTED EGG",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/BRS-319",
+      "nama_produk": "BEEF HOT CHILI PEPPERS",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/MSU-320",
+      "nama_produk": "MENTAI KATSU",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/RAH-321",
+      "nama_produk": "RAWON ABAH",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/SYA-322",
+      "nama_produk": "SOTO KOYA",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/T 1-323",
+      "nama_produk": "TELOR 1",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/T/2-324",
+      "nama_produk": "TELOR 1/2",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/S 1-325",
+      "nama_produk": "SALTED EGG 1",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/S/2-326",
+      "nama_produk": "SALTED EGG 1/2",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/SAL-327",
+      "nama_produk": "SAMBAL",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/GAD-328",
+      "nama_produk": "GARLIC CHESE BREAD",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/SGS-329",
+      "nama_produk": "SPICY CHICKEN WINGS",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/AER-330",
+      "nama_produk": "ALAS PLATRER",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/LER-331",
+      "nama_produk": "LOCAL PLATTER",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/NPY-332",
+      "nama_produk": "NORI CRISPY",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/OGS-333",
+      "nama_produk": "ONION RINGS",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/CES-334",
+      "nama_produk": "CRISPY POTATO WEDGES",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/COL-335",
+      "nama_produk": "CRISP EN ROL",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/FSE-336",
+      "nama_produk": "FRENCH FRIES BOLOGNESE",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/FS -337",
+      "nama_produk": "FRENCH FRIES",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/CAD-338",
+      "nama_produk": "CAESAR SALAD",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/RAD-339",
+      "nama_produk": "ROASTED SESAME SALAD",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/LST-340",
+      "nama_produk": "LAVA MILO TOAST",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/OOS-341",
+      "nama_produk": "ONE BITE CHUROS",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/TLE-342",
+      "nama_produk": "TIRAMISU TWIST WAFFLE",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/KLE-343",
+      "nama_produk": "KITKAT KRAZY WAFFLE",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/MLE-344",
+      "nama_produk": "MATCHA MADNESS WAFFLE",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/CST-345",
+      "nama_produk": "CHOCOLATE TOAST",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/CST-346",
+      "nama_produk": "CHESEE TOAST",
+      "kategori": "COGS Food",
+      "uom": "",
+      "qty_per_uom": "",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "503/CER-347",
+      "nama_produk": "CREAMER",
+      "kategori": "COGS Drinks",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/DTE-348",
+      "nama_produk": "DILLCO CHOCOLATE",
+      "kategori": "COGS Drinks",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/SFM-349",
+      "nama_produk": "SUSU DISTILASI FM",
+      "kategori": "COGS Drinks",
+      "uom": "L @1000ml",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "503/BAL-350",
+      "nama_produk": "BUAH JERUK LOKAL",
+      "kategori": "COGS Drinks",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/ODS-351",
+      "nama_produk": "OZA TEA STRAWBERRY FIELDS",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/OSE-352",
+      "nama_produk": "OZA TEA VANILLA ROSE",
+      "kategori": "COGS Drinks",
+      "uom": "GR @1GR",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/TAM-353",
+      "nama_produk": "TROPICAL DREAM",
+      "kategori": "COGS Drinks",
+      "uom": "GR @1GR",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/KAY-354",
+      "nama_produk": "KEJU SPREAD DAY",
+      "kategori": "COGS Food",
+      "uom": "PACK @160 Gr",
+      "qty_per_uom": "160",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/GKG-355",
+      "nama_produk": "GAS 12KG",
+      "kategori": "COGS Food",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/KNG-356",
+      "nama_produk": "KERUPUK UDANG",
+      "kategori": "COGS Food",
+      "uom": "PACK @250 gr",
+      "qty_per_uom": "250",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/CZE-357",
+      "nama_produk": "COKLAT GLAZE",
+      "kategori": "COGS Food",
+      "uom": "PACK @1000 Gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/GER-358",
+      "nama_produk": "GARLIK PODER",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "506/CUP-359",
+      "nama_produk": "CUP",
+      "kategori": "COGS Condiments",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "505/ROK-360",
+      "nama_produk": "ROKOK",
+      "kategori": "COGS Variance",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "503/Aai-361",
+      "nama_produk": "Apple,Ginger & Acai",
+      "kategori": "COGS Drinks",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "503/Lme-362",
+      "nama_produk": "Lemon & Lime",
+      "kategori": "COGS Drinks",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "503/Pva-363",
+      "nama_produk": "Passionfruit & Guava",
+      "kategori": "COGS Drinks",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "503/RRY-364",
+      "nama_produk": "ROSEMARY",
+      "kategori": "COGS Drinks",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "503/KZY-365",
+      "nama_produk": "KURA SEASEON HAZY",
+      "kategori": "COGS Drinks",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "503/KLE-366",
+      "nama_produk": "KURA ISLAND ALLE",
+      "kategori": "COGS Drinks",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "503/KER-367",
+      "nama_produk": "KURA LAGER",
+      "kategori": "COGS Drinks",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "503/KLE-368",
+      "nama_produk": "KURA EASY ALE",
+      "kategori": "COGS Drinks",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "610/LIR-369",
+      "nama_produk": "LISTRIK DAN AIR",
+      "kategori": "UTILITIES",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "614/WFI-370",
+      "nama_produk": "WIFI",
+      "kategori": "TELEPHONE",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "506/OAR-371",
+      "nama_produk": "OPRASIONAL AREA DAN BAR",
+      "kategori": "COGS Condiments",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "506/OEN-372",
+      "nama_produk": "OPRASIONAL KITCHEN",
+      "kategori": "COGS Condiments",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "615/BIN-373",
+      "nama_produk": "BENSIN",
+      "kategori": "TRANSPORTATION & FREIGHT",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "802/GAN-374",
+      "nama_produk": "GO CLEAN",
+      "kategori": "Cleaning Supplies",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "704/BND-375",
+      "nama_produk": "BAND",
+      "kategori": "ADVERTISING & PROMOTION",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "703/SWC-376",
+      "nama_produk": "SEDOT WC",
+      "kategori": "REPAIR & MAINTENANCE",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "703/SAC-377",
+      "nama_produk": "SERVICE AC",
+      "kategori": "REPAIR & MAINTENANCE",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "703/TNG-378",
+      "nama_produk": "TUKANG",
+      "kategori": "REPAIR & MAINTENANCE",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "615/LIN-379",
+      "nama_produk": "LAIN LAIN",
+      "kategori": "TRANSPORTATION & FREIGHT",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "615/BIZ-380",
+      "nama_produk": "BAYAR UTANG AIZ",
+      "kategori": "TRANSPORTATION & FREIGHT",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "616/STP-381",
+      "nama_produk": "STAFF COST HANGGAR TP",
+      "kategori": "STAFF COST",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/UAR-382",
+      "nama_produk": "UDANG BESAR",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "503/GON-383",
+      "nama_produk": "GALON",
+      "kategori": "COGS Drinks",
+      "uom": "GALON @19000 ML",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "506/KAL-384",
+      "nama_produk": "KERTAS TERMAL",
+      "kategori": "COGS Condiments",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "502/PLA-385",
+      "nama_produk": "PENGHARUM RUANGAN STELLA",
+      "kategori": "COGS Add On",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "506/TAG-386",
+      "nama_produk": "TRASH BAG",
+      "kategori": "COGS Condiments",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/MNG-387",
+      "nama_produk": "MUNCANG",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "506/PKG-388",
+      "nama_produk": "PLASTICK BOYO 1KG",
+      "kategori": "COGS Condiments",
+      "uom": "PACK @100pcs",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "506/STH-389",
+      "nama_produk": "SUNLIGTH",
+      "kategori": "COGS Condiments",
+      "uom": "L @1000ml",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "501/HER-390",
+      "nama_produk": "HMO BURGER",
+      "kategori": "COGS Food",
+      "uom": "PACK @250 gr",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "506/GLE-391",
+      "nama_produk": "GAS PORTABLE",
+      "kategori": "COGS Condiments",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "503/SCH-392",
+      "nama_produk": "SHOTT TRIPLE PEACH",
+      "kategori": "COGS Drinks",
+      "uom": "BOTOL @1500ML",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "802/LRY-393",
+      "nama_produk": "LAUNDRY",
+      "kategori": "Cleaning Supplies",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "804/BIR-394",
+      "nama_produk": "BOX BENING KASIR",
+      "kategori": "Other Supplies",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "801/FPY-395",
+      "nama_produk": "FOTOCOPY",
+      "kategori": "Stationeries",
+      "uom": "UNIT @1",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "616/SET-396",
+      "nama_produk": "STAFF COST KLEBET",
+      "kategori": "STAFF COST",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "615/PIR-397",
+      "nama_produk": "PARKIR",
+      "kategori": "TRANSPORTATION & FREIGHT",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "702/IPL-398",
+      "nama_produk": "IPL",
+      "kategori": "SUNDRISE",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "802/San-399",
+      "nama_produk": "Sarung Tangan",
+      "kategori": "Cleaning Supplies",
+      "uom": "PACK @100pcs",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "802/PEL-400",
+      "nama_produk": "PRIMA LANTAI APEL",
+      "kategori": "Cleaning Supplies",
+      "uom": "JRIGEN @5500 ML",
+      "qty_per_uom": "5500",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "802/CNG-401",
+      "nama_produk": "CLING REF KUNING",
+      "kategori": "Cleaning Supplies",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "802/PON-402",
+      "nama_produk": "PRIMA LANTAI LEMON",
+      "kategori": "Cleaning Supplies",
+      "uom": "JRIGEN @5500 ML",
+      "qty_per_uom": "5500",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "802/PLE-403",
+      "nama_produk": "PAKET MULTIFOLD RED 20PK - 2PK BUNDLE",
+      "kategori": "Cleaning Supplies",
+      "uom": "PACK @20pcs",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PACK"
+    },
+    {
+      "kode_produk": "804/MIN-404",
+      "nama_produk": "MEMBER INTISARI ADMIN",
+      "kategori": "Other Supplies",
+      "uom": "UNIT @1",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "703/IER-405",
+      "nama_produk": "IURAN SAMPAH BULAN SEPTEMBER",
+      "kategori": "REPAIR & MAINTENANCE",
+      "uom": "UNIT @1",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "801/TT -406",
+      "nama_produk": "THERMAL BLUE PRINT",
+      "kategori": "Stationeries",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/DOT-407",
+      "nama_produk": "DELMONTE XTR HOT",
+      "kategori": "COGS Food",
+      "uom": "JRIGEN @5500 ML",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/PK -408",
+      "nama_produk": "PASEO TISU MINYAK",
+      "kategori": "COGS Food",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "801/FIR-409",
+      "nama_produk": "FC REKAPAN KASIR",
+      "kategori": "Stationeries",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/TUH-410",
+      "nama_produk": "TAWAR SUSU A UTUH",
+      "kategori": "COGS Food",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/BTE-411",
+      "nama_produk": "BAGUETTE",
+      "kategori": "COGS Food",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "804/K30-412",
+      "nama_produk": "KRESEK SABLON 30",
+      "kategori": "Other Supplies",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/GV -413",
+      "nama_produk": "GOLDEN SWEET POV .V",
+      "kategori": "COGS Food",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/K0R-414",
+      "nama_produk": "KITKAT MILK CHOC 4F 350R",
+      "kategori": "COGS Food",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "610/LKG-415",
+      "nama_produk": "LPG 12KG",
+      "kategori": "UTILITIES",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/CAH-416",
+      "nama_produk": "CABE RAWIT MERAH",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/ST -417",
+      "nama_produk": "SUSU INDOMILK UHT",
+      "kategori": "COGS Food",
+      "uom": "PACK @1000ML",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "501/KLI-418",
+      "nama_produk": "KUPU PASTA 60ML VANELI",
+      "kategori": "COGS Food",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/KUR-419",
+      "nama_produk": "KUPU PM KUNING TELUR",
+      "kategori": "COGS Food",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/L00-420",
+      "nama_produk": "LAFONTE CHIEFERI 500",
+      "kategori": "COGS Food",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/LNE-421",
+      "nama_produk": "LAFONTE FETTUCINE",
+      "kategori": "COGS Food",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/LTI-422",
+      "nama_produk": "LAFONTE SPAGETTI",
+      "kategori": "COGS Food",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "503/SAN-423",
+      "nama_produk": "SEDOTAN",
+      "kategori": "COGS Drinks",
+      "uom": "PACK 1",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PACK"
+    },
+    {
+      "kode_produk": "501/GCY-424",
+      "nama_produk": "GOLDENFILL CHOCOCRUNCY",
+      "kategori": "COGS Food",
+      "uom": "PACK @1000 Gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "802/HAP-425",
+      "nama_produk": "HANDSOAP",
+      "kategori": "Cleaning Supplies",
+      "uom": "JRIGEN @5500 ML",
+      "qty_per_uom": "5500",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "802/SNG-426",
+      "nama_produk": "SABUN CUCI PIRING",
+      "kategori": "Cleaning Supplies",
+      "uom": "JRIGEN @5500 ML",
+      "qty_per_uom": "5500",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "/RND-427",
+      "nama_produk": "REFUND",
+      "kategori": "BANK SETTLEMENT",
+      "uom": "LAINNYA",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/KIN-428",
+      "nama_produk": "KECAP ASIIN",
+      "kategori": "COGS Food",
+      "uom": "BOTOL @800Ml",
+      "qty_per_uom": "800",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "616/SDA-429",
+      "nama_produk": "STAFF COST YUDA",
+      "kategori": "STAFF COST",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "502/PNG-430",
+      "nama_produk": "PACKING",
+      "kategori": "COGS Add On",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/SIS-431",
+      "nama_produk": "SUSU KENTAL MANIS",
+      "kategori": "COGS Food",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/MAN-432",
+      "nama_produk": "MIE INSTAN",
+      "kategori": "COGS Food",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/CAT-433",
+      "nama_produk": "CRUMBLE COKLAT",
+      "kategori": "COGS Food",
+      "uom": "PACK @250 gr",
+      "qty_per_uom": "250",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/TZE-434",
+      "nama_produk": "TIRAMISU GLAZE",
+      "kategori": "COGS Food",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/GZE-435",
+      "nama_produk": "GREEN TEA GLAZE",
+      "kategori": "COGS Food",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/CIP-436",
+      "nama_produk": "CHOCOCHIP",
+      "kategori": "COGS Food",
+      "uom": "PACK @500GR",
+      "qty_per_uom": "500",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "702/SAH-437",
+      "nama_produk": "SEDEKAH",
+      "kategori": "SUNDRISE",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "801/PEN-438",
+      "nama_produk": "PULPEN",
+      "kategori": "Stationeries",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/BLP-439",
+      "nama_produk": "BLP",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/LOS-440",
+      "nama_produk": "LAOS",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "501/SNG-441",
+      "nama_produk": "SHOESTRING",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "802/SNI-442",
+      "nama_produk": "SABUN EKOMONI",
+      "kategori": "Cleaning Supplies",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "803/SPU-443",
+      "nama_produk": "SENDOK GARPU",
+      "kategori": "Smallwares Supplies",
+      "uom": "PACK 1",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PACK"
+    },
+    {
+      "kode_produk": "804/VOS-444",
+      "nama_produk": "VACUM EMBOS",
+      "kategori": "Other Supplies",
+      "uom": "PACK @20 PCS",
+      "qty_per_uom": "25",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "503/HRO-445",
+      "nama_produk": "HAVIITRO",
+      "kategori": "COGS Drinks",
+      "uom": "DUS @24 PCS",
+      "qty_per_uom": "24",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/WAM-446",
+      "nama_produk": "WHIPCREAM",
+      "kategori": "COGS Food",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "506/PWL-447",
+      "nama_produk": "PAPPER BOWL",
+      "kategori": "COGS Condiments",
+      "uom": "BOTOL @600 ML",
+      "qty_per_uom": "600",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "506/SUP-448",
+      "nama_produk": "SAUCE CUP",
+      "kategori": "COGS Condiments",
+      "uom": "pack @60ML",
+      "qty_per_uom": "60",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "506/CNG-449",
+      "nama_produk": "CUP PUDDING",
+      "kategori": "COGS Condiments",
+      "uom": "PACK @1000 Gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "804/PNG-450",
+      "nama_produk": "PAYA PENGGEMUK DAGING",
+      "kategori": "Other Supplies",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/SUM-451",
+      "nama_produk": "SUMSUM",
+      "kategori": "COGS Food",
+      "uom": "PACK 1",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PACK"
+    },
+    {
+      "kode_produk": "503/SIK-452",
+      "nama_produk": "SEDOTAN PLASTIK",
+      "kategori": "COGS Drinks",
+      "uom": "PACK @20pcs",
+      "qty_per_uom": "20",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/LAK-453",
+      "nama_produk": "LIVI TISU MINYAK",
+      "kategori": "COGS Food",
+      "uom": "PACK 1",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PACK"
+    },
+    {
+      "kode_produk": "804/LUN-454",
+      "nama_produk": "LIFEBOY SABUN",
+      "kategori": "Other Supplies",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/BON-455",
+      "nama_produk": "BUMBU RAWON",
+      "kategori": "COGS Food",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/PAM-456",
+      "nama_produk": "PAHA AYAM",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "616/STO-457",
+      "nama_produk": "STAFF COST VITO",
+      "kategori": "STAFF COST",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "803/FER-458",
+      "nama_produk": "FROTHER",
+      "kategori": "Smallwares Supplies",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "803/CDY-459",
+      "nama_produk": "CETAKAN BAG CANDY",
+      "kategori": "Smallwares Supplies",
+      "uom": "PACK @100pcs",
+      "qty_per_uom": "100",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "802/KNG-460",
+      "nama_produk": "KAWAT CUCI PIRING",
+      "kategori": "Cleaning Supplies",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "804/TD -461",
+      "nama_produk": "TRAY ANTISKID",
+      "kategori": "Other Supplies",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "802/SPU-462",
+      "nama_produk": "SAPU",
+      "kategori": "Cleaning Supplies",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "802/MOP-463",
+      "nama_produk": "MICROFIBER MOP",
+      "kategori": "Cleaning Supplies",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "804/BER-464",
+      "nama_produk": "BOX CONTAINER",
+      "kategori": "Other Supplies",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/KEZ-465",
+      "nama_produk": "KABEL TIEZ",
+      "kategori": "COGS Food",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "801/STE-466",
+      "nama_produk": "STICKYNOTE",
+      "kategori": "Stationeries",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "801/MOY-467",
+      "nama_produk": "MESIN TAPE KENJOY",
+      "kategori": "Stationeries",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "801/ISI-468",
+      "nama_produk": "ISOLASI",
+      "kategori": "Stationeries",
+      "uom": "PACK 1",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PACK"
+    },
+    {
+      "kode_produk": "801/ZER-469",
+      "nama_produk": "ZIPPER",
+      "kategori": "Stationeries",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "801/T X-470",
+      "nama_produk": "TIP X",
+      "kategori": "Stationeries",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "802/SNG-471",
+      "nama_produk": "SPON CUCI PIRING",
+      "kategori": "Cleaning Supplies",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/BID-472",
+      "nama_produk": "BROWN SUGAR LIQUID",
+      "kategori": "COGS Food",
+      "uom": "BOTOL @1500ML",
+      "qty_per_uom": "1500",
+      "base_uom_aktual": "ML"
+    },
+    {
+      "kode_produk": "501/KIT-473",
+      "nama_produk": "KULIT PANGSIT",
+      "kategori": "COGS Food",
+      "uom": "PACK 1",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PACK"
+    },
+    {
+      "kode_produk": "501/KIX-474",
+      "nama_produk": "KEJU PREMIX",
+      "kategori": "COGS Food",
+      "uom": "PACK @150 GR",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PACK"
+    },
+    {
+      "kode_produk": "804/KK -475",
+      "nama_produk": "KRESEK",
+      "kategori": "Other Supplies",
+      "uom": "PACK 1",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PACK"
+    },
+    {
+      "kode_produk": "501/DTI-476",
+      "nama_produk": "DELMONTE SAUS SPAGHETTI",
+      "kategori": "COGS Food",
+      "uom": "PACK @250 gr",
+      "qty_per_uom": "250",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "616/SAR-477",
+      "nama_produk": "STAFF COST HANGGAR",
+      "kategori": "STAFF COST",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "616/SYO-478",
+      "nama_produk": "STAFF COST WOYO",
+      "kategori": "STAFF COST",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "616/SNA-479",
+      "nama_produk": "STAFF COST WINA",
+      "kategori": "STAFF COST",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "616/SAR-480",
+      "nama_produk": "STAFF COST ANHAR",
+      "kategori": "STAFF COST",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "616/SKA-481",
+      "nama_produk": "STAFF COST FRISKA",
+      "kategori": "STAFF COST",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "616/SEL-482",
+      "nama_produk": "STAFF COST IREL",
+      "kategori": "STAFF COST",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "616/SIS-483",
+      "nama_produk": "STAFF COST ADHIS",
+      "kategori": "STAFF COST",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "616/SDE-484",
+      "nama_produk": "STAFF COST ADE",
+      "kategori": "STAFF COST",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "616/SAN-485",
+      "nama_produk": "STAFF COST IWAN",
+      "kategori": "STAFF COST",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "616/SIN-486",
+      "nama_produk": "STAFF COST ALVIN",
+      "kategori": "STAFF COST",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "616/SAK-487",
+      "nama_produk": "STAFF COST ROZAK",
+      "kategori": "STAFF COST",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "616/SKO-488",
+      "nama_produk": "STAFF COST ARIKO",
+      "kategori": "STAFF COST",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "616/STI-489",
+      "nama_produk": "STAFF COST ASTI",
+      "kategori": "STAFF COST",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "616/SIA-490",
+      "nama_produk": "STAFF COST SANIA",
+      "kategori": "STAFF COST",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "616/SYA-491",
+      "nama_produk": "STAFF COST RAYA",
+      "kategori": "STAFF COST",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "616/SID-492",
+      "nama_produk": "STAFF COST APID",
+      "kategori": "STAFF COST",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "616/SKI-493",
+      "nama_produk": "STAFF COST RIZKI",
+      "kategori": "STAFF COST",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "616/SEL-494",
+      "nama_produk": "STAFF COST FADEL",
+      "kategori": "STAFF COST",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/KCE-495",
+      "nama_produk": "KEJU SLICE",
+      "kategori": "COGS Food",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "502/TJA-496",
+      "nama_produk": "TAS BELANJA",
+      "kategori": "COGS Add On",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "803/PAK-497",
+      "nama_produk": "PISAU STEAK",
+      "kategori": "Smallwares Supplies",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/CRK-498",
+      "nama_produk": "COLLINS GLAZE DIP DARK",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "none"
+    },
+    {
+      "kode_produk": "501/MUK-499",
+      "nama_produk": "MATCHA BUBUK",
+      "kategori": "COGS Food",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "501/KOL-500",
+      "nama_produk": "KERUPUK JENGKOL",
+      "kategori": "COGS Food",
+      "uom": "KG @1000gr",
+      "qty_per_uom": "1000",
+      "base_uom_aktual": "GR"
+    },
+    {
+      "kode_produk": "802/TR -501",
+      "nama_produk": "TISU DAPUR",
+      "kategori": "Cleaning Supplies",
+      "uom": "PACK 1",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PACK"
+    },
+    {
+      "kode_produk": "801/SAM-502",
+      "nama_produk": "SPIDOL HITAM",
+      "kategori": "Stationeries",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "801/SAH-503",
+      "nama_produk": "SPIDOL MERAH",
+      "kategori": "Stationeries",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "801/MEN-504",
+      "nama_produk": "MAP DOKUMEN",
+      "kategori": "Stationeries",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    },
+    {
+      "kode_produk": "801/SER-505",
+      "nama_produk": "STAPLER",
+      "kategori": "Stationeries",
+      "uom": "PCS @1 PCS",
+      "qty_per_uom": "1",
+      "base_uom_aktual": "PCS"
+    }
+  ],
+  "words": {
+    "DRIPP": [
+      "503/DEL-002",
+      "503/DLA-003",
+      "503/DTH-004",
+      "503/DEE-005",
+      "503/DCH-006",
+      "503/DLP-007",
+      "503/DER-008",
+      "503/DIO-010"
+    ],
+    "CARAMEL": [
+      "503/DEL-002",
+      "503/DEL-015",
+      "501/CEL-056",
+      "503/CCE-250",
+      "503/COT-251"
+    ],
+    "VANILLA": [
+      "503/DLA-003",
+      "503/OSE-041",
+      "503/ILA-057",
+      "501/VCE-214",
+      "503/VCE-247",
+      "503/VOT-248",
+      "503/VE -293",
+      "503/VOT-294",
+      "503/OSE-352"
+    ],
+    "BUTTERSCOTH": [
+      "503/DTH-004",
+      "503/BEE-254",
+      "503/STH-260"
+    ],
+    "LYCHEE": [
+      "503/DEE-005",
+      "503/LCE-282",
+      "503/LOT-283",
+      "503/LSE-307"
+    ],
+    "PEACH": [
+      "503/DCH-006",
+      "503/SCH-392"
+    ],
+    "STRAWBERRY": [
+      "503/DLP-007",
+      "503/MRY-017",
+      "503/BRY-047",
+      "501/SRY-192",
+      "503/SCE-284",
+      "503/SOT-285",
+      "503/SDS-291",
+      "503/SOT-292",
+      "503/ODS-351"
+    ],
+    "PULP": [
+      "503/DLP-007"
+    ],
+    "ELDERFLOWER": [
+      "503/DER-008"
+    ],
+    "DENALI": [
+      "503/DUM-009"
+    ],
+    "RUM": [
+      "503/DUM-009",
+      "503/HAL-255"
+    ],
+    "PISTACHIO": [
+      "503/DIO-010",
+      "503/PEW-263"
+    ],
+    "MONIN": [
+      "503/MHO-011",
+      "503/MES-012",
+      "503/MAT-013"
+    ],
+    "LEMON": [
+      "503/MHO-011",
+      "503/BON-050",
+      "503/LCE-280",
+      "503/LOT-281",
+      "503/LOR-304",
+      "503/Lme-362",
+      "802/PON-402"
+    ],
+    "RANTCHO": [
+      "503/MHO-011"
+    ],
+    "WALNUT": [
+      "503/MES-012",
+      "503/WCE-252",
+      "503/WOT-253"
+    ],
+    "BROWNIES": [
+      "503/MES-012"
+    ],
+    "COKLAT": [
+      "503/MAT-013",
+      "501/SAT-173",
+      "501/SAT-174",
+      "501/CZE-357",
+      "501/CAT-433"
+    ],
+    "DAVINCI": [
+      "503/DRD-014",
+      "503/DEL-015"
+    ],
+    "SHORTH": [
+      "503/DRD-014"
+    ],
+    "BEARD": [
+      "503/DRD-014"
+    ],
+    "SALTED": [
+      "503/DEL-015",
+      "503/STH-260",
+      "501/CGG-318",
+      "501/S 1-325",
+      "501/S/2-326"
+    ],
+    "STIRUP": [
+      "503/SAR-016"
+    ],
+    "COCONUT": [
+      "503/SAR-016",
+      "503/CEE-257"
+    ],
+    "SUGAR": [
+      "503/SAR-016",
+      "503/SAM-286",
+      "503/SDS-289",
+      "503/SOT-290",
+      "501/BID-472"
+    ],
+    "MARJAN": [
+      "503/MRY-017",
+      "503/MEE-018"
+    ],
+    "LYECHEE": [
+      "503/MEE-018",
+      "503/BEE-046"
+    ],
+    "SYRUP": [
+      "503/SNA-019"
+    ],
+    "BANANA": [
+      "503/SNA-019",
+      "503/BEE-258",
+      "503/CCE-278"
+    ],
+    "SEA": [
+      "503/ST -020"
+    ],
+    "SALT": [
+      "503/ST -020"
+    ],
+    "ASTERY": [
+      "503/AET-021",
+      "503/ARO-022"
+    ],
+    "RED": [
+      "503/AET-021",
+      "503/RCE-268",
+      "503/ROT-269",
+      "802/PLE-403"
+    ],
+    "VALVET": [
+      "503/AET-021"
+    ],
+    "TARO": [
+      "503/ARO-022",
+      "503/TCE-266",
+      "503/TOT-267"
+    ],
+    "DILLTEA": [
+      "503/DHA-023"
+    ],
+    "MATCHA": [
+      "503/DHA-023",
+      "501/CHA-093",
+      "503/MCE-270",
+      "503/MOT-271",
+      "501/MLE-344",
+      "501/MUK-499"
+    ],
+    "DILLCO": [
+      "503/DCO-024",
+      "503/DTE-348"
+    ],
+    "CHOCO": [
+      "503/DCO-024",
+      "503/CEW-262",
+      "503/CCE-278"
+    ],
+    "TOFFIN": [
+      "503/TAL-025",
+      "503/TON-026"
+    ],
+    "CHARCOAL": [
+      "503/TAL-025",
+      "503/CCE-274",
+      "503/COT-275"
+    ],
+    "KLEPON": [
+      "503/TON-026",
+      "503/KE -272"
+    ],
+    "SUSU": [
+      "503/SLD-027",
+      "503/SND-028",
+      "501/SUK-193",
+      "501/SHT-194",
+      "503/SFM-349",
+      "501/TUH-410",
+      "501/ST -417",
+      "501/SIS-431"
+    ],
+    "FM": [
+      "503/SLD-027",
+      "503/SFM-349"
+    ],
+    "GREEN": [
+      "503/SLD-027",
+      "501/GZE-435"
+    ],
+    "FIELD": [
+      "503/SLD-027"
+    ],
+    "UHT": [
+      "503/SND-028",
+      "501/SHT-194",
+      "501/ST -417"
+    ],
+    "DIAMOND": [
+      "503/SND-028"
+    ],
+    "RICH": [
+      "503/RLD-029",
+      "503/ROT-030"
+    ],
+    "GOLD": [
+      "503/RLD-029"
+    ],
+    "ICE": [
+      "503/ROT-030",
+      "503/OAM-042",
+      "503/ILA-057",
+      "501/IAM-111",
+      "503/ECE-230",
+      "503/EAM-231",
+      "503/CCE-238",
+      "503/CCE-240",
+      "503/ACE-242",
+      "503/VCE-247",
+      "503/CCE-250",
+      "503/WCE-252",
+      "503/BEE-254",
+      "503/IS -256",
+      "503/CEE-257",
+      "503/BEE-258",
+      "503/CCE-264",
+      "503/TCE-266",
+      "503/RCE-268",
+      "503/MCE-270",
+      "503/KE -272",
+      "503/CCE-274",
+      "503/CCE-278",
+      "503/LCE-280",
+      "503/LCE-282",
+      "503/SCE-284",
+      "503/SAM-286"
+    ],
+    "HOT": [
+      "503/ROT-030",
+      "503/COT-237",
+      "503/AOT-243",
+      "503/VOT-248",
+      "503/COT-251",
+      "503/WOT-253",
+      "503/COT-265",
+      "503/TOT-267",
+      "503/ROT-269",
+      "503/MOT-271",
+      "503/KOT-273",
+      "503/COT-275",
+      "503/LOT-281",
+      "503/LOT-283",
+      "503/SOT-285",
+      "503/SOT-290",
+      "503/SOT-292",
+      "503/VOT-294",
+      "503/TOT-296",
+      "501/BRS-319",
+      "501/DOT-407"
+    ],
+    "YAKULT": [
+      "503/YLT-031"
+    ],
+    "JUNGLE": [
+      "503/JLE-032",
+      "503/JAK-033"
+    ],
+    "JUICE": [
+      "503/JLE-032",
+      "503/JAK-033"
+    ],
+    "APPLE": [
+      "503/JLE-032",
+      "503/BLE-048",
+      "503/AAI-305",
+      "503/Aai-361"
+    ],
+    "SIRSAK": [
+      "503/JAK-033"
+    ],
+    "ROBUSTA": [
+      "503/RND-034"
+    ],
+    "BLEND": [
+      "503/RND-034",
+      "503/AND-035",
+      "503/AAL-036"
+    ],
+    "ARABICA": [
+      "503/AND-035",
+      "503/AAL-036"
+    ],
+    "SEASONAL": [
+      "503/AAL-036",
+      "503/SNS-038",
+      "503/MAL-226",
+      "503/CAL-239",
+      "503/CCE-240",
+      "503/CAL-241",
+      "503/AAL-244",
+      "503/DAL-246"
+    ],
+    "COLD": [
+      "503/CNS-037"
+    ],
+    "BREW": [
+      "503/CNS-037",
+      "503/MLY-225",
+      "503/MAL-226",
+      "503/MIC-227",
+      "503/OEW-261",
+      "503/CEW-262",
+      "503/PEW-263"
+    ],
+    "BEANS": [
+      "503/CNS-037",
+      "503/SNS-038",
+      "503/DNS-039",
+      "503/ENS-040"
+    ],
+    "DAILY": [
+      "503/DNS-039",
+      "503/MLY-225",
+      "503/DLY-245"
+    ],
+    "EXOTIC": [
+      "503/ENS-040",
+      "503/MIC-227"
+    ],
+    "OZA": [
+      "503/OSE-041",
+      "503/OAM-042",
+      "503/OAM-043",
+      "503/OKU-044",
+      "503/ODS-351",
+      "503/OSE-352"
+    ],
+    "TEA": [
+      "503/OSE-041",
+      "503/OAM-042",
+      "503/OAM-043",
+      "503/OKU-044",
+      "503/LCE-280",
+      "503/LOT-281",
+      "503/LCE-282",
+      "503/LOT-283",
+      "503/SCE-284",
+      "503/SOT-285",
+      "503/ODS-351",
+      "503/OSE-352",
+      "501/GZE-435"
+    ],
+    "ROSE": [
+      "503/OSE-041",
+      "503/VE -293",
+      "503/VOT-294",
+      "503/LSE-307",
+      "503/OSE-352"
+    ],
+    "MINT": [
+      "503/OAM-042"
+    ],
+    "CREAM": [
+      "503/OAM-042",
+      "503/ILA-057",
+      "501/CAM-091",
+      "501/IAM-111",
+      "503/EAM-231",
+      "503/SAM-286"
+    ],
+    "TROPICAL": [
+      "503/OAM-043",
+      "503/TMS-295",
+      "503/TOT-296",
+      "503/TAM-353"
+    ],
+    "DREAM": [
+      "503/OAM-043",
+      "503/TAM-353"
+    ],
+    "TEMAN": [
+      "503/OKU-044"
+    ],
+    "BUKU": [
+      "503/OKU-044"
+    ],
+    "TEH": [
+      "503/TJI-045"
+    ],
+    "TONG": [
+      "503/TJI-045"
+    ],
+    "TJI": [
+      "503/TJI-045"
+    ],
+    "NANAS": [
+      "503/BAS-049"
+    ],
+    "JERUK": [
+      "503/JST-051",
+      "503/JAL-052",
+      "501/DUK-101",
+      "501/JMO-115",
+      "501/JIS-116",
+      "503/BAL-350"
+    ],
+    "SUNKIST": [
+      "503/JST-051"
+    ],
+    "LOKAL": [
+      "503/JAL-052",
+      "503/BAL-350"
+    ],
+    "PEAR": [
+      "503/BAR-053"
+    ],
+    "WORTEL": [
+      "503/WEL-054",
+      "501/WEL-218"
+    ],
+    "GULA": [
+      "503/GCK-055",
+      "503/GEN-059",
+      "503/GIR-060",
+      "501/GUS-109",
+      "501/GIR-110",
+      "501/GAH-219"
+    ],
+    "STICK": [
+      "503/GCK-055"
+    ],
+    "CRUMBEL": [
+      "501/CEL-056"
+    ],
+    "REGAL": [
+      "503/RAL-058",
+      "503/HAL-255"
+    ],
+    "AREN": [
+      "503/GEN-059"
+    ],
+    "PASIR": [
+      "503/GIR-060",
+      "501/GIR-110"
+    ],
+    "CLEO": [
+      "503/CON-061"
+    ],
+    "GALON": [
+      "503/CON-061",
+      "503/GON-383"
+    ],
+    "ES": [
+      "503/EU -062"
+    ],
+    "BATU": [
+      "503/EU -062"
+    ],
+    "MINERAL": [
+      "503/MAL-063",
+      "503/MER-279"
+    ],
+    "PAPER": [
+      "503/P60-064"
+    ],
+    "V60": [
+      "503/P60-064"
+    ],
+    "CUP": [
+      "503/CP -065",
+      "506/CUP-359",
+      "506/SUP-448",
+      "506/CNG-449"
+    ],
+    "PASEO": [
+      "506/PLL-066",
+      "501/PK -408"
+    ],
+    "TISU": [
+      "506/PLL-066",
+      "501/PK -408",
+      "501/LAK-453",
+      "802/TR -501"
+    ],
+    "MINYAK": [
+      "506/PLL-066",
+      "501/MKU-150",
+      "501/MNG-151",
+      "501/MPA-152",
+      "501/MEN-153",
+      "501/PK -408",
+      "501/LAK-453"
+    ],
+    "ATOM": [
+      "501/AT)-067"
+    ],
+    "BULAN": [
+      "501/AT)-067",
+      "703/IER-405"
+    ],
+    "AB": [
+      "501/AT)-067"
+    ],
+    "140G": [
+      "501/AT)-067"
+    ],
+    "BAKING": [
+      "501/BER-068"
+    ],
+    "POWDER": [
+      "501/BER-068"
+    ],
+    "BAKSO": [
+      "501/BSO-069"
+    ],
+    "BASIL": [
+      "501/BIL-070"
+    ],
+    "BAWANG": [
+      "501/BAY-071",
+      "501/BNG-072",
+      "501/BKG-073",
+      "501/BUK-074",
+      "501/BKG-075",
+      "501/DNG-100",
+      "501/BAS-223",
+      "501/BAS-224"
+    ],
+    "BOMBAY": [
+      "501/BAY-071"
+    ],
+    "GORENG": [
+      "501/BNG-072",
+      "501/MNG-151"
+    ],
+    "MERAH": [
+      "501/BKG-073",
+      "501/CAH-081",
+      "501/CAR-083",
+      "501/GAH-219",
+      "501/BAS-223",
+      "501/CAH-416",
+      "801/SAH-503"
+    ],
+    "KUPAS": [
+      "501/BKG-073",
+      "501/BKG-075",
+      "501/BAS-223",
+      "501/BAS-224"
+    ],
+    "1KG": [
+      "501/BKG-073",
+      "501/BKG-075",
+      "506/PKG-388"
+    ],
+    "PUTIH": [
+      "501/BUK-074",
+      "501/BKG-075",
+      "501/KIH-136",
+      "501/LUK-140",
+      "501/WIH-217",
+      "501/BAS-224"
+    ],
+    "BUBUK": [
+      "501/BUK-074",
+      "501/CUK-082",
+      "501/JUK-117",
+      "501/KUK-132",
+      "501/LUK-140",
+      "501/MUK-148",
+      "501/PUK-157",
+      "501/PUK-159",
+      "501/PUK-160",
+      "501/SUK-193",
+      "501/TUK-212",
+      "501/MUK-499"
+    ],
+    "BEEF": [
+      "501/BON-076",
+      "501/BES-077",
+      "501/BCE-078",
+      "501/SEF-187",
+      "501/SAX-188",
+      "501/SEF-315",
+      "501/BRS-319"
+    ],
+    "BACON": [
+      "501/BON-076"
+    ],
+    "PATIES": [
+      "501/BES-077"
+    ],
+    "SLICE": [
+      "501/BCE-078",
+      "501/KCE-495"
+    ],
+    "BERAS": [
+      "501/BAS-079",
+      "501/TAS-199"
+    ],
+    "BUNCIS": [
+      "501/BIS-080"
+    ],
+    "CABAI": [
+      "501/CAH-081"
+    ],
+    "RAWIT": [
+      "501/CAH-081",
+      "501/CAU-084",
+      "501/CAH-416"
+    ],
+    "CABE": [
+      "501/CUK-082",
+      "501/CAR-083",
+      "501/CAU-084",
+      "501/CAH-416"
+    ],
+    "BESAR": [
+      "501/CAR-083",
+      "501/UAR-382"
+    ],
+    "HIJAU": [
+      "501/CAU-084"
+    ],
+    "CAJUN": [
+      "501/CUN-085"
+    ],
+    "CESIM": [
+      "501/CIM-086"
+    ],
+    "CHILI": [
+      "501/CKE-087",
+      "501/BRS-319"
+    ],
+    "FLAKE": [
+      "501/CKE-087"
+    ],
+    "CHOCOCRUNCHY": [
+      "501/CHY-088"
+    ],
+    "CHURROS": [
+      "501/COS-089"
+    ],
+    "CIRENG": [
+      "501/CNG-090"
+    ],
+    "COOKING": [
+      "501/CAM-091"
+    ],
+    "CRUMBLE": [
+      "501/CAL-092",
+      "501/CHA-093",
+      "501/CEO-094",
+      "501/CAT-433"
+    ],
+    "COOKIE": [
+      "501/CAL-092"
+    ],
+    "ORIGINAL": [
+      "501/CAL-092"
+    ],
+    "OREO": [
+      "501/CEO-094"
+    ],
+    "CUKA": [
+      "501/CKA-095"
+    ],
+    "CURRY": [
+      "501/COK-096",
+      "501/CET-313"
+    ],
+    "BLOK": [
+      "501/COK-096"
+    ],
+    "DADA": [
+      "501/DAM-097"
+    ],
+    "AYAM": [
+      "501/DAM-097",
+      "501/SAM-180",
+      "501/PAM-456"
+    ],
+    "DAGING": [
+      "501/DAR-098",
+      "501/DTO-099",
+      "804/PNG-450"
+    ],
+    "SEGAR": [
+      "501/DAR-098"
+    ],
+    "RAWON": [
+      "501/DTO-099",
+      "501/RAH-321",
+      "501/BON-455"
+    ],
+    "SOTO": [
+      "501/DTO-099",
+      "501/SYA-322"
+    ],
+    "DAUN": [
+      "501/DNG-100",
+      "501/DUK-101",
+      "501/DG)-102",
+      "501/DAM-103"
+    ],
+    "KARI": [
+      "501/DG)-102"
+    ],
+    "20G": [
+      "501/DG)-102"
+    ],
+    "SALAM": [
+      "501/DAM-103"
+    ],
+    "EBI": [
+      "501/EBI-104"
+    ],
+    "EMPING": [
+      "501/ENG-105"
+    ],
+    "FETTUCCINE": [
+      "501/FNE-106"
+    ],
+    "FRENCH": [
+      "501/FES-107",
+      "501/FSE-336",
+      "501/FS -337"
+    ],
+    "FRIES": [
+      "501/FES-107",
+      "501/FSE-336",
+      "501/FS -337"
+    ],
+    "GARAM": [
+      "501/GAM-108"
+    ],
+    "HALUS": [
+      "501/GUS-109"
+    ],
+    "JAHE": [
+      "501/JHE-112"
+    ],
+    "JAMUR": [
+      "501/JKI-113",
+      "501/JGR-114"
+    ],
+    "ENOKI": [
+      "501/JKI-113"
+    ],
+    "KANCING": [
+      "501/JGR-114"
+    ],
+    "LIMO": [
+      "501/JMO-115"
+    ],
+    "NIPIS": [
+      "501/JIS-116"
+    ],
+    "JINTEN": [
+      "501/JUK-117"
+    ],
+    "KACANG": [
+      "501/KNG-118"
+    ],
+    "PANJANG": [
+      "501/KNG-118"
+    ],
+    "KALDU": [
+      "501/KO)-119",
+      "501/KO)-120"
+    ],
+    "ROYKO": [
+      "501/KO)-119"
+    ],
+    "MASAKO": [
+      "501/KO)-120"
+    ],
+    "KECAMBAH": [
+      "501/KAH-121"
+    ],
+    "KECAP": [
+      "501/KAN-122",
+      "501/KIS-123",
+      "501/KIS-124",
+      "501/KIN-428"
+    ],
+    "IKAN": [
+      "501/KAN-122"
+    ],
+    "INGGRIS": [
+      "501/KIS-123"
+    ],
+    "MANIS": [
+      "501/KIS-124",
+      "501/SIS-431"
+    ],
+    "KEJU": [
+      "501/KAR-125",
+      "501/KLA-126",
+      "501/KAN-127",
+      "501/KAY-354",
+      "501/KIX-474",
+      "501/KCE-495"
+    ],
+    "CHEDDAR": [
+      "501/KAR-125"
+    ],
+    "MOZARELLA": [
+      "501/KLA-126"
+    ],
+    "PARMESAN": [
+      "501/KAN-127"
+    ],
+    "KELAPA": [
+      "501/KUT-128",
+      "501/MPA-152"
+    ],
+    "PARUT": [
+      "501/KUT-128"
+    ],
+    "KENCUR": [
+      "501/KUR-129"
+    ],
+    "KENTANG": [
+      "501/KNG-130"
+    ],
+    "KERUPUK": [
+      "501/KUK-131",
+      "501/KNG-356",
+      "501/KOL-500"
+    ],
+    "KETUMBAR": [
+      "501/KUK-132"
+    ],
+    "KEWPIE": [
+      "501/KNG-133"
+    ],
+    "SALAD": [
+      "501/KNG-133",
+      "501/CAD-338",
+      "501/RAD-339"
+    ],
+    "DRESSING": [
+      "501/KNG-133"
+    ],
+    "KIKOMAN": [
+      "501/KOY-134"
+    ],
+    "SOY": [
+      "501/KOY-134"
+    ],
+    "KITKAT": [
+      "501/KAT-135",
+      "501/KLE-343",
+      "501/K0R-414"
+    ],
+    "KOL": [
+      "501/KIH-136",
+      "501/KGU-137"
+    ],
+    "UNGU": [
+      "501/KGU-137"
+    ],
+    "KUCAI": [
+      "501/KAI-138"
+    ],
+    "KUNYIT": [
+      "501/KIT-139"
+    ],
+    "LADA": [
+      "501/LUK-140"
+    ],
+    "MADU": [
+      "501/MDU-141"
+    ],
+    "MAKARONI": [
+      "501/MNI-142"
+    ],
+    "MAYONESE": [
+      "501/MSE-143"
+    ],
+    "MAYUMI": [
+      "501/MAS-144"
+    ],
+    "PEDAS": [
+      "501/MAS-144"
+    ],
+    "MECIN": [
+      "501/MTO-145"
+    ],
+    "AJINOMOTO": [
+      "501/MTO-145"
+    ],
+    "MENDOAN": [
+      "501/MAN-146",
+      "501/TAN-203"
+    ],
+    "MENTEGA": [
+      "501/MGA-147"
+    ],
+    "MILO": [
+      "501/MUK-148",
+      "501/MBE-149",
+      "501/LST-340"
+    ],
+    "CUBE": [
+      "501/MBE-149"
+    ],
+    "BEKU": [
+      "501/MKU-150"
+    ],
+    "WIJEN": [
+      "501/MEN-153",
+      "501/WAM-216",
+      "501/WIH-217"
+    ],
+    "OLIVE": [
+      "501/OA)-154"
+    ],
+    "OIL": [
+      "501/OA)-154"
+    ],
+    "CANOLA": [
+      "501/OA)-154"
+    ],
+    "OREGANO": [
+      "501/ONO-155"
+    ],
+    "PAHA": [
+      "501/PET-156",
+      "501/PAM-456"
+    ],
+    "FILLET": [
+      "501/PET-156"
+    ],
+    "PALA": [
+      "501/PUK-157"
+    ],
+    "PANGSIT": [
+      "501/PR)-158",
+      "501/KIT-473"
+    ],
+    "PAPRIKA": [
+      "501/PUK-159"
+    ],
+    "PARSLEY": [
+      "501/PUK-160",
+      "501/PSH-161"
+    ],
+    "FRESH": [
+      "501/PSH-161"
+    ],
+    "PASTA": [
+      "501/PAN-162",
+      "501/KLI-418"
+    ],
+    "PANDAN": [
+      "501/PAN-162"
+    ],
+    "PEWARNA": [
+      "501/PNG-163"
+    ],
+    "KUNING": [
+      "501/PNG-163",
+      "802/CNG-401",
+      "501/KUR-419"
+    ],
+    "POTATO": [
+      "501/PCY-164",
+      "501/CES-334"
+    ],
+    "WEDGEST": [
+      "501/PCY-164"
+    ],
+    "SPICY": [
+      "501/PCY-164",
+      "501/SGS-329"
+    ],
+    "ROSEMARY": [
+      "501/RRY-165",
+      "503/RRY-364"
+    ],
+    "ROTI": [
+      "501/RTE-166",
+      "501/RAR-167",
+      "501/TTI-204"
+    ],
+    "BAGUETTE": [
+      "501/RTE-166",
+      "501/BTE-411"
+    ],
+    "TAWAR": [
+      "501/RAR-167",
+      "501/TUH-410"
+    ],
+    "SANTAN": [
+      "501/SAN-168"
+    ],
+    "SAOS": [
+      "501/SOK-169",
+      "501/SET-170"
+    ],
+    "BANGKOK": [
+      "501/SOK-169"
+    ],
+    "SAUCE": [
+      "501/SBQ-171",
+      "501/SSE-172",
+      "501/SAT-173",
+      "501/SAT-174",
+      "501/SSU-175",
+      "501/SAL-176",
+      "501/SAR-177",
+      "501/SRI-178",
+      "501/SRI-179",
+      "506/SUP-448"
+    ],
+    "BBQ": [
+      "501/SBQ-171"
+    ],
+    "BOLOGNESE": [
+      "501/SSE-172",
+      "501/FSE-336"
+    ],
+    "CURROS": [
+      "501/SAT-173",
+      "501/SAT-174",
+      "501/SSU-175"
+    ],
+    "TIRAMISU": [
+      "501/SSU-175",
+      "501/TLE-342",
+      "501/TZE-434"
+    ],
+    "SAMBAL": [
+      "501/SAL-176",
+      "501/CAH-316",
+      "501/SAL-327"
+    ],
+    "TARTAR": [
+      "501/SAR-177"
+    ],
+    "TIRAM": [
+      "501/SRI-178",
+      "501/SRI-179"
+    ],
+    "SAORI": [
+      "501/SRI-178",
+      "501/SRI-179"
+    ],
+    "SAYAP": [
+      "501/SAM-180"
+    ],
+    "SELADA": [
+      "501/SDA-181",
+      "501/SNE-182"
+    ],
+    "ROMAINE": [
+      "501/SNE-182"
+    ],
+    "SELEDRI": [
+      "501/SRI-183"
+    ],
+    "SEREH": [
+      "501/SEH-184"
+    ],
+    "SHUSI": [
+      "501/SRI-185"
+    ],
+    "NORI": [
+      "501/SRI-185",
+      "501/NPY-332"
+    ],
+    "SKM": [
+      "501/SKM-186"
+    ],
+    "SMOOKED": [
+      "501/SEF-187",
+      "501/SAX-188"
+    ],
+    "DELIMAX": [
+      "501/SAX-188"
+    ],
+    "SOSIS": [
+      "501/SIS-189"
+    ],
+    "SPAGHETTI": [
+      "501/STI-190",
+      "501/STE-310",
+      "501/DTI-476"
+    ],
+    "SPRING": [
+      "501/SLL-191"
+    ],
+    "TAHU": [
+      "501/TCI-195"
+    ],
+    "ACI": [
+      "501/TCI-195"
+    ],
+    "TAUGE": [
+      "501/TGE-196"
+    ],
+    "TELUR": [
+      "501/TUR-197",
+      "501/TIN-198",
+      "501/KUR-419"
+    ],
+    "ASIN": [
+      "501/TIN-198"
+    ],
+    "TEPUNG": [
+      "501/TAS-199",
+      "501/TRA-200",
+      "501/TBE-201",
+      "501/TNA-202",
+      "501/TAN-203",
+      "501/TTI-204",
+      "501/TRU-205",
+      "501/TRA-206"
+    ],
+    "CAKRA": [
+      "501/TRA-200"
+    ],
+    "KOBE": [
+      "501/TBE-201"
+    ],
+    "MAIZENA": [
+      "501/TNA-202"
+    ],
+    "SEGITIGA": [
+      "501/TRU-205"
+    ],
+    "BIRU": [
+      "501/TRU-205"
+    ],
+    "TEMPURA": [
+      "501/TRA-206"
+    ],
+    "TERASI": [
+      "501/TSI-207"
+    ],
+    "THYME": [
+      "501/TME-208"
+    ],
+    "TIMUN": [
+      "501/TUN-209"
+    ],
+    "TOMAT": [
+      "501/TRY-210"
+    ],
+    "CHERRY": [
+      "501/TRY-210"
+    ],
+    "TORTILLA": [
+      "501/TLA-211"
+    ],
+    "TRUFFLE": [
+      "501/TUK-212",
+      "501/TSA-213"
+    ],
+    "SALSA": [
+      "501/TSA-213"
+    ],
+    "ESSENCE": [
+      "501/VCE-214"
+    ],
+    "VERMICELLI": [
+      "501/VLI-215"
+    ],
+    "HITAM": [
+      "501/WAM-216",
+      "801/SAM-502"
+    ],
+    "UDANG": [
+      "501/UIL-220",
+      "501/KNG-356",
+      "501/UAR-382"
+    ],
+    "KECIL": [
+      "501/UIL-220"
+    ],
+    "KLEWEK": [
+      "501/KEK-221"
+    ],
+    "KEMIRI": [
+      "501/KRI-222"
+    ],
+    "MANUAL": [
+      "503/MLY-225",
+      "503/MAL-226",
+      "503/MIC-227"
+    ],
+    "COLDBREW": [
+      "503/CEW-228"
+    ],
+    "EXTRA": [
+      "503/EOT-229",
+      "503/ECE-230",
+      "503/EAM-231"
+    ],
+    "SHOOT": [
+      "503/EOT-229"
+    ],
+    "ALAS": [
+      "503/AXE-232",
+      "503/IS -256",
+      "501/ACE-314",
+      "501/AER-330"
+    ],
+    "COFFEE": [
+      "503/AXE-232",
+      "503/COT-237",
+      "503/CCE-238",
+      "503/BEE-254",
+      "503/IS -256",
+      "503/CEE-257",
+      "503/BEE-258"
+    ],
+    "MAXE": [
+      "503/AXE-232"
+    ],
+    "ESPRESSO": [
+      "503/ELE-233",
+      "503/ELE-234"
+    ],
+    "SINGLE": [
+      "503/ELE-233"
+    ],
+    "DOUBLE": [
+      "503/ELE-234"
+    ],
+    "CAPPUCINO": [
+      "503/CNO-235",
+      "503/CAL-241"
+    ],
+    "AFFOGATO": [
+      "503/ATO-236"
+    ],
+    "LATTE": [
+      "503/COT-237",
+      "503/CCE-238",
+      "503/CAL-239",
+      "503/CCE-240",
+      "503/DAL-246",
+      "503/CCE-250",
+      "503/COT-251",
+      "503/WCE-252"
+    ],
+    "CAFFEE": [
+      "503/CAL-239",
+      "503/CCE-240"
+    ],
+    "AMERICANO": [
+      "503/ACE-242",
+      "503/AOT-243",
+      "503/AAL-244"
+    ],
+    "DIRTY": [
+      "503/DLY-245",
+      "503/DAL-246"
+    ],
+    "LATTEE": [
+      "503/DLY-245",
+      "503/VCE-247",
+      "503/VOT-248",
+      "503/WOT-253"
+    ],
+    "MOCHACCINO": [
+      "503/MNO-249"
+    ],
+    "HOUSE": [
+      "503/HAL-255"
+    ],
+    "CREME": [
+      "503/CEE-259"
+    ],
+    "BRULEE": [
+      "503/CEE-259"
+    ],
+    "ORIGIONAL": [
+      "503/OEW-261"
+    ],
+    "MILK": [
+      "503/OEW-261",
+      "503/CEW-262",
+      "503/PEW-263",
+      "501/K0R-414"
+    ],
+    "CHOCOLATE": [
+      "503/CCE-264",
+      "503/COT-265",
+      "501/CST-345",
+      "503/DTE-348"
+    ],
+    "VELVET": [
+      "503/RCE-268",
+      "503/ROT-269"
+    ],
+    "KLOPON": [
+      "503/KOT-273"
+    ],
+    "FLAMINGO": [
+      "503/FGO-276"
+    ],
+    "PINK": [
+      "503/PER-277"
+    ],
+    "BOOSTER": [
+      "503/PER-277"
+    ],
+    "WATER": [
+      "503/MER-279"
+    ],
+    "BEADS": [
+      "503/SAM-286",
+      "503/SDS-289",
+      "503/SOT-290"
+    ],
+    "THE": [
+      "503/TNY-287"
+    ],
+    "HARMONY": [
+      "503/TNY-287"
+    ],
+    "GELORA": [
+      "503/GRA-288"
+    ],
+    "FIELDS": [
+      "503/SDS-291",
+      "503/SOT-292",
+      "503/ODS-351"
+    ],
+    "DREAMS": [
+      "503/TMS-295",
+      "503/TOT-296"
+    ],
+    "ORANGE": [
+      "503/OST-297"
+    ],
+    "BOOST": [
+      "503/OST-297",
+      "503/SST-298"
+    ],
+    "SUNNY": [
+      "503/SST-298"
+    ],
+    "LAGER": [
+      "503/LER-299",
+      "503/KER-367"
+    ],
+    "ISLAND": [
+      "503/ILE-300",
+      "503/KLE-366"
+    ],
+    "ALE": [
+      "503/ILE-300",
+      "503/ELE-301",
+      "503/KLE-368"
+    ],
+    "EASY": [
+      "503/ELE-301",
+      "503/KLE-368"
+    ],
+    "I": [
+      "503/I.A-302"
+    ],
+    "P": [
+      "503/I.A-302"
+    ],
+    "A": [
+      "503/I.A-302",
+      "501/TUH-410"
+    ],
+    "SESSION": [
+      "503/SZY-303"
+    ],
+    "HAZY": [
+      "503/SZY-303",
+      "503/KZY-365"
+    ],
+    "LIME": [
+      "503/LOR-304",
+      "503/Lme-362"
+    ],
+    "FLAVOR": [
+      "503/LOR-304",
+      "503/POR-306"
+    ],
+    "GINGER": [
+      "503/AAI-305",
+      "503/Aai-361"
+    ],
+    "ACAI": [
+      "503/AAI-305",
+      "503/Aai-361"
+    ],
+    "PASSIONFRUIT": [
+      "503/POR-306",
+      "503/Pva-363"
+    ],
+    "GUAVA": [
+      "503/POR-306",
+      "503/Pva-363"
+    ],
+    "EXPLORE": [
+      "503/EG)-308"
+    ],
+    "TGE": [
+      "503/EG)-308"
+    ],
+    "TASTE": [
+      "503/EG)-308"
+    ],
+    "BUNDLING": [
+      "503/EG)-308"
+    ],
+    "MAC": [
+      "501/MSE-309"
+    ],
+    "CHEESE": [
+      "501/MSE-309"
+    ],
+    "AGLIO": [
+      "501/STE-310"
+    ],
+    "FRAGRANTE": [
+      "501/STE-310"
+    ],
+    "FETTUCINE": [
+      "501/FDO-311",
+      "501/LNE-421"
+    ],
+    "ALFREDO": [
+      "501/FDO-311"
+    ],
+    "MENTAI": [
+      "501/MCE-312",
+      "501/MSU-320"
+    ],
+    "BUTTER": [
+      "501/MCE-312"
+    ],
+    "RICE": [
+      "501/MCE-312",
+      "501/ACE-314"
+    ],
+    "CHICKEN": [
+      "501/CET-313",
+      "501/CAH-316",
+      "501/CYO-317",
+      "501/SGS-329"
+    ],
+    "CUTLET": [
+      "501/CET-313"
+    ],
+    "FRIED": [
+      "501/ACE-314"
+    ],
+    "SWEET": [
+      "501/SEF-315",
+      "501/GV -413"
+    ],
+    "SAVORY": [
+      "501/SEF-315"
+    ],
+    "MATAH": [
+      "501/CAH-316"
+    ],
+    "EGG": [
+      "501/CYO-317",
+      "501/CGG-318",
+      "501/S 1-325",
+      "501/S/2-326"
+    ],
+    "MAYO": [
+      "501/CYO-317"
+    ],
+    "CHICKHEN": [
+      "501/CGG-318"
+    ],
+    "PEPPERS": [
+      "501/BRS-319"
+    ],
+    "KATSU": [
+      "501/MSU-320"
+    ],
+    "ABAH": [
+      "501/RAH-321"
+    ],
+    "KOYA": [
+      "501/SYA-322"
+    ],
+    "TELOR": [
+      "501/T 1-323",
+      "501/T/2-324"
+    ],
+    "GARLIC": [
+      "501/GAD-328"
+    ],
+    "CHESE": [
+      "501/GAD-328"
+    ],
+    "BREAD": [
+      "501/GAD-328"
+    ],
+    "WINGS": [
+      "501/SGS-329"
+    ],
+    "PLATRER": [
+      "501/AER-330"
+    ],
+    "LOCAL": [
+      "501/LER-331"
+    ],
+    "PLATTER": [
+      "501/LER-331"
+    ],
+    "CRISPY": [
+      "501/NPY-332",
+      "501/CES-334"
+    ],
+    "ONION": [
+      "501/OGS-333"
+    ],
+    "RINGS": [
+      "501/OGS-333"
+    ],
+    "WEDGES": [
+      "501/CES-334"
+    ],
+    "CRISP": [
+      "501/COL-335"
+    ],
+    "EN": [
+      "501/COL-335"
+    ],
+    "ROL": [
+      "501/COL-335"
+    ],
+    "CAESAR": [
+      "501/CAD-338"
+    ],
+    "ROASTED": [
+      "501/RAD-339"
+    ],
+    "SESAME": [
+      "501/RAD-339"
+    ],
+    "LAVA": [
+      "501/LST-340"
+    ],
+    "TOAST": [
+      "501/LST-340",
+      "501/CST-345",
+      "501/CST-346"
+    ],
+    "ONE": [
+      "501/OOS-341"
+    ],
+    "BITE": [
+      "501/OOS-341"
+    ],
+    "CHUROS": [
+      "501/OOS-341"
+    ],
+    "TWIST": [
+      "501/TLE-342"
+    ],
+    "WAFFLE": [
+      "501/TLE-342",
+      "501/KLE-343",
+      "501/MLE-344"
+    ],
+    "KRAZY": [
+      "501/KLE-343"
+    ],
+    "MADNESS": [
+      "501/MLE-344"
+    ],
+    "CHESEE": [
+      "501/CST-346"
+    ],
+    "CREAMER": [
+      "503/CER-347"
+    ],
+    "DISTILASI": [
+      "503/SFM-349"
+    ],
+    "SPREAD": [
+      "501/KAY-354"
+    ],
+    "DAY": [
+      "501/KAY-354"
+    ],
+    "GAS": [
+      "501/GKG-355",
+      "506/GLE-391"
+    ],
+    "12KG": [
+      "501/GKG-355",
+      "610/LKG-415"
+    ],
+    "GLAZE": [
+      "501/CZE-357",
+      "501/TZE-434",
+      "501/GZE-435",
+      "501/CRK-498"
+    ],
+    "GARLIK": [
+      "501/GER-358"
+    ],
+    "PODER": [
+      "501/GER-358"
+    ],
+    "ROKOK": [
+      "505/ROK-360"
+    ],
+    "KURA": [
+      "503/KZY-365",
+      "503/KLE-366",
+      "503/KER-367",
+      "503/KLE-368"
+    ],
+    "SEASEON": [
+      "503/KZY-365"
+    ],
+    "ALLE": [
+      "503/KLE-366"
+    ],
+    "LISTRIK": [
+      "610/LIR-369"
+    ],
+    "DAN": [
+      "610/LIR-369",
+      "506/OAR-371"
+    ],
+    "AIR": [
+      "610/LIR-369"
+    ],
+    "WIFI": [
+      "614/WFI-370"
+    ],
+    "OPRASIONAL": [
+      "506/OAR-371",
+      "506/OEN-372"
+    ],
+    "AREA": [
+      "506/OAR-371"
+    ],
+    "BAR": [
+      "506/OAR-371"
+    ],
+    "KITCHEN": [
+      "506/OEN-372"
+    ],
+    "BENSIN": [
+      "615/BIN-373"
+    ],
+    "GO": [
+      "802/GAN-374"
+    ],
+    "CLEAN": [
+      "802/GAN-374"
+    ],
+    "BAND": [
+      "704/BND-375"
+    ],
+    "SEDOT": [
+      "703/SWC-376"
+    ],
+    "WC": [
+      "703/SWC-376"
+    ],
+    "SERVICE": [
+      "703/SAC-377"
+    ],
+    "AC": [
+      "703/SAC-377"
+    ],
+    "TUKANG": [
+      "703/TNG-378"
+    ],
+    "LAIN": [
+      "615/LIN-379"
+    ],
+    "BAYAR": [
+      "615/BIZ-380"
+    ],
+    "UTANG": [
+      "615/BIZ-380"
+    ],
+    "AIZ": [
+      "615/BIZ-380"
+    ],
+    "STAFF": [
+      "616/STP-381",
+      "616/SET-396",
+      "616/SDA-429",
+      "616/STO-457",
+      "616/SAR-477",
+      "616/SYO-478",
+      "616/SNA-479",
+      "616/SAR-480",
+      "616/SKA-481",
+      "616/SEL-482",
+      "616/SIS-483",
+      "616/SDE-484",
+      "616/SAN-485",
+      "616/SIN-486",
+      "616/SAK-487",
+      "616/SKO-488",
+      "616/STI-489",
+      "616/SIA-490",
+      "616/SYA-491",
+      "616/SID-492",
+      "616/SKI-493",
+      "616/SEL-494"
+    ],
+    "COST": [
+      "616/STP-381",
+      "616/SET-396",
+      "616/SDA-429",
+      "616/STO-457",
+      "616/SAR-477",
+      "616/SYO-478",
+      "616/SNA-479",
+      "616/SAR-480",
+      "616/SKA-481",
+      "616/SEL-482",
+      "616/SIS-483",
+      "616/SDE-484",
+      "616/SAN-485",
+      "616/SIN-486",
+      "616/SAK-487",
+      "616/SKO-488",
+      "616/STI-489",
+      "616/SIA-490",
+      "616/SYA-491",
+      "616/SID-492",
+      "616/SKI-493",
+      "616/SEL-494"
+    ],
+    "HANGGAR": [
+      "616/STP-381",
+      "616/SAR-477"
+    ],
+    "TP": [
+      "616/STP-381"
+    ],
+    "KERTAS": [
+      "506/KAL-384"
+    ],
+    "TERMAL": [
+      "506/KAL-384"
+    ],
+    "PENGHARUM": [
+      "502/PLA-385"
+    ],
+    "RUANGAN": [
+      "502/PLA-385"
+    ],
+    "STELLA": [
+      "502/PLA-385"
+    ],
+    "TRASH": [
+      "506/TAG-386"
+    ],
+    "BAG": [
+      "506/TAG-386",
+      "803/CDY-459"
+    ],
+    "MUNCANG": [
+      "501/MNG-387"
+    ],
+    "PLASTICK": [
+      "506/PKG-388"
+    ],
+    "BOYO": [
+      "506/PKG-388"
+    ],
+    "SUNLIGTH": [
+      "506/STH-389"
+    ],
+    "HMO": [
+      "501/HER-390"
+    ],
+    "BURGER": [
+      "501/HER-390"
+    ],
+    "PORTABLE": [
+      "506/GLE-391"
+    ],
+    "SHOTT": [
+      "503/SCH-392"
+    ],
+    "TRIPLE": [
+      "503/SCH-392"
+    ],
+    "LAUNDRY": [
+      "802/LRY-393"
+    ],
+    "BENING": [
+      "804/BIR-394"
+    ],
+    "KASIR": [
+      "804/BIR-394",
+      "801/FIR-409"
+    ],
+    "FOTOCOPY": [
+      "801/FPY-395"
+    ],
+    "KLEBET": [
+      "616/SET-396"
+    ],
+    "PARKIR": [
+      "615/PIR-397"
+    ],
+    "IPL": [
+      "702/IPL-398"
+    ],
+    "SARUNG": [
+      "802/San-399"
+    ],
+    "TANGAN": [
+      "802/San-399"
+    ],
+    "PRIMA": [
+      "802/PEL-400",
+      "802/PON-402"
+    ],
+    "LANTAI": [
+      "802/PEL-400",
+      "802/PON-402"
+    ],
+    "APEL": [
+      "802/PEL-400"
+    ],
+    "CLING": [
+      "802/CNG-401"
+    ],
+    "REF": [
+      "802/CNG-401"
+    ],
+    "PAKET": [
+      "802/PLE-403"
+    ],
+    "MULTIFOLD": [
+      "802/PLE-403"
+    ],
+    "20PK": [
+      "802/PLE-403"
+    ],
+    "2PK": [
+      "802/PLE-403"
+    ],
+    "BUNDLE": [
+      "802/PLE-403"
+    ],
+    "MEMBER": [
+      "804/MIN-404"
+    ],
+    "INTISARI": [
+      "804/MIN-404"
+    ],
+    "ADMIN": [
+      "804/MIN-404"
+    ],
+    "IURAN": [
+      "703/IER-405"
+    ],
+    "SAMPAH": [
+      "703/IER-405"
+    ],
+    "SEPTEMBER": [
+      "703/IER-405"
+    ],
+    "THERMAL": [
+      "801/TT -406"
+    ],
+    "BLUE": [
+      "801/TT -406"
+    ],
+    "PRINT": [
+      "801/TT -406"
+    ],
+    "DELMONTE": [
+      "501/DOT-407",
+      "501/DTI-476"
+    ],
+    "XTR": [
+      "501/DOT-407"
+    ],
+    "FC": [
+      "801/FIR-409"
+    ],
+    "REKAPAN": [
+      "801/FIR-409"
+    ],
+    "UTUH": [
+      "501/TUH-410"
+    ],
+    "KRESEK": [
+      "804/K30-412",
+      "804/KK -475"
+    ],
+    "SABLON": [
+      "804/K30-412"
+    ],
+    "GOLDEN": [
+      "501/GV -413"
+    ],
+    "POV": [
+      "501/GV -413"
+    ],
+    "V": [
+      "501/GV -413"
+    ],
+    "CHOC": [
+      "501/K0R-414"
+    ],
+    "4F": [
+      "501/K0R-414"
+    ],
+    "350R": [
+      "501/K0R-414"
+    ],
+    "LPG": [
+      "610/LKG-415"
+    ],
+    "INDOMILK": [
+      "501/ST -417"
+    ],
+    "KUPU": [
+      "501/KLI-418",
+      "501/KUR-419"
+    ],
+    "60ML": [
+      "501/KLI-418"
+    ],
+    "VANELI": [
+      "501/KLI-418"
+    ],
+    "PM": [
+      "501/KUR-419"
+    ],
+    "LAFONTE": [
+      "501/L00-420",
+      "501/LNE-421",
+      "501/LTI-422"
+    ],
+    "CHIEFERI": [
+      "501/L00-420"
+    ],
+    "SPAGETTI": [
+      "501/LTI-422"
+    ],
+    "SEDOTAN": [
+      "503/SAN-423",
+      "503/SIK-452"
+    ],
+    "GOLDENFILL": [
+      "501/GCY-424"
+    ],
+    "CHOCOCRUNCY": [
+      "501/GCY-424"
+    ],
+    "HANDSOAP": [
+      "802/HAP-425"
+    ],
+    "SABUN": [
+      "802/SNG-426",
+      "802/SNI-442",
+      "804/LUN-454"
+    ],
+    "CUCI": [
+      "802/SNG-426",
+      "802/KNG-460",
+      "802/SNG-471"
+    ],
+    "PIRING": [
+      "802/SNG-426",
+      "802/KNG-460",
+      "802/SNG-471"
+    ],
+    "REFUND": [
+      "/RND-427"
+    ],
+    "ASIIN": [
+      "501/KIN-428"
+    ],
+    "YUDA": [
+      "616/SDA-429"
+    ],
+    "PACKING": [
+      "502/PNG-430"
+    ],
+    "KENTAL": [
+      "501/SIS-431"
+    ],
+    "MIE": [
+      "501/MAN-432"
+    ],
+    "INSTAN": [
+      "501/MAN-432"
+    ],
+    "CHOCOCHIP": [
+      "501/CIP-436"
+    ],
+    "SEDEKAH": [
+      "702/SAH-437"
+    ],
+    "PULPEN": [
+      "801/PEN-438"
+    ],
+    "BLP": [
+      "501/BLP-439"
+    ],
+    "LAOS": [
+      "501/LOS-440"
+    ],
+    "SHOESTRING": [
+      "501/SNG-441"
+    ],
+    "EKOMONI": [
+      "802/SNI-442"
+    ],
+    "SENDOK": [
+      "803/SPU-443"
+    ],
+    "GARPU": [
+      "803/SPU-443"
+    ],
+    "VACUM": [
+      "804/VOS-444"
+    ],
+    "EMBOS": [
+      "804/VOS-444"
+    ],
+    "HAVIITRO": [
+      "503/HRO-445"
+    ],
+    "WHIPCREAM": [
+      "501/WAM-446"
+    ],
+    "PAPPER": [
+      "506/PWL-447"
+    ],
+    "BOWL": [
+      "506/PWL-447"
+    ],
+    "PUDDING": [
+      "506/CNG-449"
+    ],
+    "PAYA": [
+      "804/PNG-450"
+    ],
+    "PENGGEMUK": [
+      "804/PNG-450"
+    ],
+    "SUMSUM": [
+      "501/SUM-451"
+    ],
+    "PLASTIK": [
+      "503/SIK-452"
+    ],
+    "LIVI": [
+      "501/LAK-453"
+    ],
+    "LIFEBOY": [
+      "804/LUN-454"
+    ],
+    "BUMBU": [
+      "501/BON-455"
+    ],
+    "VITO": [
+      "616/STO-457"
+    ],
+    "FROTHER": [
+      "803/FER-458"
+    ],
+    "CETAKAN": [
+      "803/CDY-459"
+    ],
+    "CANDY": [
+      "803/CDY-459"
+    ],
+    "KAWAT": [
+      "802/KNG-460"
+    ],
+    "TRAY": [
+      "804/TD -461"
+    ],
+    "ANTISKID": [
+      "804/TD -461"
+    ],
+    "SAPU": [
+      "802/SPU-462"
+    ],
+    "MICROFIBER": [
+      "802/MOP-463"
+    ],
+    "MOP": [
+      "802/MOP-463"
+    ],
+    "CONTAINER": [
+      "804/BER-464"
+    ],
+    "KABEL": [
+      "501/KEZ-465"
+    ],
+    "TIEZ": [
+      "501/KEZ-465"
+    ],
+    "STICKYNOTE": [
+      "801/STE-466"
+    ],
+    "MESIN": [
+      "801/MOY-467"
+    ],
+    "TAPE": [
+      "801/MOY-467"
+    ],
+    "KENJOY": [
+      "801/MOY-467"
+    ],
+    "ISOLASI": [
+      "801/ISI-468"
+    ],
+    "ZIPPER": [
+      "801/ZER-469"
+    ],
+    "TIP": [
+      "801/T X-470"
+    ],
+    "X": [
+      "801/T X-470"
+    ],
+    "SPON": [
+      "802/SNG-471"
+    ],
+    "BROWN": [
+      "501/BID-472"
+    ],
+    "LIQUID": [
+      "501/BID-472"
+    ],
+    "KULIT": [
+      "501/KIT-473"
+    ],
+    "PREMIX": [
+      "501/KIX-474"
+    ],
+    "SAUS": [
+      "501/DTI-476"
+    ],
+    "WOYO": [
+      "616/SYO-478"
+    ],
+    "WINA": [
+      "616/SNA-479"
+    ],
+    "ANHAR": [
+      "616/SAR-480"
+    ],
+    "FRISKA": [
+      "616/SKA-481"
+    ],
+    "IREL": [
+      "616/SEL-482"
+    ],
+    "ADHIS": [
+      "616/SIS-483"
+    ],
+    "ADE": [
+      "616/SDE-484"
+    ],
+    "IWAN": [
+      "616/SAN-485"
+    ],
+    "ALVIN": [
+      "616/SIN-486"
+    ],
+    "ROZAK": [
+      "616/SAK-487"
+    ],
+    "ARIKO": [
+      "616/SKO-488"
+    ],
+    "ASTI": [
+      "616/STI-489"
+    ],
+    "SANIA": [
+      "616/SIA-490"
+    ],
+    "RAYA": [
+      "616/SYA-491"
+    ],
+    "APID": [
+      "616/SID-492"
+    ],
+    "RIZKI": [
+      "616/SKI-493"
+    ],
+    "FADEL": [
+      "616/SEL-494"
+    ],
+    "TAS": [
+      "502/TJA-496"
+    ],
+    "BELANJA": [
+      "502/TJA-496"
+    ],
+    "PISAU": [
+      "803/PAK-497"
+    ],
+    "STEAK": [
+      "803/PAK-497"
+    ],
+    "COLLINS": [
+      "501/CRK-498"
+    ],
+    "DIP": [
+      "501/CRK-498"
+    ],
+    "DARK": [
+      "501/CRK-498"
+    ],
+    "JENGKOL": [
+      "501/KOL-500"
+    ],
+    "DAPUR": [
+      "802/TR -501"
+    ],
+    "SPIDOL": [
+      "801/SAM-502",
+      "801/SAH-503"
+    ],
+    "MAP": [
+      "801/MEN-504"
+    ],
+    "DOKUMEN": [
+      "801/MEN-504"
+    ],
+    "STAPLER": [
+      "801/SER-505"
+    ]
+  },
+  "skeletons": {
+    "DRPP": [
+      "503/DEL-002",
+      "503/DLA-003",
+      "503/DTH-004",
+      "503/DEE-005",
+      "503/DCH-006",
+      "503/DLP-007",
+      "503/DER-008",
+      "503/DIO-010"
+    ],
+    "CRML": [
+      "503/DEL-002",
+      "503/DEL-015",
+      "501/CEL-056",
+      "503/CCE-250",
+      "503/COT-251"
+    ],
+    "VNLL": [
+      "503/DLA-003",
+      "503/OSE-041",
+      "503/ILA-057",
+      "501/VCE-214",
+      "503/VCE-247",
+      "503/VOT-248",
+      "503/VE -293",
+      "503/VOT-294",
+      "503/OSE-352"
+    ],
+    "BTTRSCTH": [
+      "503/DTH-004",
+      "503/BEE-254",
+      "503/STH-260"
+    ],
+    "LYCH": [
+      "503/DEE-005",
+      "503/MEE-018",
+      "503/BEE-046",
+      "503/LCE-282",
+      "503/LOT-283",
+      "503/LSE-307"
+    ],
+    "PCH": [
+      "503/DCH-006",
+      "503/SCH-392"
+    ],
+    "STRWBRRY": [
+      "503/DLP-007",
+      "503/MRY-017",
+      "503/BRY-047",
+      "501/SRY-192",
+      "503/SCE-284",
+      "503/SOT-285",
+      "503/SDS-291",
+      "503/SOT-292",
+      "503/ODS-351"
+    ],
+    "PLP": [
+      "503/DLP-007"
+    ],
+    "ELDRFLWR": [
+      "503/DER-008"
+    ],
+    "DNL": [
+      "503/DUM-009"
+    ],
+    "RM": [
+      "503/DUM-009",
+      "503/HAL-255"
+    ],
+    "PSTCH": [
+      "503/DIO-010",
+      "503/PEW-263"
+    ],
+    "MNN": [
+      "503/MHO-011",
+      "503/MES-012",
+      "503/MAT-013"
+    ],
+    "LMN": [
+      "503/MHO-011",
+      "503/BON-050",
+      "503/LCE-280",
+      "503/LOT-281",
+      "503/LOR-304",
+      "503/Lme-362",
+      "802/PON-402"
+    ],
+    "RNTCH": [
+      "503/MHO-011"
+    ],
+    "WLNT": [
+      "503/MES-012",
+      "503/WCE-252",
+      "503/WOT-253"
+    ],
+    "BRWNS": [
+      "503/MES-012"
+    ],
+    "CKLT": [
+      "503/MAT-013",
+      "501/SAT-173",
+      "501/SAT-174",
+      "501/CZE-357",
+      "501/CAT-433"
+    ],
+    "DVNC": [
+      "503/DRD-014",
+      "503/DEL-015"
+    ],
+    "SHRTH": [
+      "503/DRD-014"
+    ],
+    "BRD": [
+      "503/DRD-014",
+      "501/GAD-328"
+    ],
+    "SLTD": [
+      "503/DEL-015",
+      "503/STH-260",
+      "501/CGG-318",
+      "501/S 1-325",
+      "501/S/2-326"
+    ],
+    "STRP": [
+      "503/SAR-016"
+    ],
+    "CCNT": [
+      "503/SAR-016",
+      "503/CEE-257"
+    ],
+    "SGR": [
+      "503/SAR-016",
+      "501/DAR-098",
+      "503/SAM-286",
+      "503/SDS-289",
+      "503/SOT-290",
+      "501/BID-472"
+    ],
+    "MRJN": [
+      "503/MRY-017",
+      "503/MEE-018"
+    ],
+    "SYRP": [
+      "503/SNA-019"
+    ],
+    "BNN": [
+      "503/SNA-019",
+      "503/BEE-258",
+      "503/CCE-278"
+    ],
+    "S": [
+      "503/ST -020"
+    ],
+    "SLT": [
+      "503/ST -020"
+    ],
+    "ASTRY": [
+      "503/AET-021",
+      "503/ARO-022"
+    ],
+    "RD": [
+      "503/AET-021",
+      "503/RCE-268",
+      "503/ROT-269",
+      "802/PLE-403"
+    ],
+    "VLVT": [
+      "503/AET-021",
+      "503/RCE-268",
+      "503/ROT-269"
+    ],
+    "TR": [
+      "503/ARO-022",
+      "503/TCE-266",
+      "503/TOT-267"
+    ],
+    "DLLT": [
+      "503/DHA-023"
+    ],
+    "MTCH": [
+      "503/DHA-023",
+      "501/CHA-093",
+      "503/MCE-270",
+      "503/MOT-271",
+      "501/MLE-344",
+      "501/MUK-499"
+    ],
+    "DLLC": [
+      "503/DCO-024",
+      "503/DTE-348"
+    ],
+    "CHC": [
+      "503/DCO-024",
+      "503/CEW-262",
+      "503/CCE-278",
+      "501/K0R-414"
+    ],
+    "TFFN": [
+      "503/TAL-025",
+      "503/TON-026"
+    ],
+    "CHRCL": [
+      "503/TAL-025",
+      "503/CCE-274",
+      "503/COT-275"
+    ],
+    "KLPN": [
+      "503/TON-026",
+      "503/KE -272",
+      "503/KOT-273"
+    ],
+    "SS": [
+      "503/SLD-027",
+      "503/SND-028",
+      "501/SOK-169",
+      "501/SET-170",
+      "501/SUK-193",
+      "501/SHT-194",
+      "503/SFM-349",
+      "501/TUH-410",
+      "501/ST -417",
+      "501/SIS-431",
+      "501/DTI-476"
+    ],
+    "FM": [
+      "503/SLD-027",
+      "503/SFM-349"
+    ],
+    "GRN": [
+      "503/SLD-027",
+      "501/GZE-435"
+    ],
+    "FLD": [
+      "503/SLD-027"
+    ],
+    "UHT": [
+      "503/SND-028",
+      "501/SHT-194",
+      "501/ST -417"
+    ],
+    "DMND": [
+      "503/SND-028"
+    ],
+    "RCH": [
+      "503/RLD-029",
+      "503/ROT-030"
+    ],
+    "GLD": [
+      "503/RLD-029"
+    ],
+    "IC": [
+      "503/ROT-030",
+      "503/OAM-042",
+      "503/ILA-057",
+      "501/IAM-111",
+      "503/ECE-230",
+      "503/EAM-231",
+      "503/CCE-238",
+      "503/CCE-240",
+      "503/ACE-242",
+      "503/VCE-247",
+      "503/CCE-250",
+      "503/WCE-252",
+      "503/BEE-254",
+      "503/IS -256",
+      "503/CEE-257",
+      "503/BEE-258",
+      "503/CCE-264",
+      "503/TCE-266",
+      "503/RCE-268",
+      "503/MCE-270",
+      "503/KE -272",
+      "503/CCE-274",
+      "503/CCE-278",
+      "503/LCE-280",
+      "503/LCE-282",
+      "503/SCE-284",
+      "503/SAM-286"
+    ],
+    "HT": [
+      "503/ROT-030",
+      "503/COT-237",
+      "503/AOT-243",
+      "503/VOT-248",
+      "503/COT-251",
+      "503/WOT-253",
+      "503/COT-265",
+      "503/TOT-267",
+      "503/ROT-269",
+      "503/MOT-271",
+      "503/KOT-273",
+      "503/COT-275",
+      "503/LOT-281",
+      "503/LOT-283",
+      "503/SOT-285",
+      "503/SOT-290",
+      "503/SOT-292",
+      "503/VOT-294",
+      "503/TOT-296",
+      "501/BRS-319",
+      "501/DOT-407"
+    ],
+    "YKLT": [
+      "503/YLT-031"
+    ],
+    "JNGL": [
+      "503/JLE-032",
+      "503/JAK-033"
+    ],
+    "JC": [
+      "503/JLE-032",
+      "503/JAK-033"
+    ],
+    "APPL": [
+      "503/JLE-032",
+      "503/BLE-048",
+      "503/AAI-305",
+      "503/Aai-361"
+    ],
+    "SRSK": [
+      "503/JAK-033"
+    ],
+    "RBST": [
+      "503/RND-034"
+    ],
+    "BLND": [
+      "503/RND-034",
+      "503/AND-035",
+      "503/AAL-036"
+    ],
+    "ARBC": [
+      "503/AND-035",
+      "503/AAL-036"
+    ],
+    "SSNL": [
+      "503/AAL-036",
+      "503/SNS-038",
+      "503/MAL-226",
+      "503/CAL-239",
+      "503/CCE-240",
+      "503/CAL-241",
+      "503/AAL-244",
+      "503/DAL-246"
+    ],
+    "CLD": [
+      "503/CNS-037"
+    ],
+    "BRW": [
+      "503/CNS-037",
+      "503/MLY-225",
+      "503/MAL-226",
+      "503/MIC-227",
+      "503/OEW-261",
+      "503/CEW-262",
+      "503/PEW-263"
+    ],
+    "BNS": [
+      "503/CNS-037",
+      "503/SNS-038",
+      "503/DNS-039",
+      "503/ENS-040"
+    ],
+    "DLY": [
+      "503/DNS-039",
+      "503/MLY-225",
+      "503/DLY-245"
+    ],
+    "EXTC": [
+      "503/ENS-040",
+      "503/MIC-227"
+    ],
+    "OZ": [
+      "503/OSE-041",
+      "503/OAM-042",
+      "503/OAM-043",
+      "503/OKU-044",
+      "503/ODS-351",
+      "503/OSE-352"
+    ],
+    "T": [
+      "503/OSE-041",
+      "503/OAM-042",
+      "503/OAM-043",
+      "503/OKU-044",
+      "503/LCE-280",
+      "503/LOT-281",
+      "503/LCE-282",
+      "503/LOT-283",
+      "503/SCE-284",
+      "503/SOT-285",
+      "503/ODS-351",
+      "503/OSE-352",
+      "501/GZE-435"
+    ],
+    "RS": [
+      "503/OSE-041",
+      "503/VE -293",
+      "503/VOT-294",
+      "503/LSE-307",
+      "503/OSE-352"
+    ],
+    "MNT": [
+      "503/OAM-042",
+      "501/MCE-312",
+      "501/MSU-320"
+    ],
+    "CRM": [
+      "503/OAM-042",
+      "503/ILA-057",
+      "501/CAM-091",
+      "501/IAM-111",
+      "503/EAM-231",
+      "503/CEE-259",
+      "503/SAM-286"
+    ],
+    "TRPCL": [
+      "503/OAM-043",
+      "503/TMS-295",
+      "503/TOT-296",
+      "503/TAM-353"
+    ],
+    "DRM": [
+      "503/OAM-043",
+      "503/TAM-353"
+    ],
+    "TMN": [
+      "503/OKU-044",
+      "501/TUN-209"
+    ],
+    "BK": [
+      "503/OKU-044",
+      "501/MKU-150"
+    ],
+    "TH": [
+      "503/TJI-045",
+      "501/TCI-195",
+      "503/TNY-287"
+    ],
+    "TNG": [
+      "503/TJI-045"
+    ],
+    "TJ": [
+      "503/TJI-045"
+    ],
+    "NNS": [
+      "503/BAS-049"
+    ],
+    "JRK": [
+      "503/JST-051",
+      "503/JAL-052",
+      "501/DUK-101",
+      "501/JMO-115",
+      "501/JIS-116",
+      "503/BAL-350"
+    ],
+    "SNKST": [
+      "503/JST-051"
+    ],
+    "LKL": [
+      "503/JAL-052",
+      "503/BAL-350"
+    ],
+    "PR": [
+      "503/BAR-053"
+    ],
+    "WRTL": [
+      "503/WEL-054",
+      "501/WEL-218"
+    ],
+    "GL": [
+      "503/GCK-055",
+      "503/GEN-059",
+      "503/GIR-060",
+      "501/GUS-109",
+      "501/GIR-110",
+      "501/GAH-219"
+    ],
+    "STCK": [
+      "503/GCK-055"
+    ],
+    "CRMBL": [
+      "501/CEL-056",
+      "501/CAL-092",
+      "501/CHA-093",
+      "501/CEO-094",
+      "501/CAT-433"
+    ],
+    "RGL": [
+      "503/RAL-058",
+      "503/HAL-255"
+    ],
+    "ARN": [
+      "503/GEN-059"
+    ],
+    "PSR": [
+      "503/GIR-060",
+      "501/GIR-110"
+    ],
+    "CL": [
+      "503/CON-061"
+    ],
+    "GLN": [
+      "503/CON-061",
+      "503/GON-383"
+    ],
+    "ES": [
+      "503/EU -062"
+    ],
+    "BT": [
+      "503/EU -062",
+      "501/OOS-341"
+    ],
+    "MNRL": [
+      "503/MAL-063",
+      "503/MER-279"
+    ],
+    "PPR": [
+      "503/P60-064"
+    ],
+    "V60": [
+      "503/P60-064"
+    ],
+    "CP": [
+      "503/CP -065",
+      "506/CUP-359",
+      "506/SUP-448",
+      "506/CNG-449"
+    ],
+    "PS": [
+      "506/PLL-066",
+      "501/PK -408",
+      "803/PAK-497"
+    ],
+    "TS": [
+      "506/PLL-066",
+      "501/PK -408",
+      "501/LAK-453",
+      "502/TJA-496",
+      "802/TR -501"
+    ],
+    "MNYK": [
+      "506/PLL-066",
+      "501/MKU-150",
+      "501/MNG-151",
+      "501/MPA-152",
+      "501/MEN-153",
+      "501/PK -408",
+      "501/LAK-453"
+    ],
+    "ATM": [
+      "501/AT)-067"
+    ],
+    "BLN": [
+      "501/AT)-067",
+      "703/IER-405"
+    ],
+    "AB": [
+      "501/AT)-067"
+    ],
+    "140G": [
+      "501/AT)-067"
+    ],
+    "BKNG": [
+      "501/BER-068"
+    ],
+    "PWDR": [
+      "501/BER-068"
+    ],
+    "BKS": [
+      "501/BSO-069"
+    ],
+    "BSL": [
+      "501/BIL-070"
+    ],
+    "BWNG": [
+      "501/BAY-071",
+      "501/BNG-072",
+      "501/BKG-073",
+      "501/BUK-074",
+      "501/BKG-075",
+      "501/DNG-100",
+      "501/BAS-223",
+      "501/BAS-224"
+    ],
+    "BMBY": [
+      "501/BAY-071"
+    ],
+    "GRNG": [
+      "501/BNG-072",
+      "501/MNG-151"
+    ],
+    "MRH": [
+      "501/BKG-073",
+      "501/CAH-081",
+      "501/CAR-083",
+      "501/GAH-219",
+      "501/BAS-223",
+      "501/CAH-416",
+      "801/SAH-503"
+    ],
+    "KPS": [
+      "501/BKG-073",
+      "501/BKG-075",
+      "501/BAS-223",
+      "501/BAS-224"
+    ],
+    "1KG": [
+      "501/BKG-073",
+      "501/BKG-075",
+      "506/PKG-388"
+    ],
+    "PTH": [
+      "501/BUK-074",
+      "501/BKG-075",
+      "501/KIH-136",
+      "501/LUK-140",
+      "501/WIH-217",
+      "501/BAS-224"
+    ],
+    "BBK": [
+      "501/BUK-074",
+      "501/CUK-082",
+      "501/JUK-117",
+      "501/KUK-132",
+      "501/LUK-140",
+      "501/MUK-148",
+      "501/PUK-157",
+      "501/PUK-159",
+      "501/PUK-160",
+      "501/SUK-193",
+      "501/TUK-212",
+      "501/MUK-499"
+    ],
+    "BF": [
+      "501/BON-076",
+      "501/BES-077",
+      "501/BCE-078",
+      "501/SEF-187",
+      "501/SAX-188",
+      "501/SEF-315",
+      "501/BRS-319"
+    ],
+    "BCN": [
+      "501/BON-076"
+    ],
+    "PTS": [
+      "501/BES-077"
+    ],
+    "SLC": [
+      "501/BCE-078",
+      "501/KCE-495"
+    ],
+    "BRS": [
+      "501/BAS-079",
+      "501/TAS-199"
+    ],
+    "BNCS": [
+      "501/BIS-080"
+    ],
+    "CB": [
+      "501/CAH-081",
+      "501/CUK-082",
+      "501/CAR-083",
+      "501/CAU-084",
+      "501/MBE-149",
+      "501/CAH-416"
+    ],
+    "RWT": [
+      "501/CAH-081",
+      "501/CAU-084",
+      "501/CAH-416"
+    ],
+    "BSR": [
+      "501/CAR-083",
+      "501/UAR-382"
+    ],
+    "HJ": [
+      "501/CAU-084"
+    ],
+    "CJN": [
+      "501/CUN-085"
+    ],
+    "CSM": [
+      "501/CIM-086"
+    ],
+    "CHL": [
+      "501/CKE-087",
+      "501/BRS-319"
+    ],
+    "FLK": [
+      "501/CKE-087"
+    ],
+    "CHCCRNCHY": [
+      "501/CHY-088"
+    ],
+    "CHRRS": [
+      "501/COS-089"
+    ],
+    "CRNG": [
+      "501/CNG-090"
+    ],
+    "CKNG": [
+      "501/CAM-091"
+    ],
+    "CK": [
+      "501/CAL-092",
+      "501/CKA-095"
+    ],
+    "ORGNL": [
+      "501/CAL-092",
+      "503/OEW-261"
+    ],
+    "OR": [
+      "501/CEO-094"
+    ],
+    "CRRY": [
+      "501/COK-096",
+      "501/CET-313"
+    ],
+    "BLK": [
+      "501/COK-096"
+    ],
+    "DD": [
+      "501/DAM-097"
+    ],
+    "AYM": [
+      "501/DAM-097",
+      "501/SAM-180",
+      "501/PAM-456"
+    ],
+    "DGNG": [
+      "501/DAR-098",
+      "501/DTO-099",
+      "804/PNG-450"
+    ],
+    "RWN": [
+      "501/DTO-099",
+      "501/RAH-321",
+      "501/BON-455"
+    ],
+    "ST": [
+      "501/DTO-099",
+      "501/SYA-322"
+    ],
+    "DN": [
+      "501/DNG-100",
+      "501/DUK-101",
+      "501/DG)-102",
+      "501/DAM-103",
+      "610/LIR-369",
+      "506/OAR-371"
+    ],
+    "KR": [
+      "501/DG)-102",
+      "503/KZY-365",
+      "503/KLE-366",
+      "503/KER-367",
+      "503/KLE-368"
+    ],
+    "20G": [
+      "501/DG)-102"
+    ],
+    "SLM": [
+      "501/DAM-103"
+    ],
+    "EB": [
+      "501/EBI-104"
+    ],
+    "EMPNG": [
+      "501/ENG-105"
+    ],
+    "FTTCCN": [
+      "501/FNE-106"
+    ],
+    "FRNCH": [
+      "501/FES-107",
+      "501/FSE-336",
+      "501/FS -337"
+    ],
+    "FRS": [
+      "501/FES-107",
+      "501/FSE-336",
+      "501/FS -337"
+    ],
+    "GRM": [
+      "501/GAM-108"
+    ],
+    "HLS": [
+      "501/GUS-109"
+    ],
+    "JH": [
+      "501/JHE-112"
+    ],
+    "JMR": [
+      "501/JKI-113",
+      "501/JGR-114"
+    ],
+    "ENK": [
+      "501/JKI-113"
+    ],
+    "KNCNG": [
+      "501/JGR-114"
+    ],
+    "LM": [
+      "501/JMO-115",
+      "503/LOR-304",
+      "503/Lme-362"
+    ],
+    "NPS": [
+      "501/JIS-116"
+    ],
+    "JNTN": [
+      "501/JUK-117"
+    ],
+    "KCNG": [
+      "501/KNG-118"
+    ],
+    "PNJNG": [
+      "501/KNG-118"
+    ],
+    "KLD": [
+      "501/KO)-119",
+      "501/KO)-120"
+    ],
+    "RYK": [
+      "501/KO)-119"
+    ],
+    "MSK": [
+      "501/KO)-120"
+    ],
+    "KCMBH": [
+      "501/KAH-121"
+    ],
+    "KCP": [
+      "501/KAN-122",
+      "501/KIS-123",
+      "501/KIS-124",
+      "501/KIN-428"
+    ],
+    "IKN": [
+      "501/KAN-122"
+    ],
+    "INGGRS": [
+      "501/KIS-123"
+    ],
+    "MNS": [
+      "501/KIS-124",
+      "501/SIS-431"
+    ],
+    "KJ": [
+      "501/KAR-125",
+      "501/KLA-126",
+      "501/KAN-127",
+      "501/KAY-354",
+      "501/KIX-474",
+      "501/KCE-495"
+    ],
+    "CHDDR": [
+      "501/KAR-125"
+    ],
+    "MZRLL": [
+      "501/KLA-126"
+    ],
+    "PRMSN": [
+      "501/KAN-127"
+    ],
+    "KLP": [
+      "501/KUT-128",
+      "501/MPA-152"
+    ],
+    "PRT": [
+      "501/KUT-128"
+    ],
+    "KNCR": [
+      "501/KUR-129"
+    ],
+    "KNTNG": [
+      "501/KNG-130"
+    ],
+    "KRPK": [
+      "501/KUK-131",
+      "501/KNG-356",
+      "501/KOL-500"
+    ],
+    "KTMBR": [
+      "501/KUK-132"
+    ],
+    "KWP": [
+      "501/KNG-133"
+    ],
+    "SLD": [
+      "501/KNG-133",
+      "501/SDA-181",
+      "501/SNE-182",
+      "501/CAD-338",
+      "501/RAD-339"
+    ],
+    "DRSSNG": [
+      "501/KNG-133"
+    ],
+    "KKMN": [
+      "501/KOY-134"
+    ],
+    "SY": [
+      "501/KOY-134"
+    ],
+    "KTKT": [
+      "501/KAT-135",
+      "501/KLE-343",
+      "501/K0R-414"
+    ],
+    "KL": [
+      "501/KIH-136",
+      "501/KGU-137"
+    ],
+    "UNG": [
+      "501/KGU-137"
+    ],
+    "KC": [
+      "501/KAI-138"
+    ],
+    "KNYT": [
+      "501/KIT-139"
+    ],
+    "LD": [
+      "501/LUK-140"
+    ],
+    "MD": [
+      "501/MDU-141"
+    ],
+    "MKRN": [
+      "501/MNI-142"
+    ],
+    "MYNS": [
+      "501/MSE-143"
+    ],
+    "MYM": [
+      "501/MAS-144"
+    ],
+    "PDS": [
+      "501/MAS-144"
+    ],
+    "MCN": [
+      "501/MTO-145"
+    ],
+    "AJNMT": [
+      "501/MTO-145"
+    ],
+    "MNDN": [
+      "501/MAN-146",
+      "501/TAN-203"
+    ],
+    "MNTG": [
+      "501/MGA-147"
+    ],
+    "ML": [
+      "501/MUK-148",
+      "501/MBE-149",
+      "501/LST-340"
+    ],
+    "WJN": [
+      "501/MEN-153",
+      "501/WAM-216",
+      "501/WIH-217"
+    ],
+    "OLV": [
+      "501/OA)-154"
+    ],
+    "OL": [
+      "501/OA)-154"
+    ],
+    "CNL": [
+      "501/OA)-154"
+    ],
+    "ORGN": [
+      "501/ONO-155"
+    ],
+    "PH": [
+      "501/PET-156",
+      "501/PAM-456"
+    ],
+    "FLLT": [
+      "501/PET-156"
+    ],
+    "PL": [
+      "501/PUK-157"
+    ],
+    "PNGST": [
+      "501/PR)-158",
+      "501/KIT-473"
+    ],
+    "PPRK": [
+      "501/PUK-159"
+    ],
+    "PRSLY": [
+      "501/PUK-160",
+      "501/PSH-161"
+    ],
+    "FRSH": [
+      "501/PSH-161"
+    ],
+    "PST": [
+      "501/PAN-162",
+      "501/KLI-418"
+    ],
+    "PNDN": [
+      "501/PAN-162"
+    ],
+    "PWRN": [
+      "501/PNG-163"
+    ],
+    "KNNG": [
+      "501/PNG-163",
+      "802/CNG-401",
+      "501/KUR-419"
+    ],
+    "PTT": [
+      "501/PCY-164",
+      "501/CES-334"
+    ],
+    "WDGST": [
+      "501/PCY-164"
+    ],
+    "SPCY": [
+      "501/PCY-164",
+      "501/SGS-329"
+    ],
+    "RSMRY": [
+      "501/RRY-165",
+      "503/RRY-364"
+    ],
+    "RT": [
+      "501/RTE-166",
+      "501/RAR-167",
+      "501/TTI-204"
+    ],
+    "BGTT": [
+      "501/RTE-166",
+      "501/BTE-411"
+    ],
+    "TWR": [
+      "501/RAR-167",
+      "501/TUH-410"
+    ],
+    "SNTN": [
+      "501/SAN-168"
+    ],
+    "BNGKK": [
+      "501/SOK-169"
+    ],
+    "SC": [
+      "501/SBQ-171",
+      "501/SSE-172",
+      "501/SAT-173",
+      "501/SAT-174",
+      "501/SSU-175",
+      "501/SAL-176",
+      "501/SAR-177",
+      "501/SRI-178",
+      "501/SRI-179",
+      "506/SUP-448"
+    ],
+    "BBQ": [
+      "501/SBQ-171"
+    ],
+    "BLGNS": [
+      "501/SSE-172",
+      "501/FSE-336"
+    ],
+    "CRRS": [
+      "501/SAT-173",
+      "501/SAT-174",
+      "501/SSU-175"
+    ],
+    "TRMS": [
+      "501/SSU-175",
+      "501/TLE-342",
+      "501/TZE-434"
+    ],
+    "SMBL": [
+      "501/SAL-176",
+      "501/CAH-316",
+      "501/SAL-327"
+    ],
+    "TRTR": [
+      "501/SAR-177"
+    ],
+    "TRM": [
+      "501/SRI-178",
+      "501/SRI-179"
+    ],
+    "SR": [
+      "501/SRI-178",
+      "501/SRI-179"
+    ],
+    "SYP": [
+      "501/SAM-180"
+    ],
+    "RMN": [
+      "501/SNE-182"
+    ],
+    "SLDR": [
+      "501/SRI-183"
+    ],
+    "SRH": [
+      "501/SEH-184"
+    ],
+    "SHS": [
+      "501/SRI-185"
+    ],
+    "NR": [
+      "501/SRI-185",
+      "501/NPY-332"
+    ],
+    "SKM": [
+      "501/SKM-186"
+    ],
+    "SMKD": [
+      "501/SEF-187",
+      "501/SAX-188"
+    ],
+    "DLMX": [
+      "501/SAX-188"
+    ],
+    "SSS": [
+      "501/SIS-189"
+    ],
+    "SPGHTT": [
+      "501/STI-190",
+      "501/STE-310",
+      "501/DTI-476"
+    ],
+    "SPRNG": [
+      "501/SLL-191"
+    ],
+    "AC": [
+      "501/TCI-195",
+      "503/AAI-305",
+      "503/Aai-361",
+      "703/SAC-377"
+    ],
+    "TG": [
+      "501/TGE-196",
+      "503/EG)-308"
+    ],
+    "TLR": [
+      "501/TUR-197",
+      "501/TIN-198",
+      "501/T 1-323",
+      "501/T/2-324",
+      "501/KUR-419"
+    ],
+    "ASN": [
+      "501/TIN-198",
+      "501/KIN-428"
+    ],
+    "TPNG": [
+      "501/TAS-199",
+      "501/TRA-200",
+      "501/TBE-201",
+      "501/TNA-202",
+      "501/TAN-203",
+      "501/TTI-204",
+      "501/TRU-205",
+      "501/TRA-206"
+    ],
+    "CKR": [
+      "501/TRA-200"
+    ],
+    "KB": [
+      "501/TBE-201"
+    ],
+    "MZN": [
+      "501/TNA-202"
+    ],
+    "SGTG": [
+      "501/TRU-205"
+    ],
+    "BR": [
+      "501/TRU-205",
+      "506/OAR-371"
+    ],
+    "TMPR": [
+      "501/TRA-206"
+    ],
+    "TRS": [
+      "501/TSI-207"
+    ],
+    "THYM": [
+      "501/TME-208"
+    ],
+    "TMT": [
+      "501/TRY-210"
+    ],
+    "CHRRY": [
+      "501/TRY-210"
+    ],
+    "TRTLL": [
+      "501/TLA-211"
+    ],
+    "TRFFL": [
+      "501/TUK-212",
+      "501/TSA-213"
+    ],
+    "SLS": [
+      "501/TSA-213"
+    ],
+    "ESSNC": [
+      "501/VCE-214"
+    ],
+    "VRMCLL": [
+      "501/VLI-215"
+    ],
+    "HTM": [
+      "501/WAM-216",
+      "801/SAM-502"
+    ],
+    "UDNG": [
+      "501/UIL-220",
+      "501/KNG-356",
+      "501/UAR-382"
+    ],
+    "KCL": [
+      "501/UIL-220"
+    ],
+    "KLWK": [
+      "501/KEK-221"
+    ],
+    "KMR": [
+      "501/KRI-222"
+    ],
+    "MNL": [
+      "503/MLY-225",
+      "503/MAL-226",
+      "503/MIC-227"
+    ],
+    "CLDBRW": [
+      "503/CEW-228"
+    ],
+    "EXTR": [
+      "503/EOT-229",
+      "503/ECE-230",
+      "503/EAM-231"
+    ],
+    "SHT": [
+      "503/EOT-229"
+    ],
+    "ALS": [
+      "503/AXE-232",
+      "503/IS -256",
+      "501/ACE-314",
+      "501/AER-330"
+    ],
+    "CFF": [
+      "503/AXE-232",
+      "503/COT-237",
+      "503/CCE-238",
+      "503/CAL-239",
+      "503/CCE-240",
+      "503/BEE-254",
+      "503/IS -256",
+      "503/CEE-257",
+      "503/BEE-258"
+    ],
+    "MX": [
+      "503/AXE-232"
+    ],
+    "ESPRSS": [
+      "503/ELE-233",
+      "503/ELE-234"
+    ],
+    "SNGL": [
+      "503/ELE-233"
+    ],
+    "DBL": [
+      "503/ELE-234"
+    ],
+    "CPPCN": [
+      "503/CNO-235",
+      "503/CAL-241"
+    ],
+    "AFFGT": [
+      "503/ATO-236"
+    ],
+    "LTT": [
+      "503/COT-237",
+      "503/CCE-238",
+      "503/CAL-239",
+      "503/CCE-240",
+      "503/DLY-245",
+      "503/DAL-246",
+      "503/VCE-247",
+      "503/VOT-248",
+      "503/CCE-250",
+      "503/COT-251",
+      "503/WCE-252",
+      "503/WOT-253"
+    ],
+    "AMRCN": [
+      "503/ACE-242",
+      "503/AOT-243",
+      "503/AAL-244"
+    ],
+    "DRTY": [
+      "503/DLY-245",
+      "503/DAL-246"
+    ],
+    "MCHCCN": [
+      "503/MNO-249"
+    ],
+    "HS": [
+      "503/HAL-255"
+    ],
+    "BRL": [
+      "503/CEE-259"
+    ],
+    "MLK": [
+      "503/OEW-261",
+      "503/CEW-262",
+      "503/PEW-263",
+      "501/K0R-414"
+    ],
+    "CHCLT": [
+      "503/CCE-264",
+      "503/COT-265",
+      "501/CST-345",
+      "503/DTE-348"
+    ],
+    "FLMNG": [
+      "503/FGO-276"
+    ],
+    "PNK": [
+      "503/PER-277"
+    ],
+    "BSTR": [
+      "503/PER-277"
+    ],
+    "WTR": [
+      "503/MER-279"
+    ],
+    "BDS": [
+      "503/SAM-286",
+      "503/SDS-289",
+      "503/SOT-290"
+    ],
+    "HRMNY": [
+      "503/TNY-287"
+    ],
+    "GLR": [
+      "503/GRA-288"
+    ],
+    "FLDS": [
+      "503/SDS-291",
+      "503/SOT-292",
+      "503/ODS-351"
+    ],
+    "DRMS": [
+      "503/TMS-295",
+      "503/TOT-296"
+    ],
+    "ORNG": [
+      "503/OST-297"
+    ],
+    "BST": [
+      "503/OST-297",
+      "503/SST-298"
+    ],
+    "SNNY": [
+      "503/SST-298"
+    ],
+    "LGR": [
+      "503/LER-299",
+      "503/KER-367"
+    ],
+    "ISLND": [
+      "503/ILE-300",
+      "503/KLE-366"
+    ],
+    "AL": [
+      "503/ILE-300",
+      "503/ELE-301",
+      "503/KLE-368"
+    ],
+    "ESY": [
+      "503/ELE-301",
+      "503/KLE-368"
+    ],
+    "I": [
+      "503/I.A-302"
+    ],
+    "P": [
+      "503/I.A-302"
+    ],
+    "A": [
+      "503/I.A-302",
+      "501/TUH-410"
+    ],
+    "SSSN": [
+      "503/SZY-303"
+    ],
+    "HZY": [
+      "503/SZY-303",
+      "503/KZY-365"
+    ],
+    "FLVR": [
+      "503/LOR-304",
+      "503/POR-306"
+    ],
+    "GNGR": [
+      "503/AAI-305",
+      "503/Aai-361"
+    ],
+    "PSSNFRT": [
+      "503/POR-306",
+      "503/Pva-363"
+    ],
+    "GV": [
+      "503/POR-306",
+      "503/Pva-363"
+    ],
+    "EXPLR": [
+      "503/EG)-308"
+    ],
+    "TST": [
+      "503/EG)-308",
+      "501/LST-340",
+      "501/CST-345",
+      "501/CST-346"
+    ],
+    "BNDLNG": [
+      "503/EG)-308"
+    ],
+    "MC": [
+      "501/MSE-309"
+    ],
+    "CHS": [
+      "501/MSE-309",
+      "501/GAD-328",
+      "501/CST-346"
+    ],
+    "AGL": [
+      "501/STE-310"
+    ],
+    "FRGRNT": [
+      "501/STE-310"
+    ],
+    "FTTCN": [
+      "501/FDO-311",
+      "501/LNE-421"
+    ],
+    "ALFRD": [
+      "501/FDO-311"
+    ],
+    "BTTR": [
+      "501/MCE-312"
+    ],
+    "RC": [
+      "501/MCE-312",
+      "501/ACE-314"
+    ],
+    "CHCKN": [
+      "501/CET-313",
+      "501/CAH-316",
+      "501/CYO-317",
+      "501/SGS-329"
+    ],
+    "CTLT": [
+      "501/CET-313"
+    ],
+    "FRD": [
+      "501/ACE-314"
+    ],
+    "SWT": [
+      "501/SEF-315",
+      "501/GV -413"
+    ],
+    "SVRY": [
+      "501/SEF-315"
+    ],
+    "MTH": [
+      "501/CAH-316"
+    ],
+    "EGG": [
+      "501/CYO-317",
+      "501/CGG-318",
+      "501/S 1-325",
+      "501/S/2-326"
+    ],
+    "MY": [
+      "501/CYO-317"
+    ],
+    "CHCKHN": [
+      "501/CGG-318"
+    ],
+    "PPPRS": [
+      "501/BRS-319"
+    ],
+    "KTS": [
+      "501/MSU-320"
+    ],
+    "ABH": [
+      "501/RAH-321"
+    ],
+    "KY": [
+      "501/SYA-322"
+    ],
+    "GRLC": [
+      "501/GAD-328"
+    ],
+    "WNGS": [
+      "501/SGS-329"
+    ],
+    "PLTRR": [
+      "501/AER-330"
+    ],
+    "LCL": [
+      "501/LER-331"
+    ],
+    "PLTTR": [
+      "501/LER-331"
+    ],
+    "CRSPY": [
+      "501/NPY-332",
+      "501/CES-334"
+    ],
+    "ONN": [
+      "501/OGS-333"
+    ],
+    "RNGS": [
+      "501/OGS-333"
+    ],
+    "WDGS": [
+      "501/CES-334"
+    ],
+    "CRSP": [
+      "501/COL-335"
+    ],
+    "EN": [
+      "501/COL-335"
+    ],
+    "RL": [
+      "501/COL-335"
+    ],
+    "CSR": [
+      "501/CAD-338"
+    ],
+    "RSTD": [
+      "501/RAD-339"
+    ],
+    "SSM": [
+      "501/RAD-339"
+    ],
+    "LV": [
+      "501/LST-340",
+      "501/LAK-453"
+    ],
+    "ON": [
+      "501/OOS-341"
+    ],
+    "CHRS": [
+      "501/OOS-341"
+    ],
+    "TWST": [
+      "501/TLE-342"
+    ],
+    "WFFL": [
+      "501/TLE-342",
+      "501/KLE-343",
+      "501/MLE-344"
+    ],
+    "KRZY": [
+      "501/KLE-343"
+    ],
+    "MDNSS": [
+      "501/MLE-344"
+    ],
+    "CRMR": [
+      "503/CER-347"
+    ],
+    "DSTLS": [
+      "503/SFM-349"
+    ],
+    "SPRD": [
+      "501/KAY-354"
+    ],
+    "DY": [
+      "501/KAY-354"
+    ],
+    "GS": [
+      "501/GKG-355",
+      "506/GLE-391"
+    ],
+    "12KG": [
+      "501/GKG-355",
+      "610/LKG-415"
+    ],
+    "GLZ": [
+      "501/CZE-357",
+      "501/TZE-434",
+      "501/GZE-435",
+      "501/CRK-498"
+    ],
+    "GRLK": [
+      "501/GER-358"
+    ],
+    "PDR": [
+      "501/GER-358"
+    ],
+    "RKK": [
+      "505/ROK-360"
+    ],
+    "SSN": [
+      "503/KZY-365"
+    ],
+    "ALL": [
+      "503/KLE-366"
+    ],
+    "LSTRK": [
+      "610/LIR-369"
+    ],
+    "AR": [
+      "610/LIR-369",
+      "506/OAR-371"
+    ],
+    "WF": [
+      "614/WFI-370"
+    ],
+    "OPRSNL": [
+      "506/OAR-371",
+      "506/OEN-372"
+    ],
+    "KTCHN": [
+      "506/OEN-372"
+    ],
+    "BNSN": [
+      "615/BIN-373"
+    ],
+    "G": [
+      "802/GAN-374"
+    ],
+    "CLN": [
+      "802/GAN-374"
+    ],
+    "BND": [
+      "704/BND-375"
+    ],
+    "SDT": [
+      "703/SWC-376"
+    ],
+    "WC": [
+      "703/SWC-376"
+    ],
+    "SRVC": [
+      "703/SAC-377"
+    ],
+    "TKNG": [
+      "703/TNG-378"
+    ],
+    "LN": [
+      "615/LIN-379"
+    ],
+    "BYR": [
+      "615/BIZ-380"
+    ],
+    "UTNG": [
+      "615/BIZ-380"
+    ],
+    "AZ": [
+      "615/BIZ-380"
+    ],
+    "STFF": [
+      "616/STP-381",
+      "616/SET-396",
+      "616/SDA-429",
+      "616/STO-457",
+      "616/SAR-477",
+      "616/SYO-478",
+      "616/SNA-479",
+      "616/SAR-480",
+      "616/SKA-481",
+      "616/SEL-482",
+      "616/SIS-483",
+      "616/SDE-484",
+      "616/SAN-485",
+      "616/SIN-486",
+      "616/SAK-487",
+      "616/SKO-488",
+      "616/STI-489",
+      "616/SIA-490",
+      "616/SYA-491",
+      "616/SID-492",
+      "616/SKI-493",
+      "616/SEL-494"
+    ],
+    "CST": [
+      "616/STP-381",
+      "616/SET-396",
+      "616/SDA-429",
+      "616/STO-457",
+      "616/SAR-477",
+      "616/SYO-478",
+      "616/SNA-479",
+      "616/SAR-480",
+      "616/SKA-481",
+      "616/SEL-482",
+      "616/SIS-483",
+      "616/SDE-484",
+      "616/SAN-485",
+      "616/SIN-486",
+      "616/SAK-487",
+      "616/SKO-488",
+      "616/STI-489",
+      "616/SIA-490",
+      "616/SYA-491",
+      "616/SID-492",
+      "616/SKI-493",
+      "616/SEL-494"
+    ],
+    "HNGGR": [
+      "616/STP-381",
+      "616/SAR-477"
+    ],
+    "TP": [
+      "616/STP-381",
+      "801/MOY-467",
+      "801/T X-470"
+    ],
+    "KRTS": [
+      "506/KAL-384"
+    ],
+    "TRML": [
+      "506/KAL-384"
+    ],
+    "PNGHRM": [
+      "502/PLA-385"
+    ],
+    "RNGN": [
+      "502/PLA-385"
+    ],
+    "STLL": [
+      "502/PLA-385"
+    ],
+    "TRSH": [
+      "506/TAG-386"
+    ],
+    "BG": [
+      "506/TAG-386",
+      "803/CDY-459"
+    ],
+    "MNCNG": [
+      "501/MNG-387"
+    ],
+    "PLSTCK": [
+      "506/PKG-388"
+    ],
+    "BY": [
+      "506/PKG-388"
+    ],
+    "SNLGTH": [
+      "506/STH-389"
+    ],
+    "HM": [
+      "501/HER-390"
+    ],
+    "BRGR": [
+      "501/HER-390"
+    ],
+    "PRTBL": [
+      "506/GLE-391"
+    ],
+    "SHTT": [
+      "503/SCH-392"
+    ],
+    "TRPL": [
+      "503/SCH-392"
+    ],
+    "LNDRY": [
+      "802/LRY-393"
+    ],
+    "BNNG": [
+      "804/BIR-394"
+    ],
+    "KSR": [
+      "804/BIR-394",
+      "801/FIR-409"
+    ],
+    "FTCPY": [
+      "801/FPY-395"
+    ],
+    "KLBT": [
+      "616/SET-396"
+    ],
+    "PRKR": [
+      "615/PIR-397"
+    ],
+    "IPL": [
+      "702/IPL-398"
+    ],
+    "SRNG": [
+      "802/San-399"
+    ],
+    "TNGN": [
+      "802/San-399"
+    ],
+    "PRM": [
+      "802/PEL-400",
+      "802/PON-402"
+    ],
+    "LNT": [
+      "802/PEL-400",
+      "802/PON-402"
+    ],
+    "APL": [
+      "802/PEL-400"
+    ],
+    "CLNG": [
+      "802/CNG-401"
+    ],
+    "RF": [
+      "802/CNG-401"
+    ],
+    "PKT": [
+      "802/PLE-403"
+    ],
+    "MLTFLD": [
+      "802/PLE-403"
+    ],
+    "20PK": [
+      "802/PLE-403"
+    ],
+    "2PK": [
+      "802/PLE-403"
+    ],
+    "BNDL": [
+      "802/PLE-403"
+    ],
+    "MMBR": [
+      "804/MIN-404"
+    ],
+    "INTSR": [
+      "804/MIN-404"
+    ],
+    "ADMN": [
+      "804/MIN-404"
+    ],
+    "IRN": [
+      "703/IER-405"
+    ],
+    "SMPH": [
+      "703/IER-405"
+    ],
+    "SPTMBR": [
+      "703/IER-405"
+    ],
+    "THRML": [
+      "801/TT -406"
+    ],
+    "BL": [
+      "801/TT -406"
+    ],
+    "PRNT": [
+      "801/TT -406"
+    ],
+    "DLMNT": [
+      "501/DOT-407",
+      "501/DTI-476"
+    ],
+    "XTR": [
+      "501/DOT-407"
+    ],
+    "FC": [
+      "801/FIR-409"
+    ],
+    "RKPN": [
+      "801/FIR-409"
+    ],
+    "UTH": [
+      "501/TUH-410"
+    ],
+    "KRSK": [
+      "804/K30-412",
+      "804/KK -475"
+    ],
+    "SBLN": [
+      "804/K30-412"
+    ],
+    "GLDN": [
+      "501/GV -413"
+    ],
+    "PV": [
+      "501/GV -413"
+    ],
+    "V": [
+      "501/GV -413"
+    ],
+    "4F": [
+      "501/K0R-414"
+    ],
+    "350R": [
+      "501/K0R-414"
+    ],
+    "LPG": [
+      "610/LKG-415"
+    ],
+    "INDMLK": [
+      "501/ST -417"
+    ],
+    "KP": [
+      "501/KLI-418",
+      "501/KUR-419"
+    ],
+    "60ML": [
+      "501/KLI-418"
+    ],
+    "VNL": [
+      "501/KLI-418"
+    ],
+    "PM": [
+      "501/KUR-419"
+    ],
+    "LFNT": [
+      "501/L00-420",
+      "501/LNE-421",
+      "501/LTI-422"
+    ],
+    "CHFR": [
+      "501/L00-420"
+    ],
+    "SPGTT": [
+      "501/LTI-422"
+    ],
+    "SDTN": [
+      "503/SAN-423",
+      "503/SIK-452"
+    ],
+    "GLDNFLL": [
+      "501/GCY-424"
+    ],
+    "CHCCRNCY": [
+      "501/GCY-424"
+    ],
+    "HNDSP": [
+      "802/HAP-425"
+    ],
+    "SBN": [
+      "802/SNG-426",
+      "802/SNI-442",
+      "804/LUN-454"
+    ],
+    "CC": [
+      "802/SNG-426",
+      "802/KNG-460",
+      "802/SNG-471"
+    ],
+    "PRNG": [
+      "802/SNG-426",
+      "802/KNG-460",
+      "802/SNG-471"
+    ],
+    "RFND": [
+      "/RND-427"
+    ],
+    "YD": [
+      "616/SDA-429"
+    ],
+    "PCKNG": [
+      "502/PNG-430"
+    ],
+    "KNTL": [
+      "501/SIS-431"
+    ],
+    "M": [
+      "501/MAN-432"
+    ],
+    "INSTN": [
+      "501/MAN-432"
+    ],
+    "CHCCHP": [
+      "501/CIP-436"
+    ],
+    "SDKH": [
+      "702/SAH-437"
+    ],
+    "PLPN": [
+      "801/PEN-438"
+    ],
+    "BLP": [
+      "501/BLP-439"
+    ],
+    "LS": [
+      "501/LOS-440"
+    ],
+    "SHSTRNG": [
+      "501/SNG-441"
+    ],
+    "EKMN": [
+      "802/SNI-442"
+    ],
+    "SNDK": [
+      "803/SPU-443"
+    ],
+    "GRP": [
+      "803/SPU-443"
+    ],
+    "VCM": [
+      "804/VOS-444"
+    ],
+    "EMBS": [
+      "804/VOS-444"
+    ],
+    "HVTR": [
+      "503/HRO-445"
+    ],
+    "WHPCRM": [
+      "501/WAM-446"
+    ],
+    "PPPR": [
+      "506/PWL-447"
+    ],
+    "BWL": [
+      "506/PWL-447"
+    ],
+    "PDDNG": [
+      "506/CNG-449"
+    ],
+    "PY": [
+      "804/PNG-450"
+    ],
+    "PNGGMK": [
+      "804/PNG-450"
+    ],
+    "SMSM": [
+      "501/SUM-451"
+    ],
+    "PLSTK": [
+      "503/SIK-452"
+    ],
+    "LFBY": [
+      "804/LUN-454"
+    ],
+    "BMB": [
+      "501/BON-455"
+    ],
+    "VT": [
+      "616/STO-457"
+    ],
+    "FRTHR": [
+      "803/FER-458"
+    ],
+    "CTKN": [
+      "803/CDY-459"
+    ],
+    "CNDY": [
+      "803/CDY-459"
+    ],
+    "KWT": [
+      "802/KNG-460"
+    ],
+    "TRY": [
+      "804/TD -461"
+    ],
+    "ANTSKD": [
+      "804/TD -461"
+    ],
+    "SP": [
+      "802/SPU-462"
+    ],
+    "MCRFBR": [
+      "802/MOP-463"
+    ],
+    "MP": [
+      "802/MOP-463",
+      "801/MEN-504"
+    ],
+    "CNTNR": [
+      "804/BER-464"
+    ],
+    "KBL": [
+      "501/KEZ-465"
+    ],
+    "TZ": [
+      "501/KEZ-465"
+    ],
+    "STCKYNT": [
+      "801/STE-466"
+    ],
+    "MSN": [
+      "801/MOY-467"
+    ],
+    "KNJY": [
+      "801/MOY-467"
+    ],
+    "ISLS": [
+      "801/ISI-468"
+    ],
+    "ZPPR": [
+      "801/ZER-469"
+    ],
+    "X": [
+      "801/T X-470"
+    ],
+    "SPN": [
+      "802/SNG-471"
+    ],
+    "BRWN": [
+      "501/BID-472"
+    ],
+    "LQD": [
+      "501/BID-472"
+    ],
+    "KLT": [
+      "501/KIT-473"
+    ],
+    "PRMX": [
+      "501/KIX-474"
+    ],
+    "WY": [
+      "616/SYO-478"
+    ],
+    "WN": [
+      "616/SNA-479"
+    ],
+    "ANHR": [
+      "616/SAR-480"
+    ],
+    "FRSK": [
+      "616/SKA-481"
+    ],
+    "IRL": [
+      "616/SEL-482"
+    ],
+    "ADHS": [
+      "616/SIS-483"
+    ],
+    "AD": [
+      "616/SDE-484"
+    ],
+    "IWN": [
+      "616/SAN-485"
+    ],
+    "ALVN": [
+      "616/SIN-486"
+    ],
+    "RZK": [
+      "616/SAK-487",
+      "616/SKI-493"
+    ],
+    "ARK": [
+      "616/SKO-488"
+    ],
+    "AST": [
+      "616/STI-489"
+    ],
+    "SN": [
+      "616/SIA-490"
+    ],
+    "RY": [
+      "616/SYA-491"
+    ],
+    "APD": [
+      "616/SID-492"
+    ],
+    "FDL": [
+      "616/SEL-494"
+    ],
+    "BLNJ": [
+      "502/TJA-496"
+    ],
+    "STK": [
+      "803/PAK-497"
+    ],
+    "CLLNS": [
+      "501/CRK-498"
+    ],
+    "DP": [
+      "501/CRK-498"
+    ],
+    "DRK": [
+      "501/CRK-498"
+    ],
+    "JNGKL": [
+      "501/KOL-500"
+    ],
+    "DPR": [
+      "802/TR -501"
+    ],
+    "SPDL": [
+      "801/SAM-502",
+      "801/SAH-503"
+    ],
+    "DKMN": [
+      "801/MEN-504"
+    ],
+    "STPLR": [
+      "801/SER-505"
+    ]
+  }
+}

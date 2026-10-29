@@ -1,0 +1,4034 @@
+[
+  {
+    "kode_produk": "503/DEL-002",
+    "nama_produk": "DRIPP CARAMEL",
+    "kategori": "COGS Drinks",
+    "uom": "BOTOL @760ml",
+    "qty_per_uom": "760",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/DLA-003",
+    "nama_produk": "DRIPP VANILLA",
+    "kategori": "COGS Drinks",
+    "uom": "BOTOL @760ml",
+    "qty_per_uom": "760",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/DTH-004",
+    "nama_produk": "DRIPP BUTTERSCOTH",
+    "kategori": "COGS Drinks",
+    "uom": "BOTOL @760ml",
+    "qty_per_uom": "760",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/DEE-005",
+    "nama_produk": "DRIPP LYCHEE",
+    "kategori": "COGS Drinks",
+    "uom": "BOTOL @760ml",
+    "qty_per_uom": "760",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/DCH-006",
+    "nama_produk": "DRIPP PEACH",
+    "kategori": "COGS Drinks",
+    "uom": "BOTOL @760ml",
+    "qty_per_uom": "760",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/DLP-007",
+    "nama_produk": "DRIPP STRAWBERRY PULP",
+    "kategori": "COGS Drinks",
+    "uom": "BOTOL @760ml",
+    "qty_per_uom": "760",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/DER-008",
+    "nama_produk": "DRIPP ELDERFLOWER",
+    "kategori": "COGS Drinks",
+    "uom": "BOTOL @760ml",
+    "qty_per_uom": "760",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/DUM-009",
+    "nama_produk": "DENALI RUM",
+    "kategori": "COGS Drinks",
+    "uom": "BOTOL @750ml",
+    "qty_per_uom": "750",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/DIO-010",
+    "nama_produk": "DRIPP PISTACHIO",
+    "kategori": "COGS Drinks",
+    "uom": "BOTOL @760ml",
+    "qty_per_uom": "760",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/MHO-011",
+    "nama_produk": "MONIN LEMON RANTCHO",
+    "kategori": "COGS Drinks",
+    "uom": "BOTOL @700ML",
+    "qty_per_uom": "700",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/MES-012",
+    "nama_produk": "MONIN WALNUT BROWNIES",
+    "kategori": "COGS Drinks",
+    "uom": "BOTOL @700ML",
+    "qty_per_uom": "700",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/MAT-013",
+    "nama_produk": "MONIN COKLAT",
+    "kategori": "COGS Drinks",
+    "uom": "BOTOL @700ML",
+    "qty_per_uom": "700",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/DRD-014",
+    "nama_produk": "DAVINCI SHORTH BEARD",
+    "kategori": "COGS Drinks",
+    "uom": "BOTOL @750ml",
+    "qty_per_uom": "750",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/DEL-015",
+    "nama_produk": "DAVINCI SALTED CARAMEL",
+    "kategori": "COGS Drinks",
+    "uom": "BOTOL @2000ML",
+    "qty_per_uom": "2000",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/SAR-016",
+    "nama_produk": "STIRUP COCONUT SUGAR",
+    "kategori": "COGS Drinks",
+    "uom": "BOTOL @800Ml",
+    "qty_per_uom": "800",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/MRY-017",
+    "nama_produk": "MARJAN STRAWBERRY",
+    "kategori": "COGS Drinks",
+    "uom": "BOTOL @640ML",
+    "qty_per_uom": "640",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/MEE-018",
+    "nama_produk": "MARJAN LYECHEE",
+    "kategori": "COGS Drinks",
+    "uom": "BOTOL @640ML",
+    "qty_per_uom": "640",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/SNA-019",
+    "nama_produk": "SYRUP BANANA",
+    "kategori": "COGS Drinks",
+    "uom": "BOTOL @1500ML",
+    "qty_per_uom": "1500",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/ST -020",
+    "nama_produk": "SEA SALT",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/AET-021",
+    "nama_produk": "ASTERY RED VALVET",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @1000 Gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/ARO-022",
+    "nama_produk": "ASTERY TARO",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @1000 Gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/DHA-023",
+    "nama_produk": "DILLTEA MATCHA",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @1000 Gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/DCO-024",
+    "nama_produk": "DILLCO CHOCO",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @1000 Gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/TAL-025",
+    "nama_produk": "TOFFIN CHARCOAL",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @1000 Gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/TON-026",
+    "nama_produk": "TOFFIN KLEPON",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @1000 Gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/SLD-027",
+    "nama_produk": "SUSU FM GREEN FIELD",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @1000ML",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/SND-028",
+    "nama_produk": "SUSU UHT DIAMOND",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @1000ML",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/RLD-029",
+    "nama_produk": "RICH GOLD",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @907 ML",
+    "qty_per_uom": "907",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/ROT-030",
+    "nama_produk": "RICH ICE HOT",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/YLT-031",
+    "nama_produk": "YAKULT",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @5 PCS",
+    "qty_per_uom": "5",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "503/JLE-032",
+    "nama_produk": "JUNGLE JUICE APPLE",
+    "kategori": "COGS Drinks",
+    "uom": "BOTOL @1000 ML",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/JAK-033",
+    "nama_produk": "JUNGLE JUICE SIRSAK",
+    "kategori": "COGS Drinks",
+    "uom": "BOTOL @1000 ML",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/RND-034",
+    "nama_produk": "ROBUSTA BLEND",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @1000 Gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/AND-035",
+    "nama_produk": "ARABICA BLEND",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @1000 Gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/AAL-036",
+    "nama_produk": "ARABICA BLEND SEASONAL",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @1000 Gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/CNS-037",
+    "nama_produk": "COLD BREW BEANS",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @1000 Gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/SNS-038",
+    "nama_produk": "SEASONAL BEANS",
+    "kategori": "COGS Drinks",
+    "uom": "GR @1GR",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/DNS-039",
+    "nama_produk": "DAILY BEANS",
+    "kategori": "COGS Drinks",
+    "uom": "GR @1GR",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/ENS-040",
+    "nama_produk": "EXOTIC BEANS",
+    "kategori": "COGS Drinks",
+    "uom": "GR @1GR",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/OSE-041",
+    "nama_produk": "OZA TEA VANILLA ROSE",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/OAM-042",
+    "nama_produk": "OZA TEA MINT ICE CREAM",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/OAM-043",
+    "nama_produk": "OZA TEA TROPICAL DREAM",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/OKU-044",
+    "nama_produk": "OZA TEA TEMAN BUKU",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/TJI-045",
+    "nama_produk": "TEH TONG TJI",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @25PCS",
+    "qty_per_uom": "25",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "503/BEE-046",
+    "nama_produk": "BUAH LYECHEE",
+    "kategori": "COGS Drinks",
+    "uom": "DUS @216 BUAH",
+    "qty_per_uom": "216",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/BRY-047",
+    "nama_produk": "BUAH STRAWBERRY",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @15 BUAH",
+    "qty_per_uom": "15",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/BLE-048",
+    "nama_produk": "BUAH APPLE",
+    "kategori": "COGS Drinks",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/BAS-049",
+    "nama_produk": "BUAH NANAS",
+    "kategori": "COGS Drinks",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/BON-050",
+    "nama_produk": "BUAH LEMON",
+    "kategori": "COGS Drinks",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/JST-051",
+    "nama_produk": "JERUK SUNKIST",
+    "kategori": "COGS Drinks",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/JAL-052",
+    "nama_produk": "JERUK LOKAL",
+    "kategori": "COGS Drinks",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/BAR-053",
+    "nama_produk": "BUAH PEAR",
+    "kategori": "COGS Drinks",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/WEL-054",
+    "nama_produk": "WORTEL",
+    "kategori": "COGS Drinks",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/GCK-055",
+    "nama_produk": "GULA STICK",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @250 PCS",
+    "qty_per_uom": "250",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/CEL-056",
+    "nama_produk": "CRUMBEL CARAMEL",
+    "kategori": "COGS Food",
+    "uom": "PACK @250 gr",
+    "qty_per_uom": "250",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/ILA-057",
+    "nama_produk": "ICE CREAM VANILLA",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @8000GR",
+    "qty_per_uom": "8000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/RAL-058",
+    "nama_produk": "REGAL",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @40 PCS",
+    "qty_per_uom": "40",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "503/GEN-059",
+    "nama_produk": "GULA AREN",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @7000GR",
+    "qty_per_uom": "7000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/GIR-060",
+    "nama_produk": "GULA PASIR",
+    "kategori": "COGS Drinks",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/CON-061",
+    "nama_produk": "CLEO GALON",
+    "kategori": "COGS Drinks",
+    "uom": "GALON @19000 ML",
+    "qty_per_uom": "19000",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/EU -062",
+    "nama_produk": "ES BATU",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @7000GR",
+    "qty_per_uom": "7000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/MAL-063",
+    "nama_produk": "MINERAL",
+    "kategori": "COGS Drinks",
+    "uom": "DUS @24 Pcs",
+    "qty_per_uom": "24",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "503/P60-064",
+    "nama_produk": "PAPER V60",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @100pcs",
+    "qty_per_uom": "100",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "503/CP -065",
+    "nama_produk": "CUP",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @1000 PCS",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "506/PLL-066",
+    "nama_produk": "PASEO TISU MINYAK 3 ROLL",
+    "kategori": "COGS Condiments",
+    "uom": "UNIT @1",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/AT)-067",
+    "nama_produk": "ATOM BULAN (AB) (140G/20 SCT)",
+    "kategori": "COGS Food",
+    "uom": "PACK @140 GR",
+    "qty_per_uom": "140",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/BER-068",
+    "nama_produk": "BAKING POWDER",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/BSO-069",
+    "nama_produk": "BAKSO",
+    "kategori": "COGS Food",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/BIL-070",
+    "nama_produk": "BASIL",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "#N/A",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/BAY-071",
+    "nama_produk": "BAWANG BOMBAY",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/BNG-072",
+    "nama_produk": "BAWANG GORENG",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/BKG-073",
+    "nama_produk": "BAWANG MERAH KUPAS @1KG",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/BUK-074",
+    "nama_produk": "BAWANG PUTIH BUBUK",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/BKG-075",
+    "nama_produk": "BAWANG PUTIH KUPAS @1KG",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/BON-076",
+    "nama_produk": "BEEF BACON",
+    "kategori": "COGS Food",
+    "uom": "PACK @250 gr",
+    "qty_per_uom": "250",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/BES-077",
+    "nama_produk": "BEEF PATIES",
+    "kategori": "COGS Food",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/BCE-078",
+    "nama_produk": "BEEF SLICE",
+    "kategori": "COGS Food",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/BAS-079",
+    "nama_produk": "BERAS",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/BIS-080",
+    "nama_produk": "BUNCIS",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/CAH-081",
+    "nama_produk": "CABAI RAWIT MERAH",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/CUK-082",
+    "nama_produk": "CABE BUBUK",
+    "kategori": "COGS Food",
+    "uom": "PACK @100 GR",
+    "qty_per_uom": "100",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/CAR-083",
+    "nama_produk": "CABE MERAH BESAR",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/CAU-084",
+    "nama_produk": "CABE RAWIT HIJAU",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/CUN-085",
+    "nama_produk": "CAJUN",
+    "kategori": "COGS Food",
+    "uom": "PACK @30 GR",
+    "qty_per_uom": "30",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/CIM-086",
+    "nama_produk": "CESIM",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/CKE-087",
+    "nama_produk": "CHILI FLAKE",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/CHY-088",
+    "nama_produk": "CHOCOCRUNCHY",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/COS-089",
+    "nama_produk": "CHURROS",
+    "kategori": "COGS Food",
+    "uom": "BUAH @1PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/CNG-090",
+    "nama_produk": "CIRENG",
+    "kategori": "COGS Food",
+    "uom": "PACK @20pcs",
+    "qty_per_uom": "20",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/CAM-091",
+    "nama_produk": "COOKING CREAM",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/CAL-092",
+    "nama_produk": "CRUMBLE COOKIE ORIGINAL",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/CHA-093",
+    "nama_produk": "CRUMBLE MATCHA",
+    "kategori": "COGS Food",
+    "uom": "PACK @250 gr",
+    "qty_per_uom": "250",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/CEO-094",
+    "nama_produk": "CRUMBLE OREO",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/CKA-095",
+    "nama_produk": "CUKA",
+    "kategori": "COGS Food",
+    "uom": "ML @600 ML",
+    "qty_per_uom": "600",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "501/COK-096",
+    "nama_produk": "CURRY BLOK",
+    "kategori": "COGS Food",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/DAM-097",
+    "nama_produk": "DADA AYAM",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/DAR-098",
+    "nama_produk": "DAGING SEGAR",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/DTO-099",
+    "nama_produk": "DAGING RAWON & SOTO",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/DNG-100",
+    "nama_produk": "DAUN BAWANG",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/DUK-101",
+    "nama_produk": "DAUN JERUK",
+    "kategori": "COGS Food",
+    "uom": "PACK @100 GR",
+    "qty_per_uom": "100",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/DG)-102",
+    "nama_produk": "DAUN KARI (20G)",
+    "kategori": "COGS Food",
+    "uom": "PACK @20GR",
+    "qty_per_uom": "20",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/DAM-103",
+    "nama_produk": "DAUN SALAM",
+    "kategori": "COGS Food",
+    "uom": "PACK @100 GR",
+    "qty_per_uom": "100",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/EBI-104",
+    "nama_produk": "EBI",
+    "kategori": "COGS Food",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/ENG-105",
+    "nama_produk": "EMPING",
+    "kategori": "COGS Food",
+    "uom": "PACK @1000 Gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/FNE-106",
+    "nama_produk": "FETTUCCINE",
+    "kategori": "COGS Food",
+    "uom": "pack @450 gr",
+    "qty_per_uom": "450",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/FES-107",
+    "nama_produk": "FRENCH FRIES",
+    "kategori": "COGS Food",
+    "uom": "PACK @1000 Gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/GAM-108",
+    "nama_produk": "GARAM",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/GUS-109",
+    "nama_produk": "GULA HALUS",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/GIR-110",
+    "nama_produk": "GULA PASIR",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/IAM-111",
+    "nama_produk": "ICE CREAM",
+    "kategori": "COGS Food",
+    "uom": "PACK @8000GR",
+    "qty_per_uom": "8000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/JHE-112",
+    "nama_produk": "JAHE",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/JKI-113",
+    "nama_produk": "JAMUR ENOKI",
+    "kategori": "COGS Food",
+    "uom": "GR @1GR",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/JGR-114",
+    "nama_produk": "JAMUR KANCING 250 GR",
+    "kategori": "COGS Food",
+    "uom": "PACK @250 gr",
+    "qty_per_uom": "250",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/JMO-115",
+    "nama_produk": "JERUK LIMO",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/JIS-116",
+    "nama_produk": "JERUK NIPIS",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/JUK-117",
+    "nama_produk": "JINTEN BUBUK",
+    "kategori": "COGS Food",
+    "uom": "RENCENG @12pcs",
+    "qty_per_uom": "12",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/KNG-118",
+    "nama_produk": "KACANG PANJANG",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/KO)-119",
+    "nama_produk": "KALDU (ROYKO)",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/KO)-120",
+    "nama_produk": "KALDU (MASAKO)",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/KAH-121",
+    "nama_produk": "KECAMBAH",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/KAN-122",
+    "nama_produk": "KECAP IKAN",
+    "kategori": "COGS Food",
+    "uom": "BOTOL @620ML",
+    "qty_per_uom": "620",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "501/KIS-123",
+    "nama_produk": "KECAP INGGRIS",
+    "kategori": "COGS Food",
+    "uom": "BOTOL @620ML",
+    "qty_per_uom": "620",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "501/KIS-124",
+    "nama_produk": "KECAP MANIS",
+    "kategori": "COGS Food",
+    "uom": "BOTOL @700ML",
+    "qty_per_uom": "700",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "501/KAR-125",
+    "nama_produk": "KEJU CHEDDAR",
+    "kategori": "COGS Food",
+    "uom": "pack @150",
+    "qty_per_uom": "150",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/KLA-126",
+    "nama_produk": "KEJU MOZARELLA",
+    "kategori": "COGS Food",
+    "uom": "PACK @250 gr",
+    "qty_per_uom": "250",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/KAN-127",
+    "nama_produk": "KEJU PARMESAN",
+    "kategori": "COGS Food",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/KUT-128",
+    "nama_produk": "KELAPA PARUT",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/KUR-129",
+    "nama_produk": "KENCUR",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/KNG-130",
+    "nama_produk": "KENTANG",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/KUK-131",
+    "nama_produk": "KERUPUK",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/KUK-132",
+    "nama_produk": "KETUMBAR BUBUK",
+    "kategori": "COGS Food",
+    "uom": "SACHET @10 PCS",
+    "qty_per_uom": "10",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/KNG-133",
+    "nama_produk": "KEWPIE SALAD DRESSING",
+    "kategori": "COGS Food",
+    "uom": "L @1000ml",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "501/KOY-134",
+    "nama_produk": "KIKOMAN SOY",
+    "kategori": "COGS Food",
+    "uom": "BOTOL @1800 ML",
+    "qty_per_uom": "1800",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/KAT-135",
+    "nama_produk": "KITKAT",
+    "kategori": "COGS Food",
+    "uom": "SACHET @1PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/KIH-136",
+    "nama_produk": "KOL PUTIH",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/KGU-137",
+    "nama_produk": "KOL UNGU",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/KAI-138",
+    "nama_produk": "KUCAI",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/KIT-139",
+    "nama_produk": "KUNYIT",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/LUK-140",
+    "nama_produk": "LADA PUTIH BUBUK",
+    "kategori": "COGS Food",
+    "uom": "PACK @250 gr",
+    "qty_per_uom": "250",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/MDU-141",
+    "nama_produk": "MADU",
+    "kategori": "COGS Food",
+    "uom": "PACK @300 ML",
+    "qty_per_uom": "300",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "501/MNI-142",
+    "nama_produk": "MAKARONI",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/MSE-143",
+    "nama_produk": "MAYONESE",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/MAS-144",
+    "nama_produk": "MAYUMI PEDAS",
+    "kategori": "COGS Food",
+    "uom": "PACK @100 GR",
+    "qty_per_uom": "100",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "501/MTO-145",
+    "nama_produk": "MECIN AJINOMOTO",
+    "kategori": "COGS Food",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/MAN-146",
+    "nama_produk": "MENDOAN",
+    "kategori": "COGS Food",
+    "uom": "BUAH @1PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/MGA-147",
+    "nama_produk": "MENTEGA",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/MUK-148",
+    "nama_produk": "MILO BUBUK",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/MBE-149",
+    "nama_produk": "MILO CUBE",
+    "kategori": "COGS Food",
+    "uom": "PACK @25PCS",
+    "qty_per_uom": "25",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/MKU-150",
+    "nama_produk": "MINYAK BEKU",
+    "kategori": "COGS Food",
+    "uom": "PACK @1500 GR",
+    "qty_per_uom": "1500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/MNG-151",
+    "nama_produk": "MINYAK GORENG",
+    "kategori": "COGS Food",
+    "uom": "L @1000ml",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "501/MPA-152",
+    "nama_produk": "MINYAK KELAPA",
+    "kategori": "COGS Food",
+    "uom": "PACK @950 ML",
+    "qty_per_uom": "950",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "501/MEN-153",
+    "nama_produk": "MINYAK WIJEN",
+    "kategori": "COGS Food",
+    "uom": "BOTOL @600 ML",
+    "qty_per_uom": "600",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "501/OA)-154",
+    "nama_produk": "OLIVE OIL (CANOLA)",
+    "kategori": "COGS Food",
+    "uom": "pack @900 ML",
+    "qty_per_uom": "900",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "501/ONO-155",
+    "nama_produk": "OREGANO",
+    "kategori": "COGS Food",
+    "uom": "PACK @25 GR",
+    "qty_per_uom": "25",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/PET-156",
+    "nama_produk": "PAHA FILLET",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/PUK-157",
+    "nama_produk": "PALA BUBUK",
+    "kategori": "COGS Food",
+    "uom": "GR @1GR",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/PR)-158",
+    "nama_produk": "PANGSIT (270 GR)",
+    "kategori": "COGS Food",
+    "uom": "PACK @50pcs",
+    "qty_per_uom": "50",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/PUK-159",
+    "nama_produk": "PAPRIKA BUBUK",
+    "kategori": "COGS Food",
+    "uom": "RENCENG @12pcs",
+    "qty_per_uom": "12",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/PUK-160",
+    "nama_produk": "PARSLEY BUBUK",
+    "kategori": "COGS Food",
+    "uom": "GR @1GR",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/PSH-161",
+    "nama_produk": "PARSLEY FRESH",
+    "kategori": "COGS Food",
+    "uom": "PACK @250 gr",
+    "qty_per_uom": "250",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/PAN-162",
+    "nama_produk": "PASTA PANDAN",
+    "kategori": "COGS Food",
+    "uom": "GR @1GR",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/PNG-163",
+    "nama_produk": "PEWARNA KUNING",
+    "kategori": "COGS Food",
+    "uom": "PACK @30 GR",
+    "qty_per_uom": "30",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/PCY-164",
+    "nama_produk": "POTATO WEDGEST SPICY",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/RRY-165",
+    "nama_produk": "ROSEMARY",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/RTE-166",
+    "nama_produk": "ROTI BAGUETTE",
+    "kategori": "COGS Food",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/RAR-167",
+    "nama_produk": "ROTI TAWAR",
+    "kategori": "COGS Food",
+    "uom": "PACK @10pcs",
+    "qty_per_uom": "10",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/SAN-168",
+    "nama_produk": "SANTAN",
+    "kategori": "COGS Food",
+    "uom": "L @1000ml",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "501/SOK-169",
+    "nama_produk": "SAOS BANGKOK",
+    "kategori": "COGS Food",
+    "uom": "GR @1GR",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/SET-170",
+    "nama_produk": "SAOS SACHET",
+    "kategori": "COGS Food",
+    "uom": "SACHET @1PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/SBQ-171",
+    "nama_produk": "SAUCE BBQ",
+    "kategori": "COGS Food",
+    "uom": "PACK @100 GR",
+    "qty_per_uom": "100",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/SSE-172",
+    "nama_produk": "SAUCE BOLOGNESE",
+    "kategori": "COGS Food",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/SAT-173",
+    "nama_produk": "SAUCE CURROS COKLAT",
+    "kategori": "COGS Food",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/SAT-174",
+    "nama_produk": "SAUCE CURROS COKLAT",
+    "kategori": "COGS Food",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/SSU-175",
+    "nama_produk": "SAUCE CURROS TIRAMISU",
+    "kategori": "COGS Food",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/SAL-176",
+    "nama_produk": "SAUCE SAMBAL",
+    "kategori": "COGS Food",
+    "uom": "JRIGEN @5500 ML",
+    "qty_per_uom": "5500",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "501/SAR-177",
+    "nama_produk": "SAUCE TARTAR",
+    "kategori": "COGS Food",
+    "uom": "GR @1GR",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/SRI-178",
+    "nama_produk": "SAUCE TIRAM SAORI",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/SRI-179",
+    "nama_produk": "SAUCE TIRAM SAORI",
+    "kategori": "COGS Food",
+    "uom": "JRIGEN @5500 ML",
+    "qty_per_uom": "5500",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "501/SAM-180",
+    "nama_produk": "SAYAP AYAM",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/SDA-181",
+    "nama_produk": "SELADA",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/SNE-182",
+    "nama_produk": "SELADA ROMAINE",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/SRI-183",
+    "nama_produk": "SELEDRI",
+    "kategori": "COGS Food",
+    "uom": "PACK @250 gr",
+    "qty_per_uom": "250",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/SEH-184",
+    "nama_produk": "SEREH",
+    "kategori": "COGS Food",
+    "uom": "PACK @100 GR",
+    "qty_per_uom": "100",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/SRI-185",
+    "nama_produk": "SHUSI NORI",
+    "kategori": "COGS Food",
+    "uom": "PACK @20pcs",
+    "qty_per_uom": "20",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/SKM-186",
+    "nama_produk": "SKM",
+    "kategori": "COGS Food",
+    "uom": "PACK @300 ML",
+    "qty_per_uom": "300",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "501/SEF-187",
+    "nama_produk": "SMOOKED BEEF",
+    "kategori": "COGS Food",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/SAX-188",
+    "nama_produk": "SMOOKED BEEF DELIMAX",
+    "kategori": "COGS Food",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/SIS-189",
+    "nama_produk": "SOSIS",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/STI-190",
+    "nama_produk": "SPAGHETTI",
+    "kategori": "COGS Food",
+    "uom": "PACK @1000 Gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/SLL-191",
+    "nama_produk": "SPRING ROLL",
+    "kategori": "COGS Food",
+    "uom": "PACK @20GR",
+    "qty_per_uom": "20",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/SRY-192",
+    "nama_produk": "STRAWBERRY",
+    "kategori": "COGS Food",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/SUK-193",
+    "nama_produk": "SUSU BUBUK",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/SHT-194",
+    "nama_produk": "SUSU UHT",
+    "kategori": "COGS Food",
+    "uom": "L @1000ml",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "501/TCI-195",
+    "nama_produk": "TAHU ACI",
+    "kategori": "COGS Food",
+    "uom": "RENCENG @12pcs",
+    "qty_per_uom": "12",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/TGE-196",
+    "nama_produk": "TAUGE",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/TUR-197",
+    "nama_produk": "TELUR",
+    "kategori": "COGS Food",
+    "uom": "PETI @10000 GR",
+    "qty_per_uom": "10000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/TIN-198",
+    "nama_produk": "TELUR ASIN",
+    "kategori": "COGS Food",
+    "uom": "BUAH @1PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/TAS-199",
+    "nama_produk": "TEPUNG BERAS",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/TRA-200",
+    "nama_produk": "TEPUNG CAKRA",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/TBE-201",
+    "nama_produk": "TEPUNG KOBE",
+    "kategori": "COGS Food",
+    "uom": "PACK @3000 GR",
+    "qty_per_uom": "3000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/TNA-202",
+    "nama_produk": "TEPUNG MAIZENA",
+    "kategori": "COGS Food",
+    "uom": "PACK @750 GR",
+    "qty_per_uom": "750",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/TAN-203",
+    "nama_produk": "TEPUNG MENDOAN",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/TTI-204",
+    "nama_produk": "TEPUNG ROTI",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/TRU-205",
+    "nama_produk": "TEPUNG SEGITIGA BIRU",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/TRA-206",
+    "nama_produk": "TEPUNG TEMPURA",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/TSI-207",
+    "nama_produk": "TERASI",
+    "kategori": "COGS Food",
+    "uom": "ML @100ml",
+    "qty_per_uom": "100",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "501/TME-208",
+    "nama_produk": "THYME",
+    "kategori": "COGS Food",
+    "uom": "GR @80 GR",
+    "qty_per_uom": "80",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/TUN-209",
+    "nama_produk": "TIMUN",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/TRY-210",
+    "nama_produk": "TOMAT CHERRY",
+    "kategori": "COGS Food",
+    "uom": "PACK @250 gr",
+    "qty_per_uom": "250",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/TLA-211",
+    "nama_produk": "TORTILLA",
+    "kategori": "COGS Food",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/TUK-212",
+    "nama_produk": "TRUFFLE BUBUK",
+    "kategori": "COGS Food",
+    "uom": "GR @1GR",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/TSA-213",
+    "nama_produk": "TRUFFLE SALSA",
+    "kategori": "COGS Food",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/VCE-214",
+    "nama_produk": "VANILLA ESSENCE",
+    "kategori": "COGS Food",
+    "uom": "pack @60ML",
+    "qty_per_uom": "60",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "501/VLI-215",
+    "nama_produk": "VERMICELLI",
+    "kategori": "COGS Food",
+    "uom": "PACK @250 gr",
+    "qty_per_uom": "250",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/WAM-216",
+    "nama_produk": "WIJEN HITAM",
+    "kategori": "COGS Food",
+    "uom": "PACK @250 gr",
+    "qty_per_uom": "250",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/WIH-217",
+    "nama_produk": "WIJEN PUTIH",
+    "kategori": "COGS Food",
+    "uom": "PACK @100 GR",
+    "qty_per_uom": "100",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/WEL-218",
+    "nama_produk": "WORTEL",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/GAH-219",
+    "nama_produk": "GULA MERAH",
+    "kategori": "COGS Food",
+    "uom": "PACK @1000 Gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/UIL-220",
+    "nama_produk": "UDANG KECIL",
+    "kategori": "COGS Food",
+    "uom": "PACK @250 gr",
+    "qty_per_uom": "250",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/KEK-221",
+    "nama_produk": "KLEWEK",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/KRI-222",
+    "nama_produk": "KEMIRI",
+    "kategori": "COGS Food",
+    "uom": "GR @1GR",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/BAS-223",
+    "nama_produk": "BAWANG MERAH KUPAS",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/BAS-224",
+    "nama_produk": "BAWANG PUTIH KUPAS",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/MLY-225",
+    "nama_produk": "MANUAL BREW DAILY",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/MAL-226",
+    "nama_produk": "MANUAL BREW SEASONAL",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/MIC-227",
+    "nama_produk": "MANUAL BREW EXOTIC",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/CEW-228",
+    "nama_produk": "COLDBREW",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/EOT-229",
+    "nama_produk": "EXTRA SHOOT",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/ECE-230",
+    "nama_produk": "EXTRA ICE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/EAM-231",
+    "nama_produk": "EXTRA ICE CREAM",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/AXE-232",
+    "nama_produk": "ALAS COFFEE MAXE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/ELE-233",
+    "nama_produk": "ESPRESSO SINGLE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/ELE-234",
+    "nama_produk": "ESPRESSO DOUBLE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/CNO-235",
+    "nama_produk": "CAPPUCINO",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/ATO-236",
+    "nama_produk": "AFFOGATO",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/COT-237",
+    "nama_produk": "COFFEE LATTE HOT",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/CCE-238",
+    "nama_produk": "COFFEE LATTE ICE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/CAL-239",
+    "nama_produk": "CAFFEE LATTE SEASONAL",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/CCE-240",
+    "nama_produk": "CAFFEE LATTE SEASONAL ICE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/CAL-241",
+    "nama_produk": "CAPPUCINO SEASONAL",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/ACE-242",
+    "nama_produk": "AMERICANO ICE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/AOT-243",
+    "nama_produk": "AMERICANO HOT",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/AAL-244",
+    "nama_produk": "AMERICANO SEASONAL",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/DLY-245",
+    "nama_produk": "DIRTY LATTEE DAILY",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/DAL-246",
+    "nama_produk": "DIRTY LATTE SEASONAL",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/VCE-247",
+    "nama_produk": "VANILLA LATTEE ICE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/VOT-248",
+    "nama_produk": "VANILLA LATTEE HOT",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/MNO-249",
+    "nama_produk": "MOCHACCINO",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/CCE-250",
+    "nama_produk": "CARAMEL LATTE ICE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/COT-251",
+    "nama_produk": "CARAMEL LATTE HOT",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/WCE-252",
+    "nama_produk": "WALNUT LATTE ICE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/WOT-253",
+    "nama_produk": "WALNUT LATTEE HOT",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/BEE-254",
+    "nama_produk": "BUTTERSCOTH ICE COFFEE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/HAL-255",
+    "nama_produk": "HOUSE RUM REGAL",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/IS -256",
+    "nama_produk": "ICE COFFEE ALAS",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/CEE-257",
+    "nama_produk": "COCONUT ICE COFFEE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/BEE-258",
+    "nama_produk": "BANANA ICE COFFEE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/CEE-259",
+    "nama_produk": "CREME BRULEE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/STH-260",
+    "nama_produk": "SALTED BUTTERSCOTH",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/OEW-261",
+    "nama_produk": "ORIGIONAL MILK BREW",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/CEW-262",
+    "nama_produk": "CHOCO MILK BREW",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/PEW-263",
+    "nama_produk": "PISTACHIO MILK BREW",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/CCE-264",
+    "nama_produk": "CHOCOLATE ICE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/COT-265",
+    "nama_produk": "CHOCOLATE HOT",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/TCE-266",
+    "nama_produk": "TARO ICE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/TOT-267",
+    "nama_produk": "TARO HOT",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/RCE-268",
+    "nama_produk": "RED VELVET ICE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/ROT-269",
+    "nama_produk": "RED VELVET HOT",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/MCE-270",
+    "nama_produk": "MATCHA ICE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/MOT-271",
+    "nama_produk": "MATCHA HOT",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/KE -272",
+    "nama_produk": "KLEPON ICE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/KOT-273",
+    "nama_produk": "KLOPON HOT",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/CCE-274",
+    "nama_produk": "CHARCOAL ICE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/COT-275",
+    "nama_produk": "CHARCOAL HOT",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/FGO-276",
+    "nama_produk": "FLAMINGO",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/PER-277",
+    "nama_produk": "PINK BOOSTER",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/CCE-278",
+    "nama_produk": "CHOCO BANANA ICE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/MER-279",
+    "nama_produk": "MINERAL WATER",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/LCE-280",
+    "nama_produk": "LEMON TEA ICE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/LOT-281",
+    "nama_produk": "LEMON TEA HOT",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/LCE-282",
+    "nama_produk": "LYCHEE TEA ICE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/LOT-283",
+    "nama_produk": "LYCHEE TEA HOT",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/SCE-284",
+    "nama_produk": "STRAWBERRY TEA ICE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/SOT-285",
+    "nama_produk": "STRAWBERRY TEA HOT",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/SAM-286",
+    "nama_produk": "SUGAR BEADS ICE CREAM",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/TNY-287",
+    "nama_produk": "THE HARMONY",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/GRA-288",
+    "nama_produk": "GELORA",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/SDS-289",
+    "nama_produk": "SUGAR BEADS",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/SOT-290",
+    "nama_produk": "SUGAR BEADS HOT",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/SDS-291",
+    "nama_produk": "STRAWBERRY FIELDS",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/SOT-292",
+    "nama_produk": "STRAWBERRY FIELDS HOT",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/VE -293",
+    "nama_produk": "VANILLA ROSE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/VOT-294",
+    "nama_produk": "VANILLA ROSE HOT",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/TMS-295",
+    "nama_produk": "TROPICAL DREAMS",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/TOT-296",
+    "nama_produk": "TROPICAL DREAMS HOT",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/OST-297",
+    "nama_produk": "ORANGE BOOST",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/SST-298",
+    "nama_produk": "SUNNY BOOST",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/LER-299",
+    "nama_produk": "LAGER",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/ILE-300",
+    "nama_produk": "ISLAND ALE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/ELE-301",
+    "nama_produk": "EASY ALE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/I.A-302",
+    "nama_produk": "I.P.A",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/SZY-303",
+    "nama_produk": "SESSION HAZY",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/LOR-304",
+    "nama_produk": "LEMON & LIME FLAVOR",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/AAI-305",
+    "nama_produk": "APPLE,GINGER & ACAI",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/POR-306",
+    "nama_produk": "PASSIONFRUIT & GUAVA FLAVOR",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/LSE-307",
+    "nama_produk": "LYCHEE & ROSE",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/EG)-308",
+    "nama_produk": "EXPLORE TGE TASTE (BUNDLING)",
+    "kategori": "COGS Drinks",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/MSE-309",
+    "nama_produk": "MAC & CHEESE",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/STE-310",
+    "nama_produk": "SPAGHETTI AGLIO FRAGRANTE",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/FDO-311",
+    "nama_produk": "FETTUCINE ALFREDO",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/MCE-312",
+    "nama_produk": "MENTAI BUTTER RICE",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/CET-313",
+    "nama_produk": "CHICKEN CURRY CUTLET",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/ACE-314",
+    "nama_produk": "ALAS FRIED RICE",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/SEF-315",
+    "nama_produk": "SWEET SAVORY BEEF",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/CAH-316",
+    "nama_produk": "CHICKEN SAMBAL MATAH",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/CYO-317",
+    "nama_produk": "CHICKEN EGG MAYO",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/CGG-318",
+    "nama_produk": "CHICKHEN SALTED EGG",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/BRS-319",
+    "nama_produk": "BEEF HOT CHILI PEPPERS",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/MSU-320",
+    "nama_produk": "MENTAI KATSU",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/RAH-321",
+    "nama_produk": "RAWON ABAH",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/SYA-322",
+    "nama_produk": "SOTO KOYA",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/T 1-323",
+    "nama_produk": "TELOR 1",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/T/2-324",
+    "nama_produk": "TELOR 1/2",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/S 1-325",
+    "nama_produk": "SALTED EGG 1",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/S/2-326",
+    "nama_produk": "SALTED EGG 1/2",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/SAL-327",
+    "nama_produk": "SAMBAL",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/GAD-328",
+    "nama_produk": "GARLIC CHESE BREAD",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/SGS-329",
+    "nama_produk": "SPICY CHICKEN WINGS",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/AER-330",
+    "nama_produk": "ALAS PLATRER",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/LER-331",
+    "nama_produk": "LOCAL PLATTER",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/NPY-332",
+    "nama_produk": "NORI CRISPY",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/OGS-333",
+    "nama_produk": "ONION RINGS",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/CES-334",
+    "nama_produk": "CRISPY POTATO WEDGES",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/COL-335",
+    "nama_produk": "CRISP EN ROL",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/FSE-336",
+    "nama_produk": "FRENCH FRIES BOLOGNESE",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/FS -337",
+    "nama_produk": "FRENCH FRIES",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/CAD-338",
+    "nama_produk": "CAESAR SALAD",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/RAD-339",
+    "nama_produk": "ROASTED SESAME SALAD",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/LST-340",
+    "nama_produk": "LAVA MILO TOAST",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/OOS-341",
+    "nama_produk": "ONE BITE CHUROS",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/TLE-342",
+    "nama_produk": "TIRAMISU TWIST WAFFLE",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/KLE-343",
+    "nama_produk": "KITKAT KRAZY WAFFLE",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/MLE-344",
+    "nama_produk": "MATCHA MADNESS WAFFLE",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/CST-345",
+    "nama_produk": "CHOCOLATE TOAST",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/CST-346",
+    "nama_produk": "CHESEE TOAST",
+    "kategori": "COGS Food",
+    "uom": "",
+    "qty_per_uom": "",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "503/CER-347",
+    "nama_produk": "CREAMER",
+    "kategori": "COGS Drinks",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/DTE-348",
+    "nama_produk": "DILLCO CHOCOLATE",
+    "kategori": "COGS Drinks",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/SFM-349",
+    "nama_produk": "SUSU DISTILASI FM",
+    "kategori": "COGS Drinks",
+    "uom": "L @1000ml",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "503/BAL-350",
+    "nama_produk": "BUAH JERUK LOKAL",
+    "kategori": "COGS Drinks",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/ODS-351",
+    "nama_produk": "OZA TEA STRAWBERRY FIELDS",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/OSE-352",
+    "nama_produk": "OZA TEA VANILLA ROSE",
+    "kategori": "COGS Drinks",
+    "uom": "GR @1GR",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/TAM-353",
+    "nama_produk": "TROPICAL DREAM",
+    "kategori": "COGS Drinks",
+    "uom": "GR @1GR",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/KAY-354",
+    "nama_produk": "KEJU SPREAD DAY",
+    "kategori": "COGS Food",
+    "uom": "PACK @160 Gr",
+    "qty_per_uom": "160",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/GKG-355",
+    "nama_produk": "GAS 12KG",
+    "kategori": "COGS Food",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/KNG-356",
+    "nama_produk": "KERUPUK UDANG",
+    "kategori": "COGS Food",
+    "uom": "PACK @250 gr",
+    "qty_per_uom": "250",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/CZE-357",
+    "nama_produk": "COKLAT GLAZE",
+    "kategori": "COGS Food",
+    "uom": "PACK @1000 Gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/GER-358",
+    "nama_produk": "GARLIK PODER",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "506/CUP-359",
+    "nama_produk": "CUP",
+    "kategori": "COGS Condiments",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "505/ROK-360",
+    "nama_produk": "ROKOK",
+    "kategori": "COGS Variance",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "503/Aai-361",
+    "nama_produk": "Apple,Ginger & Acai",
+    "kategori": "COGS Drinks",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "503/Lme-362",
+    "nama_produk": "Lemon & Lime",
+    "kategori": "COGS Drinks",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "503/Pva-363",
+    "nama_produk": "Passionfruit & Guava",
+    "kategori": "COGS Drinks",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "503/RRY-364",
+    "nama_produk": "ROSEMARY",
+    "kategori": "COGS Drinks",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "503/KZY-365",
+    "nama_produk": "KURA SEASEON HAZY",
+    "kategori": "COGS Drinks",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "503/KLE-366",
+    "nama_produk": "KURA ISLAND ALLE",
+    "kategori": "COGS Drinks",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "503/KER-367",
+    "nama_produk": "KURA LAGER",
+    "kategori": "COGS Drinks",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "503/KLE-368",
+    "nama_produk": "KURA EASY ALE",
+    "kategori": "COGS Drinks",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "610/LIR-369",
+    "nama_produk": "LISTRIK DAN AIR",
+    "kategori": "UTILITIES",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "614/WFI-370",
+    "nama_produk": "WIFI",
+    "kategori": "TELEPHONE",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "506/OAR-371",
+    "nama_produk": "OPRASIONAL AREA DAN BAR",
+    "kategori": "COGS Condiments",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "506/OEN-372",
+    "nama_produk": "OPRASIONAL KITCHEN",
+    "kategori": "COGS Condiments",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "615/BIN-373",
+    "nama_produk": "BENSIN",
+    "kategori": "TRANSPORTATION & FREIGHT",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "802/GAN-374",
+    "nama_produk": "GO CLEAN",
+    "kategori": "Cleaning Supplies",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "704/BND-375",
+    "nama_produk": "BAND",
+    "kategori": "ADVERTISING & PROMOTION",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "703/SWC-376",
+    "nama_produk": "SEDOT WC",
+    "kategori": "REPAIR & MAINTENANCE",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "703/SAC-377",
+    "nama_produk": "SERVICE AC",
+    "kategori": "REPAIR & MAINTENANCE",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "703/TNG-378",
+    "nama_produk": "TUKANG",
+    "kategori": "REPAIR & MAINTENANCE",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "615/LIN-379",
+    "nama_produk": "LAIN LAIN",
+    "kategori": "TRANSPORTATION & FREIGHT",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "615/BIZ-380",
+    "nama_produk": "BAYAR UTANG AIZ",
+    "kategori": "TRANSPORTATION & FREIGHT",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "616/STP-381",
+    "nama_produk": "STAFF COST HANGGAR TP",
+    "kategori": "STAFF COST",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/UAR-382",
+    "nama_produk": "UDANG BESAR",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "503/GON-383",
+    "nama_produk": "GALON",
+    "kategori": "COGS Drinks",
+    "uom": "GALON @19000 ML",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "506/KAL-384",
+    "nama_produk": "KERTAS TERMAL",
+    "kategori": "COGS Condiments",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "502/PLA-385",
+    "nama_produk": "PENGHARUM RUANGAN STELLA",
+    "kategori": "COGS Add On",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "506/TAG-386",
+    "nama_produk": "TRASH BAG",
+    "kategori": "COGS Condiments",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/MNG-387",
+    "nama_produk": "MUNCANG",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "506/PKG-388",
+    "nama_produk": "PLASTICK BOYO 1KG",
+    "kategori": "COGS Condiments",
+    "uom": "PACK @100pcs",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "506/STH-389",
+    "nama_produk": "SUNLIGTH",
+    "kategori": "COGS Condiments",
+    "uom": "L @1000ml",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "501/HER-390",
+    "nama_produk": "HMO BURGER",
+    "kategori": "COGS Food",
+    "uom": "PACK @250 gr",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "506/GLE-391",
+    "nama_produk": "GAS PORTABLE",
+    "kategori": "COGS Condiments",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "503/SCH-392",
+    "nama_produk": "SHOTT TRIPLE PEACH",
+    "kategori": "COGS Drinks",
+    "uom": "BOTOL @1500ML",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "802/LRY-393",
+    "nama_produk": "LAUNDRY",
+    "kategori": "Cleaning Supplies",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "804/BIR-394",
+    "nama_produk": "BOX BENING KASIR",
+    "kategori": "Other Supplies",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "801/FPY-395",
+    "nama_produk": "FOTOCOPY",
+    "kategori": "Stationeries",
+    "uom": "UNIT @1",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "616/SET-396",
+    "nama_produk": "STAFF COST KLEBET",
+    "kategori": "STAFF COST",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "615/PIR-397",
+    "nama_produk": "PARKIR",
+    "kategori": "TRANSPORTATION & FREIGHT",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "702/IPL-398",
+    "nama_produk": "IPL",
+    "kategori": "SUNDRISE",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "802/San-399",
+    "nama_produk": "Sarung Tangan",
+    "kategori": "Cleaning Supplies",
+    "uom": "PACK @100pcs",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "802/PEL-400",
+    "nama_produk": "PRIMA LANTAI APEL",
+    "kategori": "Cleaning Supplies",
+    "uom": "JRIGEN @5500 ML",
+    "qty_per_uom": "5500",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "802/CNG-401",
+    "nama_produk": "CLING REF KUNING",
+    "kategori": "Cleaning Supplies",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "802/PON-402",
+    "nama_produk": "PRIMA LANTAI LEMON",
+    "kategori": "Cleaning Supplies",
+    "uom": "JRIGEN @5500 ML",
+    "qty_per_uom": "5500",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "802/PLE-403",
+    "nama_produk": "PAKET MULTIFOLD RED 20PK - 2PK BUNDLE",
+    "kategori": "Cleaning Supplies",
+    "uom": "PACK @20pcs",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PACK"
+  },
+  {
+    "kode_produk": "804/MIN-404",
+    "nama_produk": "MEMBER INTISARI ADMIN",
+    "kategori": "Other Supplies",
+    "uom": "UNIT @1",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "703/IER-405",
+    "nama_produk": "IURAN SAMPAH BULAN SEPTEMBER",
+    "kategori": "REPAIR & MAINTENANCE",
+    "uom": "UNIT @1",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "801/TT -406",
+    "nama_produk": "THERMAL BLUE PRINT",
+    "kategori": "Stationeries",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/DOT-407",
+    "nama_produk": "DELMONTE XTR HOT",
+    "kategori": "COGS Food",
+    "uom": "JRIGEN @5500 ML",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/PK -408",
+    "nama_produk": "PASEO TISU MINYAK",
+    "kategori": "COGS Food",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "801/FIR-409",
+    "nama_produk": "FC REKAPAN KASIR",
+    "kategori": "Stationeries",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/TUH-410",
+    "nama_produk": "TAWAR SUSU A UTUH",
+    "kategori": "COGS Food",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/BTE-411",
+    "nama_produk": "BAGUETTE",
+    "kategori": "COGS Food",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "804/K30-412",
+    "nama_produk": "KRESEK SABLON 30",
+    "kategori": "Other Supplies",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/GV -413",
+    "nama_produk": "GOLDEN SWEET POV .V",
+    "kategori": "COGS Food",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/K0R-414",
+    "nama_produk": "KITKAT MILK CHOC 4F 350R",
+    "kategori": "COGS Food",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "610/LKG-415",
+    "nama_produk": "LPG 12KG",
+    "kategori": "UTILITIES",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/CAH-416",
+    "nama_produk": "CABE RAWIT MERAH",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/ST -417",
+    "nama_produk": "SUSU INDOMILK UHT",
+    "kategori": "COGS Food",
+    "uom": "PACK @1000ML",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "501/KLI-418",
+    "nama_produk": "KUPU PASTA 60ML VANELI",
+    "kategori": "COGS Food",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/KUR-419",
+    "nama_produk": "KUPU PM KUNING TELUR",
+    "kategori": "COGS Food",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/L00-420",
+    "nama_produk": "LAFONTE CHIEFERI 500",
+    "kategori": "COGS Food",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/LNE-421",
+    "nama_produk": "LAFONTE FETTUCINE",
+    "kategori": "COGS Food",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/LTI-422",
+    "nama_produk": "LAFONTE SPAGETTI",
+    "kategori": "COGS Food",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "503/SAN-423",
+    "nama_produk": "SEDOTAN",
+    "kategori": "COGS Drinks",
+    "uom": "PACK 1",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PACK"
+  },
+  {
+    "kode_produk": "501/GCY-424",
+    "nama_produk": "GOLDENFILL CHOCOCRUNCY",
+    "kategori": "COGS Food",
+    "uom": "PACK @1000 Gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "802/HAP-425",
+    "nama_produk": "HANDSOAP",
+    "kategori": "Cleaning Supplies",
+    "uom": "JRIGEN @5500 ML",
+    "qty_per_uom": "5500",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "802/SNG-426",
+    "nama_produk": "SABUN CUCI PIRING",
+    "kategori": "Cleaning Supplies",
+    "uom": "JRIGEN @5500 ML",
+    "qty_per_uom": "5500",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "/RND-427",
+    "nama_produk": "REFUND",
+    "kategori": "BANK SETTLEMENT",
+    "uom": "LAINNYA",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/KIN-428",
+    "nama_produk": "KECAP ASIIN",
+    "kategori": "COGS Food",
+    "uom": "BOTOL @800Ml",
+    "qty_per_uom": "800",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "616/SDA-429",
+    "nama_produk": "STAFF COST YUDA",
+    "kategori": "STAFF COST",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "502/PNG-430",
+    "nama_produk": "PACKING",
+    "kategori": "COGS Add On",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/SIS-431",
+    "nama_produk": "SUSU KENTAL MANIS",
+    "kategori": "COGS Food",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/MAN-432",
+    "nama_produk": "MIE INSTAN",
+    "kategori": "COGS Food",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/CAT-433",
+    "nama_produk": "CRUMBLE COKLAT",
+    "kategori": "COGS Food",
+    "uom": "PACK @250 gr",
+    "qty_per_uom": "250",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/TZE-434",
+    "nama_produk": "TIRAMISU GLAZE",
+    "kategori": "COGS Food",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/GZE-435",
+    "nama_produk": "GREEN TEA GLAZE",
+    "kategori": "COGS Food",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/CIP-436",
+    "nama_produk": "CHOCOCHIP",
+    "kategori": "COGS Food",
+    "uom": "PACK @500GR",
+    "qty_per_uom": "500",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "702/SAH-437",
+    "nama_produk": "SEDEKAH",
+    "kategori": "SUNDRISE",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "801/PEN-438",
+    "nama_produk": "PULPEN",
+    "kategori": "Stationeries",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/BLP-439",
+    "nama_produk": "BLP",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/LOS-440",
+    "nama_produk": "LAOS",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "501/SNG-441",
+    "nama_produk": "SHOESTRING",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "802/SNI-442",
+    "nama_produk": "SABUN EKOMONI",
+    "kategori": "Cleaning Supplies",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "803/SPU-443",
+    "nama_produk": "SENDOK GARPU",
+    "kategori": "Smallwares Supplies",
+    "uom": "PACK 1",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PACK"
+  },
+  {
+    "kode_produk": "804/VOS-444",
+    "nama_produk": "VACUM EMBOS",
+    "kategori": "Other Supplies",
+    "uom": "PACK @20 PCS",
+    "qty_per_uom": "25",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "503/HRO-445",
+    "nama_produk": "HAVIITRO",
+    "kategori": "COGS Drinks",
+    "uom": "DUS @24 PCS",
+    "qty_per_uom": "24",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/WAM-446",
+    "nama_produk": "WHIPCREAM",
+    "kategori": "COGS Food",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "506/PWL-447",
+    "nama_produk": "PAPPER BOWL",
+    "kategori": "COGS Condiments",
+    "uom": "BOTOL @600 ML",
+    "qty_per_uom": "600",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "506/SUP-448",
+    "nama_produk": "SAUCE CUP",
+    "kategori": "COGS Condiments",
+    "uom": "pack @60ML",
+    "qty_per_uom": "60",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "506/CNG-449",
+    "nama_produk": "CUP PUDDING",
+    "kategori": "COGS Condiments",
+    "uom": "PACK @1000 Gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "804/PNG-450",
+    "nama_produk": "PAYA PENGGEMUK DAGING",
+    "kategori": "Other Supplies",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/SUM-451",
+    "nama_produk": "SUMSUM",
+    "kategori": "COGS Food",
+    "uom": "PACK 1",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PACK"
+  },
+  {
+    "kode_produk": "503/SIK-452",
+    "nama_produk": "SEDOTAN PLASTIK",
+    "kategori": "COGS Drinks",
+    "uom": "PACK @20pcs",
+    "qty_per_uom": "20",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/LAK-453",
+    "nama_produk": "LIVI TISU MINYAK",
+    "kategori": "COGS Food",
+    "uom": "PACK 1",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PACK"
+  },
+  {
+    "kode_produk": "804/LUN-454",
+    "nama_produk": "LIFEBOY SABUN",
+    "kategori": "Other Supplies",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/BON-455",
+    "nama_produk": "BUMBU RAWON",
+    "kategori": "COGS Food",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/PAM-456",
+    "nama_produk": "PAHA AYAM",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "616/STO-457",
+    "nama_produk": "STAFF COST VITO",
+    "kategori": "STAFF COST",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "803/FER-458",
+    "nama_produk": "FROTHER",
+    "kategori": "Smallwares Supplies",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "803/CDY-459",
+    "nama_produk": "CETAKAN BAG CANDY",
+    "kategori": "Smallwares Supplies",
+    "uom": "PACK @100pcs",
+    "qty_per_uom": "100",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "802/KNG-460",
+    "nama_produk": "KAWAT CUCI PIRING",
+    "kategori": "Cleaning Supplies",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "804/TD -461",
+    "nama_produk": "TRAY ANTISKID",
+    "kategori": "Other Supplies",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "802/SPU-462",
+    "nama_produk": "SAPU",
+    "kategori": "Cleaning Supplies",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "802/MOP-463",
+    "nama_produk": "MICROFIBER MOP",
+    "kategori": "Cleaning Supplies",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "804/BER-464",
+    "nama_produk": "BOX CONTAINER",
+    "kategori": "Other Supplies",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/KEZ-465",
+    "nama_produk": "KABEL TIEZ",
+    "kategori": "COGS Food",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "801/STE-466",
+    "nama_produk": "STICKYNOTE",
+    "kategori": "Stationeries",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "801/MOY-467",
+    "nama_produk": "MESIN TAPE KENJOY",
+    "kategori": "Stationeries",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "801/ISI-468",
+    "nama_produk": "ISOLASI",
+    "kategori": "Stationeries",
+    "uom": "PACK 1",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PACK"
+  },
+  {
+    "kode_produk": "801/ZER-469",
+    "nama_produk": "ZIPPER",
+    "kategori": "Stationeries",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "801/T X-470",
+    "nama_produk": "TIP X",
+    "kategori": "Stationeries",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "802/SNG-471",
+    "nama_produk": "SPON CUCI PIRING",
+    "kategori": "Cleaning Supplies",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/BID-472",
+    "nama_produk": "BROWN SUGAR LIQUID",
+    "kategori": "COGS Food",
+    "uom": "BOTOL @1500ML",
+    "qty_per_uom": "1500",
+    "base_uom_aktual": "ML"
+  },
+  {
+    "kode_produk": "501/KIT-473",
+    "nama_produk": "KULIT PANGSIT",
+    "kategori": "COGS Food",
+    "uom": "PACK 1",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PACK"
+  },
+  {
+    "kode_produk": "501/KIX-474",
+    "nama_produk": "KEJU PREMIX",
+    "kategori": "COGS Food",
+    "uom": "PACK @150 GR",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PACK"
+  },
+  {
+    "kode_produk": "804/KK -475",
+    "nama_produk": "KRESEK",
+    "kategori": "Other Supplies",
+    "uom": "PACK 1",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PACK"
+  },
+  {
+    "kode_produk": "501/DTI-476",
+    "nama_produk": "DELMONTE SAUS SPAGHETTI",
+    "kategori": "COGS Food",
+    "uom": "PACK @250 gr",
+    "qty_per_uom": "250",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "616/SAR-477",
+    "nama_produk": "STAFF COST HANGGAR",
+    "kategori": "STAFF COST",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "616/SYO-478",
+    "nama_produk": "STAFF COST WOYO",
+    "kategori": "STAFF COST",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "616/SNA-479",
+    "nama_produk": "STAFF COST WINA",
+    "kategori": "STAFF COST",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "616/SAR-480",
+    "nama_produk": "STAFF COST ANHAR",
+    "kategori": "STAFF COST",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "616/SKA-481",
+    "nama_produk": "STAFF COST FRISKA",
+    "kategori": "STAFF COST",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "616/SEL-482",
+    "nama_produk": "STAFF COST IREL",
+    "kategori": "STAFF COST",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "616/SIS-483",
+    "nama_produk": "STAFF COST ADHIS",
+    "kategori": "STAFF COST",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "616/SDE-484",
+    "nama_produk": "STAFF COST ADE",
+    "kategori": "STAFF COST",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "616/SAN-485",
+    "nama_produk": "STAFF COST IWAN",
+    "kategori": "STAFF COST",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "616/SIN-486",
+    "nama_produk": "STAFF COST ALVIN",
+    "kategori": "STAFF COST",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "616/SAK-487",
+    "nama_produk": "STAFF COST ROZAK",
+    "kategori": "STAFF COST",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "616/SKO-488",
+    "nama_produk": "STAFF COST ARIKO",
+    "kategori": "STAFF COST",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "616/STI-489",
+    "nama_produk": "STAFF COST ASTI",
+    "kategori": "STAFF COST",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "616/SIA-490",
+    "nama_produk": "STAFF COST SANIA",
+    "kategori": "STAFF COST",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "616/SYA-491",
+    "nama_produk": "STAFF COST RAYA",
+    "kategori": "STAFF COST",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "616/SID-492",
+    "nama_produk": "STAFF COST APID",
+    "kategori": "STAFF COST",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "616/SKI-493",
+    "nama_produk": "STAFF COST RIZKI",
+    "kategori": "STAFF COST",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "616/SEL-494",
+    "nama_produk": "STAFF COST FADEL",
+    "kategori": "STAFF COST",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/KCE-495",
+    "nama_produk": "KEJU SLICE",
+    "kategori": "COGS Food",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "502/TJA-496",
+    "nama_produk": "TAS BELANJA",
+    "kategori": "COGS Add On",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "803/PAK-497",
+    "nama_produk": "PISAU STEAK",
+    "kategori": "Smallwares Supplies",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/CRK-498",
+    "nama_produk": "COLLINS GLAZE DIP DARK",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "none"
+  },
+  {
+    "kode_produk": "501/MUK-499",
+    "nama_produk": "MATCHA BUBUK",
+    "kategori": "COGS Food",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "501/KOL-500",
+    "nama_produk": "KERUPUK JENGKOL",
+    "kategori": "COGS Food",
+    "uom": "KG @1000gr",
+    "qty_per_uom": "1000",
+    "base_uom_aktual": "GR"
+  },
+  {
+    "kode_produk": "802/TR -501",
+    "nama_produk": "TISU DAPUR",
+    "kategori": "Cleaning Supplies",
+    "uom": "PACK 1",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PACK"
+  },
+  {
+    "kode_produk": "801/SAM-502",
+    "nama_produk": "SPIDOL HITAM",
+    "kategori": "Stationeries",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "801/SAH-503",
+    "nama_produk": "SPIDOL MERAH",
+    "kategori": "Stationeries",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "801/MEN-504",
+    "nama_produk": "MAP DOKUMEN",
+    "kategori": "Stationeries",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  },
+  {
+    "kode_produk": "801/SER-505",
+    "nama_produk": "STAPLER",
+    "kategori": "Stationeries",
+    "uom": "PCS @1 PCS",
+    "qty_per_uom": "1",
+    "base_uom_aktual": "PCS"
+  }
+]
