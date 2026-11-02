@@ -6,6 +6,7 @@ Dua provider (atur lewat OCR_PROVIDER di .env):
 """
 
 import base64
+import io
 import logging
 import time
 
@@ -15,6 +16,7 @@ from config import (
     GEMINI_API_KEY,
     GEMINI_FALLBACK_MODELS,
     GEMINI_MODEL,
+    OCR_MAX_IMAGE_SIDE,
     OCR_PROVIDER,
     OPENAI_API_KEY,
     OPENAI_BASE_URL,
@@ -22,11 +24,12 @@ from config import (
     OPENAI_MODEL,
 )
 from models import Receipt
+from services.genai_util import make_config, thinking_rejected
 
 logger = logging.getLogger(__name__)
 
-MAX_ATTEMPTS_PER_MODEL = 3
-BACKOFF_SECONDS = (1.5, 4.0)
+MAX_ATTEMPTS_PER_MODEL = 2
+BACKOFF_SECONDS = (1.0, 3.0)
 
 PROMPT = """Kamu adalah asisten yang membaca nota/struk belanja dari foto.
 
@@ -74,11 +77,6 @@ def _parse_gemini(image_bytes: bytes, mime_type: str) -> Receipt:
 
     client = genai.Client(api_key=GEMINI_API_KEY)
     contents = [PROMPT, types.Part.from_bytes(data=image_bytes, mime_type=mime_type)]
-    config = types.GenerateContentConfig(
-        temperature=0,
-        response_mime_type="application/json",
-        response_schema=Receipt,
-    )
 
     models: list[str] = []
     for name in [GEMINI_MODEL, *GEMINI_FALLBACK_MODELS]:
@@ -89,6 +87,11 @@ def _parse_gemini(image_bytes: bytes, mime_type: str) -> Receipt:
     for model in models:
         for attempt in range(MAX_ATTEMPTS_PER_MODEL):
             try:
+                config = make_config(
+                    temperature=0,
+                    response_mime_type="application/json",
+                    response_schema=Receipt,
+                )
                 response = client.models.generate_content(
                     model=model, contents=contents, config=config
                 )
@@ -102,6 +105,8 @@ def _parse_gemini(image_bytes: bytes, mime_type: str) -> Receipt:
                 label = str(exc).splitlines()[0][:160]
                 errors.append(f"{model}: {label}")
                 logger.debug("Gemini %s gagal (percobaan %d): %s", model, attempt + 1, label)
+                if thinking_rejected(exc):
+                    continue
                 if _retryable(exc) and attempt < MAX_ATTEMPTS_PER_MODEL - 1:
                     _sleep(attempt)
                     continue
@@ -167,7 +172,35 @@ def _parse_openai(image_bytes: bytes, mime_type: str) -> Receipt:
     )
 
 
+def _shrink(image_bytes: bytes, mime_type: str) -> tuple[bytes, str]:
+    """Kecilkan gambar besar (sisi terpanjang <= OCR_MAX_IMAGE_SIDE) agar upload & token hemat."""
+    if not OCR_MAX_IMAGE_SIDE:
+        return image_bytes, mime_type
+    try:
+        from PIL import Image, ImageOps
+
+        with Image.open(io.BytesIO(image_bytes)) as img:
+            if max(img.size) <= OCR_MAX_IMAGE_SIDE:
+                return image_bytes, mime_type
+            img = ImageOps.exif_transpose(img).convert("RGB")
+            img.thumbnail((OCR_MAX_IMAGE_SIDE, OCR_MAX_IMAGE_SIDE), Image.LANCZOS)
+            out = io.BytesIO()
+            img.save(out, format="JPEG", quality=88)
+            return out.getvalue(), "image/jpeg"
+    except Exception:  # noqa: BLE001 - format tak didukung/Pillow tak ada: kirim asli
+        logger.debug("Resize gambar dilewati", exc_info=True)
+        return image_bytes, mime_type
+
+
 def parse_receipt(image_bytes: bytes, mime_type: str) -> Receipt:
-    if OCR_PROVIDER == "openai":
-        return _parse_openai(image_bytes, mime_type)
-    return _parse_gemini(image_bytes, mime_type)
+    started = time.perf_counter()
+    image_bytes, mime_type = _shrink(image_bytes, mime_type)
+    try:
+        if OCR_PROVIDER == "openai":
+            return _parse_openai(image_bytes, mime_type)
+        return _parse_gemini(image_bytes, mime_type)
+    finally:
+        logger.info(
+            "OCR selesai %.1fs (%d KB, %s)",
+            time.perf_counter() - started, len(image_bytes) // 1024, OCR_PROVIDER,
+        )

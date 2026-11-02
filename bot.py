@@ -10,6 +10,7 @@ Alur:
 import asyncio
 import logging
 import re
+import time
 import uuid
 from datetime import datetime
 from pathlib import Path
@@ -40,7 +41,8 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
-OCR_ATTEMPTS = 2
+# ocr.parse_receipt sudah retry per model + fallback model, jadi cukup 1 percobaan di sini.
+OCR_ATTEMPTS = 1
 IMAGE_EXT = {
     "image/jpeg": ".jpg",
     "image/jpg": ".jpg",
@@ -249,7 +251,11 @@ async def _process_one(entry: dict) -> None:
         return
 
     try:
+        match_started = time.perf_counter()
         items = await asyncio.to_thread(match_receipts, [receipt], get_store())
+        logger.info(
+            "Matching %d item selesai %.1fs", len(items), time.perf_counter() - match_started
+        )
     except Exception as exc:  # noqa: BLE001
         logger.exception("Matching gagal")
         await _send_result(entry, f"\u274C Gagal mencocokkan produk: {exc}")

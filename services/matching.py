@@ -18,9 +18,9 @@ Hasil pilihan AI otomatis dipelajari sebagai alias. Bila tetap gagal -> UNKNOWN.
 
 import json
 import logging
+from concurrent.futures import ThreadPoolExecutor
 
 from google import genai
-from google.genai import types
 from pydantic import BaseModel
 from rapidfuzz import fuzz, process
 
@@ -31,6 +31,7 @@ from config import (
     GEMINI_MODEL,
     KATEGORI_INDEX_JSON,
     MATCH_ACCEPT_SCORE,
+    MATCH_AI_WORKERS,
     MATCH_AMBIGUITY_MARGIN,
     MATCH_MIN_COVERAGE,
     MATCH_SHORTLIST_SIZE,
@@ -39,6 +40,7 @@ from config import (
     MATCH_TOKEN_SCORE,
 )
 from models import KategoriRow, MatchedItem, Receipt
+from services.genai_util import make_config, thinking_rejected
 from services.textmatch import match_tokens, normalize, skeleton, tokenize
 
 logger = logging.getLogger(__name__)
@@ -296,63 +298,80 @@ def _gemini_choose(nama: str, candidates: list[tuple[float, KategoriRow]]) -> st
         return None
     last_error: Exception | None = None
     for model in [GEMINI_MODEL, *GEMINI_FALLBACK_MODELS]:
-        try:
-            response = client.models.generate_content(
-                model=model,
-                contents=prompt,
-                config=types.GenerateContentConfig(
-                    temperature=0,
-                    response_mime_type="application/json",
-                    response_schema=_ShortlistChoice,
-                ),
-            )
-            parsed = response.parsed
-            if isinstance(parsed, _ShortlistChoice):
-                return parsed.kode_produk
-            if parsed is not None:
-                return _ShortlistChoice.model_validate(parsed).kode_produk
-            return None
-        except Exception as exc:  # noqa: BLE001 - coba model berikutnya
-            last_error = exc
-            logger.debug("Gemini %s gagal memilih kandidat", model, exc_info=True)
+        for _try in range(2):
+            try:
+                response = client.models.generate_content(
+                    model=model,
+                    contents=prompt,
+                    config=make_config(
+                        temperature=0,
+                        response_mime_type="application/json",
+                        response_schema=_ShortlistChoice,
+                    ),
+                )
+                parsed = response.parsed
+                if isinstance(parsed, _ShortlistChoice):
+                    return parsed.kode_produk
+                if parsed is not None:
+                    return _ShortlistChoice.model_validate(parsed).kode_produk
+                return None
+            except Exception as exc:  # noqa: BLE001 - coba model berikutnya
+                last_error = exc
+                logger.debug("Gemini %s gagal memilih kandidat", model, exc_info=True)
+                if thinking_rejected(exc):
+                    continue
+                break
     if last_error is not None:
         logger.warning("Gemini gagal memilih kandidat: %s", str(last_error).splitlines()[0][:160])
     return None
 
 
-def _match_item(nama: str, store: KategoriStore) -> tuple[KategoriRow | None, float, str | None]:
-    row, score, candidates = store.choose_best(nama)
-    if row is not None:
-        return row, score, row.nama_produk
-
-    top_name = candidates[0][1].nama_produk if candidates else None
-    kode = _gemini_choose(nama, candidates[:MATCH_SHORTLIST_SIZE])
-    if kode:
-        chosen = store.by_kode(kode)
-        if chosen is not None:
-            store.learn_alias(nama, kode)
-            return chosen, score, chosen.nama_produk
-    return None, score, top_name
-
-
 def match_receipts(receipts: list[Receipt], store: KategoriStore) -> list[MatchedItem]:
-    """Cocokkan semua item dari semua nota jadi satu daftar (baris terpisah per nota)."""
+    """Cocokkan semua item dari semua nota jadi satu daftar (baris terpisah per nota).
+
+    Tahap 1: matching lokal untuk semua item (cepat). Tahap 2: item yang ambigu
+    dipilihkan AI secara paralel (nama yang sama hanya ditanyakan sekali).
+    """
+    entries = [(receipt, item) for receipt in receipts for item in receipt.items]
+    local = [store.choose_best(item.nama) for _receipt, item in entries]
+
+    pending: dict[str, list] = {}
+    for (_receipt, item), (row, _score, candidates) in zip(entries, local):
+        if row is None and item.nama not in pending:
+            pending[item.nama] = candidates[:MATCH_SHORTLIST_SIZE]
+
+    chosen_kode: dict[str, str | None] = {}
+    if pending:
+        with ThreadPoolExecutor(max_workers=max(1, min(MATCH_AI_WORKERS, len(pending)))) as pool:
+            futures = {nama: pool.submit(_gemini_choose, nama, cands) for nama, cands in pending.items()}
+            for nama, future in futures.items():
+                try:
+                    chosen_kode[nama] = future.result()
+                except Exception:  # noqa: BLE001 - gagal -> UNKNOWN
+                    logger.warning("Pemilihan AI gagal untuk %r", nama, exc_info=True)
+                    chosen_kode[nama] = None
+
     matched: list[MatchedItem] = []
-    for receipt in receipts:
-        for item in receipt.items:
-            row, score, matched_name = _match_item(item.nama, store)
-            matched.append(
-                MatchedItem(
-                    nama_nota=item.nama,
-                    qty=item.qty,
-                    harga_satuan=item.harga_satuan,
-                    kode_produk=row.kode_produk if row else None,
-                    uom_aktual=row.base_uom_aktual if row else "none",
-                    matched_name=matched_name,
-                    score=round(score, 1),
-                    tanggal=receipt.tanggal,
-                )
+    for (receipt, item), (row, score, candidates) in zip(entries, local):
+        matched_name = row.nama_produk if row else (candidates[0][1].nama_produk if candidates else None)
+        if row is None:
+            kode = chosen_kode.get(item.nama)
+            chosen = store.by_kode(kode) if kode else None
+            if chosen is not None:
+                store.learn_alias(item.nama, kode)
+                row, matched_name = chosen, chosen.nama_produk
+        matched.append(
+            MatchedItem(
+                nama_nota=item.nama,
+                qty=item.qty,
+                harga_satuan=item.harga_satuan,
+                kode_produk=row.kode_produk if row else None,
+                uom_aktual=row.base_uom_aktual if row else "none",
+                matched_name=matched_name,
+                score=round(score, 1),
+                tanggal=receipt.tanggal,
             )
+        )
     return matched
 
 

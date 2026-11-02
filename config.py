@@ -49,6 +49,12 @@ def validate() -> None:
             )
 
 GEMINI_MODEL = _env("GEMINI_MODEL", "gemini-3.8-flash")
+# Tingkat "thinking" Gemini 3: minimal = tercepat. Kosongkan untuk pakai default model.
+GEMINI_THINKING_LEVEL = _env("GEMINI_THINKING_LEVEL", "minimal").lower()
+# Sisi terpanjang gambar (px) sebelum dikirim ke AI. 0 = jangan resize.
+OCR_MAX_IMAGE_SIDE = int(_env("OCR_MAX_IMAGE_SIDE", "1600") or "0")
+# Jumlah panggilan AI paralel untuk memilih kandidat produk.
+MATCH_AI_WORKERS = int(_env("MATCH_AI_WORKERS", "6") or "1")
 GEMINI_FALLBACK_MODELS = [
     m.strip()
     for m in _env(
